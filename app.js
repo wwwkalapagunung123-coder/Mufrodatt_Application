@@ -4,8 +4,15 @@ PAGE=18;
 let page=1,flashIndex=0,flashList=[],questions=[],qIndex=0,score=0,answered=false;
 let favorites=new Set(JSON.parse(localStorage.getItem('allughah_fav')||'[]')),learned=new Set(JSON.parse(localStorage.getItem('allughah_learn')||'[]'));
 const categories=[...new Set(vocab.map(v=>v.category))];
-function save(){localStorage.setItem('allughah_fav',JSON.stringify([...favorites]));localStorage.setItem('allughah_learn',JSON.stringify([...learned]));stats()}
-function stats(){$('totalCount').textContent=vocab.length.toLocaleString('id-ID');$('learnedCount').textContent=learned.size.toLocaleString('id-ID');$('favoriteCount').textContent=favorites.size.toLocaleString('id-ID')}
+function save(){
+    localStorage.setItem('allughah_fav',
+        JSON.stringify([...favorites]));
+        localStorage.setItem('allughah_learn',
+        JSON.stringify([...learned]));stats()}
+function stats(){
+    $('totalCount').textContent=vocab.length.
+    toLocaleString('id-ID');
+    $('learnedCount').textContent=learned.size.toLocaleString('id-ID');$('favoriteCount').textContent=favorites.size.toLocaleString('id-ID')}
 function fillCats(){['categoryFilter','flashCategory'].forEach(id=>categories.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;$(id).append(o)}))}
 function go(name){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===name));document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===name));$('pageTitle').textContent=({dashboard:'Selamat datang!',dictionary:'Kamus kosakata',flashcards:'Flashcard',quiz:'Kuis bahasa Arab',favorites:'Kosakata favorit'})[name];$('sidebar').classList.remove('open');if(name==='dictionary')renderDict();if(name==='favorites')renderFav();if(name==='flashcards')setupFlash()}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>go(b.dataset.view));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));$('menuBtn').onclick=()=>$('sidebar').classList.toggle('open');
