@@ -13,7 +13,8 @@ function stats(){
     $('totalCount').textContent=vocab.length.
     toLocaleString('id-ID');
     $('learnedCount').textContent=learned.size.toLocaleString('id-ID');$('favoriteCount').textContent=favorites.size.toLocaleString('id-ID')}
-function fillCats(){['categoryFilter','flashCategory'].forEach(id=>categories.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;$(id).append(o)}))}
+function fillCats(){[
+    'categoryFilter','flashCategory'].forEach(id=>categories.forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;$(id).append(o)}))}
 function go(name){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===name));document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===name));$('pageTitle').textContent=({dashboard:'Selamat datang!',dictionary:'Kamus kosakata',flashcards:'Flashcard',quiz:'Kuis bahasa Arab',favorites:'Kosakata favorit'})[name];$('sidebar').classList.remove('open');if(name==='dictionary')renderDict();if(name==='favorites')renderFav();if(name==='flashcards')setupFlash()}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>go(b.dataset.view));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));$('menuBtn').onclick=()=>$('sidebar').classList.toggle('open');
 $('today').textContent=new Intl.DateTimeFormat('id-ID',{weekday:'short',day:'numeric',month:'short'}).format(new Date());
@@ -25,11 +26,18 @@ function renderDict(){let q=$('searchInput').value.toLowerCase().trim(),cat=$('c
 $('searchInput').oninput=()=>{page=1;renderDict()};$('categoryFilter').onchange=()=>{page=1;renderDict()};$('kindFilter').onchange=()=>{page=1;renderDict()};$('prevPage').onclick=()=>{page--;renderDict()};$('nextPage').onclick=()=>{page++;renderDict()};
 function renderFav(){let list=vocab.filter(v=>favorites.has(v.id));$('favoriteResultCount').textContent=`${list.length} kosakata tersimpan`;$('favoriteGrid').innerHTML=list.map(template).join('')||'<p>Belum ada favorit. Tekan ikon ♡ pada kartu kosakata untuk menyimpannya.</p>';bind($('favoriteGrid'))}
 function setupFlash(){flashList=vocab.filter(v=>!$('flashCategory').value||v.category===$('flashCategory').value);flashIndex=flashIndex%flashList.length;showFlash()}
-function showFlash(){if(!flashList.length)return;let v=flashList[flashIndex];$('flashArabic').textContent=v.arabic;$('flashLatin').textContent=v.latin;$('flashAnswer').textContent=v.meaning;$('flashProgress').textContent=`Kartu ${flashIndex+1} dari ${flashList.length}`;$('flashCard').classList.remove('flipped');learned.add(v.id);save()}
+function showFlash(){if(!flashList.length)
+    return;let v=flashList[flashIndex];
+    $('flashArabic').textContent=v.arabic;$('flashLatin').textContent=v.latin;$('flashAnswer').textContent=v.meaning;$('flashProgress').textContent=`Kartu ${flashIndex+1} dari ${flashList.length}`;$('flashCard').classList.remove('flipped');learned.add(v.id);save()}
+
 function flip(){$('flashCard').classList.toggle('flipped')}$('flashCard').onclick=flip;$('flipCard').onclick=flip;$('flashNext').onclick=()=>{flashIndex=(flashIndex+1)%flashList.length;showFlash()};$('flashPrev').onclick=()=>{flashIndex=(flashIndex-1+flashList.length)%flashList.length;showFlash()};$('flashCategory').onchange=setupFlash;
+
 function startQuiz(){questions=[...vocab].sort(()=>Math.random()-.5).slice(0,10);qIndex=0;score=0;answered=false;$('quizPanel').classList.remove('hidden');$('quizResult').classList.add('hidden');question()}
+
 function question(){let q=questions[qIndex];answered=false;$('quizCounter').textContent=`${qIndex+1} / 10`;$('quizProgress').style.width=`${(qIndex+1)*10}%`;$('quizArabic').textContent=q.arabic;$('quizLatin').textContent=q.latin;$('quizFeedback').textContent='';$('quizNext').disabled=true;$('quizNext').textContent=qIndex===9?'Lihat hasil':'Soal berikutnya →';let opts=[q];while(opts.length<4){let x=vocab[Math.floor(Math.random()*vocab.length)];if(!opts.some(y=>y.meaning===x.meaning))opts.push(x)}opts.sort(()=>Math.random()-.5);$('quizOptions').innerHTML=opts.map(x=>`<button class="option" data-id="${x.id}">${esc(x.meaning)}</button>`).join('');$('quizOptions').querySelectorAll('button').forEach(b=>b.onclick=()=>answer(+b.dataset.id,q))}
-function answer(id,q){if(answered)return;answered=true;let ok=id===q.id;if(ok)score++;$('quizOptions').querySelectorAll('button').forEach(b=>{b.disabled=true;if(+b.dataset.id===q.id)b.classList.add('correct');else if(+b.dataset.id===id)b.classList.add('wrong')});$('quizFeedback').textContent=ok?'✓ Tepat sekali!':'Belum tepat. Jawaban: '+q.meaning;$('quizNext').disabled=false;learned.add(q.id);save()}
+function answer(id,q){if(answered)return;answered=true;
+    let ok=id===q.id;if(ok)score++;$('quizOptions').querySelectorAll('button').forEach(b=>{b.disabled=true;if(+b.dataset.id===q.id)b.classList.add('correct');else if(+b.dataset.id===id)b.classList.add('wrong')});$('quizFeedback').textContent=ok?'✓ Tepat sekali!':'Belum tepat. Jawaban: '+q.meaning;$('quizNext').disabled=false;learned.add(q.id);save()}
 $('quizNext').onclick=()=>{if(qIndex<9){qIndex++;question()}else{$('quizPanel').classList.add('hidden');$('quizResult').classList.remove('hidden');$('resultScore').textContent=`${score} / 10`;$('resultTitle').textContent=score>=8?'مُمْتَاز! Luar biasa!':score>=5?'Bagus, terus berlatih!':'Tetap semangat belajar!';$('resultMessage').textContent=`Kamu menjawab ${score} dari 10 soal dengan benar.`}};$('restartQuiz').onclick=startQuiz;
-function init(){fillCats();stats();let d=vocab[(new Date().getDate()*7)%vocab.length];$('wordOfDay').innerHTML=`<div><small>KATA HARI INI</small><div class="arabic" lang="ar" dir="rtl">${esc(d.arabic)}</div><div class="latin">${esc(d.latin)}</div></div><b>${esc(d.meaning)}</b><button class="iconbtn" id="dailySpeak">🔊</button>`;$('dailySpeak').onclick=()=>speak(d.arabic);startQuiz()}
+function init(){fillCats();stats();let d=vocab[(new Date().getDate()*7)%vocab.length];$('wordOfDay').innerHTML=`<div><small>KOSA KATA HARI INI</small>
+    <div class="arabic" lang="ar" dir="rtl">${esc(d.arabic)}</div><div class="latin">${esc(d.latin)}</div></div><b>${esc(d.meaning)}</b><button class="iconbtn" id="dailySpeak">🔊</button>`;$('dailySpeak').onclick=()=>speak(d.arabic);startQuiz()}
 init();

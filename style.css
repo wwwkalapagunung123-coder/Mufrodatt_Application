@@ -1,10 +1,24 @@
 * {
     box-sizing: border-box;
 }
+.ass {
+    display: flex;
+    color: #2ed79c;
+    flex-direction: column;
+    gap: 3px;
+}
 
 body {
     margin: 0;
-    background: #fbfcf9;
+    background: #e7e8f5;
+    background-image:
+        radial-gradient(ellipse at 15% 25%, rgba(245, 242, 252, 0.25), transparent 35%),
+        radial-gradient(ellipse at 85% 70%, rgba(134, 177, 218, 0.25), transparent 35%),
+        linear-gradient(rgba(231, 232, 245, 0.5), rgba(231, 232, 245, 0.5)),
+        url("download.jpg");
+    background-size: cover, cover, cover, 390px auto;
+    background-repeat: no-repeat, no-repeat, no-repeat, repeat;
+    background-attachment: fixed;
     color: #26382e;
     font: 14px 'DM Sans',
     Arial, sans-serif;
@@ -110,7 +124,7 @@ header {
 
 header small,
 .intro small {
-    color: #98a99d;
+    color: #000000;
     font-size: 10px;
     letter-spacing: 1.4px;
     font-weight: bold;
