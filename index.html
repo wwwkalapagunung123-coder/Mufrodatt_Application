@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Al-Lughah | Belajar Bahasa Arab</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+<aside class="sidebar" id="sidebar">
+    <div class="brand">
+        <b>ل</b>
+        <span>
+            <strong>Al-Lughah</strong>
+            <small>مُفْرَدَاتٌ عَرَبِيَّةٌ</small>
+        </span>
+    </div>
+    <nav>
+        <button data-view="dashboard" class="active">⌂ Beranda</button>
+        <button data-view="dictionary">▤ Kamus kosakata</button>
+        <button data-view="flashcards">▧ Flashcard</button>
+        <button data-view="quiz">✎ Kuis</button>
+        <button data-view="favorites">♡ Favorit</button>
+    </nav>
+    
+    <div class="note">✦
+        <p>Belajar sedikit demi sedikit, setiap hari.</p>
+        <span>اُطْلُبُوا الْعِلْمَ</span>
+    </div>
+    <small class="sidefoot">Versi 1.0 · Belajar mandiri</small>
+</aside>
+<main>
+    <header>
+        <button id="menuBtn" class="menu">☰</button>
+        <div><small>ASSALAMUALAIKUM 👋</small>
+            <h1 id="pageTitle">Selamat datang!</h1>
+        </div><span id="today" class="today"></span>
+    </header>
+<section id="dashboard" class="view active">
+    <div class="hero"><div>
+        <small>مَرْحَبًا بِكَ فِي عَالَمِ الْعَرَبِيَّةِ</small>
+        <h2>Perkaya kosakata,<br>
+            <em>kuasai bahasa Arab.</em>
+        </h2>
+        <p>Temukan 1.050 kata dan ungkapan bahasa Arab, pelajari artinya, lalu latih ingatanmu dengan kuis dan flashcard.</p>
+        <button class="light" data-go="dictionary">Mulai belajar →</button>
+    </div><div class="arch">اَلْعَرَبِيَّةُ
+        <small>Bahasa yang indah</small>
+    </div></div>
+<div class="stats">
+    <article><small>Total kosakata</small>
+        <b id="totalCount">1.050</b><small>kata & ungkapan</small></article><article><small>Sudah dipelajari</small><b id="learnedCount">0</b><small>dari 1.050 entri</small></article><article><small>Kosakata favorit</small><b id="favoriteCount">0</b><small>tersimpan</small></article></div>
+<h3>Menu pembelajaran</h3><div class="quick"><button data-go="dictionary">📚<b>Kamus kosakata</b><small>Cari dan pelajari kata baru</small></button><button data-go="flashcards">🗂️<b>Flashcard</b><small>Latih hafalan dengan kartu</small></button><button data-go="quiz">📝<b>Kuis bahasa Arab</b><small>Uji pemahamanmu</small></button><button data-go="favorites">⭐<b>Kata favorit</b><small>Ulangi kata pilihanmu</small></button></div><h3>Kosakata pilihan hari ini</h3><div id="wordOfDay" class="daily"></div><p class="disclaimer">Catatan: transliterasi disederhanakan untuk pemula. Periksa pelafalan dan konteks kata dengan pengajar atau kamus tepercaya.</p></section>
+<section id="dictionary" class="view"><div class="intro"><small>1.050 KATA & UNGKAPAN</small><h2>Kamus kosakata</h2><p>Temukan kosakata berdasarkan kata, arti, transliterasi, atau kategori.</p></div><div class="filters"><input id="searchInput" placeholder="Cari bahasa Arab atau Indonesia..."><select id="categoryFilter"><option value="">Semua kategori</option></select><select id="kindFilter"><option value="">Semua tipe</option><option>Kata</option><option>Ungkapan</option></select></div><div class="result"><span id="resultCount"></span><span>🔊 Tekan ikon suara untuk mendengar</span></div><div id="vocabGrid" class="vocab-grid"></div><div class="pagination"><button id="prevPage">← Sebelumnya</button><span id="pageInfo"></span><button id="nextPage">Selanjutnya →</button></div></section>
+<section id="flashcards" class="view"><div class="intro"><small>LATIHAN INGATAN</small><h2>Flashcard</h2><p>Tebak arti kosakata, lalu balik kartu untuk melihat jawabannya.</p></div><div class="flashbar"><span id="flashProgress"></span><select id="flashCategory"><option value="">Semua kategori</option></select></div><button id="flashCard" class="flashcard"><small>KLIK KARTU UNTUK MEMBALIK</small><strong id="flashArabic" lang="ar" dir="rtl"></strong><span id="flashLatin"></span><b id="flashAnswer"></b></button><div class="controls"><button id="flashPrev">← Sebelumnya</button><button id="flipCard" class="primary">Balik kartu</button><button id="flashNext">Berikutnya →</button></div><p class="tip">Ucapkan kata Arabnya terlebih dahulu sebelum membalik kartu.</p></section>
+<section id="quiz" class="view"><div class="intro"><small>UJI PEMAHAMANMU</small><h2>Kuis bahasa Arab</h2><p>Pilih arti yang paling tepat dari kosakata yang ditampilkan.</p></div><div id="quizPanel" class="panel"><div class="qtop"><span>LATIHAN KOSAKATA</span><span id="quizCounter"></span></div><div class="track"><div id="quizProgress"></div></div><div class="question"><span>Apa arti dari kata berikut?</span><strong id="quizArabic" lang="ar" dir="rtl"></strong><small id="quizLatin"></small></div><div id="quizOptions" class="options"></div><p id="quizFeedback"></p><button id="quizNext" class="primary" disabled>Soal berikutnya →</button></div><div id="quizResult" class="panel hidden"><small>HASIL LATIHAN</small><h3 id="resultTitle"></h3><strong id="resultScore"></strong><p id="resultMessage"></p><button id="restartQuiz" class="primary">Ulangi kuis</button></div></section>
+<section id="favorites" class="view"><div class="intro"><small>KOLEKSI PRIBADI</small><h2>Kosakata favorit</h2><p>Kumpulan kata yang kamu simpan untuk dipelajari kembali.</p></div><div id="favoriteResultCount" class="result"></div><div id="favoriteGrid" class="vocab-grid"></div></section><footer>Al-Lughah · Belajar bahasa Arab dengan menyenangkan</footer></main><script src="vocabulary.js"></script><script src="app.js"></script></body></html>
