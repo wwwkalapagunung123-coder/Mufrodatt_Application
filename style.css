@@ -3,7 +3,7 @@
 }
 .ass {
     display: flex;
-    color: #2ed79c;
+    color: F#000000;
     flex-direction: column;
     gap: 3px;
 }
@@ -28,7 +28,7 @@ body {
     position: fixed;
     inset: 0 auto 0 0;
     width: 235px;
-    background: #fff;
+    background: url("download.jpg");
     border-right: 1px solid #e7ece5;
     padding: 25px 18px;
     display: flex;
@@ -44,22 +44,22 @@ body {
 }
 
 .brand > b {
-    background: #145c43;
+    background: #52006d;
     color: white;
     border-radius: 13px;
     padding: 5px 13px;
-    font: 32px Amiri;
+    font: 32px Amiri;       
 }
 
 .brand strong {
     display: block;
-    color: #1d63dc;
+    color: #52006d;
     font-size: 17px;
 }
 
 .brand small {
     font: 14px Amiri;
-    color: #89988e;
+    color: #52006d;
 }
 
 .sidebar nav {
@@ -81,7 +81,7 @@ body {
 .sidebar nav button.active,
 .sidebar nav button:hover {
     background: #e8f2eb;
-    color: #1257ce;
+    color: #52006d;
 }
 
 .note {
@@ -154,8 +154,8 @@ h1 {
 }
 
 .hero {
-    background: #145c43;
-    color: #fff;
+    background: #52006d;
+    color: #ffffff;
     border-radius: 19px;
     padding: 32px 38px;
     display: flex;
@@ -171,7 +171,7 @@ h1 {
 
 .hero small {
     font: 17px Amiri;
-    color: #c5dfcd;
+    color: #ffffff;
 }
 
 .hero h2 {
@@ -182,7 +182,7 @@ h1 {
 
 .hero em {
     font: 32px Amiri;
-    color: #e7d6a9;
+    color: #f6ff00;
 }
 
 .hero p {
@@ -194,7 +194,7 @@ h1 {
 .light {
     border: 0;
     background: #fff;
-    color: #145c43;
+    color: #9f0000;
     padding: 12px 17px;
     border-radius: 9px;
     font-weight: bold;
@@ -204,13 +204,13 @@ h1 {
 .arch {
     width: 150px;
     height: 175px;
-    border: 1px solid #e8d8ad;
+    border: 3px solid #e8d8ad;
     border-radius: 90px 90px 10px 10px;
     display: grid;
     place-content: center;
     text-align: center;
     font: 26px Amiri;
-    color: #f3e5bf;
+    color: #ffffff;
     margin: 0 40px;
 }
 
@@ -287,18 +287,22 @@ h3 {
     border-radius: 13px;
     padding: 18px 22px;
     display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.daily-heading {
+    display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
 }
 
-.daily .arabic {
-    font: 30px Amiri;
-    color: #145c43;
-}
-
-.daily .latin {
-    font-size: 11px;
-    color: #87958b;
+.daily-label {
+    color: #89968d;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
 }
 
 .disclaimer,
@@ -365,7 +369,7 @@ h3 {
 
 .vocab-card .arabic {
     font: 27px Amiri;
-    color: #145c43;
+    color: #52006d;
 }
 
 .cardtop {
@@ -378,6 +382,7 @@ h3 {
     font-size: 10px;
     color: #8b9a90;
     margin: 2px 0 8px;
+    text-align: left;
 }
 
 .vocab-card .meaning {
@@ -724,10 +729,6 @@ footer {
     }
 
     .daily {
-        gap: 10px;
-    }
-
-    .daily .arabic {
-        font-size: 25px;
+        padding: 15px;
     }
 }
