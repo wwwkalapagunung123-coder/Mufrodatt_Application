@@ -23,6 +23,9 @@ function save() {
 
 function stats() {
     $('totalCount').textContent = vocab.length.toLocaleString('id-ID');
+    document.querySelectorAll('[data-total]').forEach(el => {
+        el.textContent = vocab.length.toLocaleString('id-ID');
+    });
     $('learnedCount').textContent = learned.size.toLocaleString('id-ID');
     $('favoriteCount').textContent = favorites.size.toLocaleString('id-ID');
 }

@@ -1,4 +1,4 @@
-/* Al-Lughah: 1.050 kata dan ungkapan. */
+/* Al-Lughah: 1.103 kata dan ungkapan. */
 window.VOCABULARY = [
   {
     "id": 1,
@@ -8398,6 +8398,430 @@ window.VOCABULARY = [
     "latin": "ma'a mir'āh",
     "meaning": "bersama cermin",
     "category": "Rumah dan perabotan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1051,
+    "arabic": "السَّلَامُ عَلَيْكُمْ",
+    "latin": "as-salāmu 'alaikum",
+    "meaning": "semoga keselamatan atas kalian (salam)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1052,
+    "arabic": "وَعَلَيْكُمُ السَّلَامُ",
+    "latin": "wa 'alaikumus salām",
+    "meaning": "dan atas kalian keselamatan (jawaban salam)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1053,
+    "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
+    "latin": "as-salāmu 'alaikum wa raḥmatullāhi wa barakātuh",
+    "meaning": "semoga keselamatan, rahmat, dan berkah Allah atas kalian",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1054,
+    "arabic": "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
+    "latin": "wa 'alaikumus salām wa raḥmatullāhi wa barakātuh",
+    "meaning": "jawaban salam lengkap",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1055,
+    "arabic": "مَرْحَبًا",
+    "latin": "marḥaban",
+    "meaning": "halo",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1056,
+    "arabic": "أَهْلًا وَسَهْلًا",
+    "latin": "ahlan wa sahlan",
+    "meaning": "selamat datang",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1057,
+    "arabic": "أَهْلًا بِكَ",
+    "latin": "ahlan bika",
+    "meaning": "selamat datang (untuk laki-laki)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1058,
+    "arabic": "أَهْلًا بِكِ",
+    "latin": "ahlan biki",
+    "meaning": "selamat datang (untuk perempuan)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1059,
+    "arabic": "صَبَاحُ الْخَيْرِ",
+    "latin": "shabāḥul khair",
+    "meaning": "selamat pagi",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1060,
+    "arabic": "صَبَاحُ النُّورِ",
+    "latin": "shabāḥun nūr",
+    "meaning": "selamat pagi (jawaban)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1061,
+    "arabic": "مَسَاءُ الْخَيْرِ",
+    "latin": "masā'ul khair",
+    "meaning": "selamat sore",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1062,
+    "arabic": "مَسَاءُ النُّورِ",
+    "latin": "masā'un nūr",
+    "meaning": "selamat sore (jawaban)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1063,
+    "arabic": "تُصْبِحُ عَلَى خَيْرٍ",
+    "latin": "tushbiḥu 'alā khair",
+    "meaning": "selamat malam, semoga paginya baik (untuk laki-laki)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1064,
+    "arabic": "تُصْبِحِينَ عَلَى خَيْرٍ",
+    "latin": "tushbiḥīna 'alā khair",
+    "meaning": "selamat malam, semoga paginya baik (untuk perempuan)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1065,
+    "arabic": "كَيْفَ حَالُكَ؟",
+    "latin": "kaifa ḥāluka?",
+    "meaning": "apa kabar? (untuk laki-laki)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1066,
+    "arabic": "كَيْفَ حَالُكِ؟",
+    "latin": "kaifa ḥāluki?",
+    "meaning": "apa kabar? (untuk perempuan)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1067,
+    "arabic": "بِخَيْرٍ",
+    "latin": "bikhair",
+    "meaning": "baik-baik saja",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1068,
+    "arabic": "الْحَمْدُ لِلَّهِ",
+    "latin": "al-ḥamdu lillāh",
+    "meaning": "segala puji bagi Allah",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1069,
+    "arabic": "وَأَنْتَ؟",
+    "latin": "wa anta?",
+    "meaning": "dan kamu? (untuk laki-laki)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1070,
+    "arabic": "وَأَنْتِ؟",
+    "latin": "wa anti?",
+    "meaning": "dan kamu? (untuk perempuan)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1071,
+    "arabic": "شُكْرًا",
+    "latin": "syukran",
+    "meaning": "terima kasih",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1072,
+    "arabic": "شُكْرًا جَزِيلًا",
+    "latin": "syukran jazīlan",
+    "meaning": "terima kasih banyak",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1073,
+    "arabic": "جَزَاكَ اللهُ خَيْرًا",
+    "latin": "jazākallāhu khairan",
+    "meaning": "semoga Allah membalasmu dengan kebaikan",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1074,
+    "arabic": "عَفْوًا",
+    "latin": "'afwan",
+    "meaning": "sama-sama",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1075,
+    "arabic": "آسِف",
+    "latin": "āsif",
+    "meaning": "maaf, saya menyesal",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1076,
+    "arabic": "مَعْذِرَةً",
+    "latin": "ma'ziratan",
+    "meaning": "mohon maaf",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1077,
+    "arabic": "تَفَضَّلْ",
+    "latin": "tafaḍḍal",
+    "meaning": "silakan (untuk laki-laki)",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1078,
+    "arabic": "تَفَضَّلِي",
+    "latin": "tafaḍḍalī",
+    "meaning": "silakan (untuk perempuan)",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1079,
+    "arabic": "مِنْ فَضْلِكَ",
+    "latin": "min faḍlika",
+    "meaning": "tolong (untuk laki-laki)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1080,
+    "arabic": "مِنْ فَضْلِكِ",
+    "latin": "min faḍliki",
+    "meaning": "tolong (untuk perempuan)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1081,
+    "arabic": "اِسْمَحْ لِي",
+    "latin": "ismaḥ lī",
+    "meaning": "permisi, izinkan saya",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1082,
+    "arabic": "نَعَمْ",
+    "latin": "na'am",
+    "meaning": "ya",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1083,
+    "arabic": "لَا",
+    "latin": "lā",
+    "meaning": "tidak",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1084,
+    "arabic": "حَسَنًا",
+    "latin": "ḥasanan",
+    "meaning": "baiklah",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1085,
+    "arabic": "مَعَ السَّلَامَةِ",
+    "latin": "ma'as salāmah",
+    "meaning": "selamat jalan, selamat tinggal",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1086,
+    "arabic": "إِلَى اللِّقَاءِ",
+    "latin": "ilal liqā'",
+    "meaning": "sampai jumpa",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1087,
+    "arabic": "أَرَاكَ لَاحِقًا",
+    "latin": "arāka lāḥiqan",
+    "meaning": "sampai jumpa nanti",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1088,
+    "arabic": "فِي أَمَانِ اللهِ",
+    "latin": "fī amānillāh",
+    "meaning": "semoga dalam lindungan Allah",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1089,
+    "arabic": "مَا اسْمُكَ؟",
+    "latin": "mā ismuka?",
+    "meaning": "siapa namamu? (untuk laki-laki)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1090,
+    "arabic": "مَا اسْمُكِ؟",
+    "latin": "mā ismuki?",
+    "meaning": "siapa namamu? (untuk perempuan)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1091,
+    "arabic": "اِسْمِي",
+    "latin": "ismī",
+    "meaning": "namaku",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1092,
+    "arabic": "مِنْ أَيْنَ أَنْتَ؟",
+    "latin": "min aina anta?",
+    "meaning": "kamu berasal dari mana? (untuk laki-laki)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1093,
+    "arabic": "مِنْ أَيْنَ أَنْتِ؟",
+    "latin": "min aina anti?",
+    "meaning": "kamu berasal dari mana? (untuk perempuan)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1094,
+    "arabic": "أَنَا مِنْ إِنْدُونِيسِيَا",
+    "latin": "anā min indūnīsiyā",
+    "meaning": "saya berasal dari Indonesia",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1095,
+    "arabic": "فُرْصَةٌ سَعِيدَةٌ",
+    "latin": "fursatun sa'īdah",
+    "meaning": "senang bertemu denganmu",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1096,
+    "arabic": "تَشَرَّفْنَا",
+    "latin": "tasyarrafnā",
+    "meaning": "senang berkenalan",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1097,
+    "arabic": "بَارَكَ اللهُ فِيكَ",
+    "latin": "bārakallāhu fīka",
+    "meaning": "semoga Allah memberkahimu",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1098,
+    "arabic": "مَبْرُوك",
+    "latin": "mabrūk",
+    "meaning": "selamat (atas keberhasilan)",
+    "category": "Salam dan sapaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1099,
+    "arabic": "بِالتَّوْفِيقِ",
+    "latin": "bittawfīq",
+    "meaning": "semoga sukses",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1100,
+    "arabic": "عِيدٌ مُبَارَكٌ",
+    "latin": "'īdun mubārak",
+    "meaning": "selamat hari raya",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1101,
+    "arabic": "كُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ",
+    "latin": "kullu 'āmin wa antum bikhair",
+    "meaning": "semoga kalian selalu baik tiap tahun (ucapan hari raya)",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1102,
+    "arabic": "تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ",
+    "latin": "taqabbalallāhu minnā wa minkum",
+    "meaning": "semoga Allah menerima amal kami dan kalian",
+    "category": "Salam dan sapaan",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1103,
+    "arabic": "شَفَاكَ اللهُ",
+    "latin": "syafākallāh",
+    "meaning": "semoga Allah menyembuhkanmu",
+    "category": "Salam dan sapaan",
     "kind": "Ungkapan"
   }
 ];

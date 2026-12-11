@@ -4,7 +4,7 @@ Isi paket:
 - index.html: struktur halaman
 - style.css: desain responsif hijau, putih, krem
 - app.js: pencarian, filter, flashcard, kuis, favorit, progres, dan suara
-- vocabulary.js: 1.050 entri kata dan ungkapan
+- vocabulary.js: 1.103 entri kata dan ungkapan
 
 CARA MENJALANKAN:
 1. Ekstrak Al-Lughah.zip.
@@ -17,4 +17,4 @@ CARA MENJALANKAN:
 Fitur inti berjalan tanpa instalasi. Koneksi internet hanya diperlukan untuk font Google. Favorit dan progres disimpan pada browser yang digunakan (localStorage).
 
 CATATAN DATA:
-Kamus berisi 1.050 entri: kata tunggal dan ungkapan pendek berbasis kata + preposisi. Ungkapan ditandai tersendiri. Transliterasi latin disederhanakan untuk pemula, bukan transliterasi akademik. Tinjau kembali materi dengan pengajar/kamus tepercaya sebelum digunakan sebagai materi resmi. Audio memanfaatkan suara Arab yang tersedia pada browser/perangkat; tidak semua perangkat memiliki suara Arab.
+Kamus berisi 1.103 entri: kata tunggal dan ungkapan pendek berbasis kata + preposisi. Ungkapan ditandai tersendiri. Transliterasi latin disederhanakan untuk pemula, bukan transliterasi akademik. Tinjau kembali materi dengan pengajar/kamus tepercaya sebelum digunakan sebagai materi resmi. Audio memanfaatkan suara Arab yang tersedia pada browser/perangkat; tidak semua perangkat memiliki suara Arab.
