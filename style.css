@@ -732,3 +732,42 @@ footer {
         padding: 15px;
     }
 }
+/* Banner Ungu Ramping pada Bagian Judul (.intro) Flashcard */
+/* Banner Ungu Ramping untuk Semua Bagian Judul (.intro) */
+.intro {
+    background: #52006d;
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 16px 24px;
+    margin: 0 0 18px;
+    box-shadow: 0 8px 20px rgba(82, 0, 109, 0.14);
+}
+
+.intro small {
+    color: #f6ff00;
+    font-size: 9px;
+}
+
+.intro h2 {
+    color: #ffffff;
+    font-size: 20px;
+    margin: 2px 0 4px;
+}
+
+.intro p {
+    color: #d0e1d6;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Aksen ungu untuk tombol suara agar senada */
+#flashSpeak {
+    border-color: #52006d;
+    color: #52006d;
+    font-weight: 600;
+}
+
+#flashSpeak:hover {
+    background: #52006d;
+    color: #ffffff;
+}

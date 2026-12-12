@@ -108,6 +108,55 @@ function speak(word) {
     };
     synthesis.speak(utterance);
 }
+const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+function sfx(type) {
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+
+    const now = audioCtx.currentTime;
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+
+    if (type === 'click') {
+        // Bunyi klik halus untuk tombol Sebelumnya, Berikutnya, Soal berikutnya
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(280, now + 0.06);
+        gain.gain.setValueAtTime(0.12, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+        osc.start(now);
+        osc.stop(now + 0.06);
+    } else if (type === 'flip') {
+        // Bunyi "wush" lembut saat membalik kartu
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(300, now);
+        osc.frequency.exponentialRampToValueAtTime(620, now + 0.09);
+        gain.gain.setValueAtTime(0.12, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+        osc.start(now);
+        osc.stop(now + 0.09);
+    } else if (type === 'correct') {
+        // Bunyi "ting-ting!" naik untuk jawaban kuis yang benar
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(587.33, now);       // Nada D5
+        osc.frequency.setValueAtTime(880, now + 0.1);    // Nada A5
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+        osc.start(now);
+        osc.stop(now + 0.32);
+    } else if (type === 'wrong') {
+        // Bunyi "tetot" rendah untuk jawaban kuis yang kurang tepat
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(175, now);
+        osc.frequency.linearRampToValueAtTime(135, now + 0.28);
+        gain.gain.setValueAtTime(0.14, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+        osc.start(now);
+        osc.stop(now + 0.28);
+    }
+}
 
 function template(v) {
     return `<article class="vocab-card"><div class="cardtop"><div class="arabic" lang="ar" dir="rtl">${esc(v.arabic)}</div><div><button class="iconbtn" data-speak="${v.id}">🔊</button> <button class="iconbtn ${favorites.has(v.id) ? 'faved' : ''}" data-fav="${v.id}">${favorites.has(v.id) ? '★' : '♡'}</button></div></div><div class="latin">${esc(v.latin)}</div><div class="meaning">${esc(v.meaning)}</div><span class="tag">${esc(v.category)}</span><span class="tag">${v.kind}</span></article>`;
@@ -211,16 +260,22 @@ function showFlash() {
 }
 
 function flip() {
+    sfx('flip');
     $('flashCard').classList.toggle('flipped');
 }
 
 $('flashCard').onclick = flip;
 $('flipCard').onclick = flip;
+$('flashSpeak').onclick = () => {
+    if (flashList.length) speak(flashList[flashIndex]);
+};
 $('flashNext').onclick = () => {
+    sfx('click');
     flashIndex = (flashIndex + 1) % flashList.length;
     showFlash();
 };
 $('flashPrev').onclick = () => {
+    sfx('click');
     flashIndex = (flashIndex - 1 + flashList.length) % flashList.length;
     showFlash();
 };
@@ -267,7 +322,12 @@ function answer(id, q) {
 
     answered = true;
     let ok = id === q.id;
-    if (ok) score++;
+    if (ok) {
+        score++;
+        sfx('correct');
+    } else {
+        sfx('wrong');
+    }
 
     $('quizOptions').querySelectorAll('button').forEach(button => {
         button.disabled = true;
@@ -285,6 +345,7 @@ function answer(id, q) {
 }
 
 $('quizNext').onclick = () => {
+    sfx('click');
     if (qIndex < 9) {
         qIndex++;
         question();
@@ -299,9 +360,7 @@ $('quizNext').onclick = () => {
                 : 'Tetap semangat belajar!';
         $('resultMessage').textContent = `Kamu menjawab ${score} dari 10 soal dengan benar.`;
     }
-};
-
-$('restartQuiz').onclick = startQuiz;
+}
 
 function init() {
     fillCats();
