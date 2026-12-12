@@ -5,9 +5,50 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="welcome.css">
     </head>
 
     <body>
+
+<!-- OPENING SCREEN -->
+<div id="welcomeScreen" class="welcome-screen">
+    <div class="welcome-content">
+
+        <div class="welcome-logo">اللغة</div>
+
+        <h1 class="welcome-title">AL-LUGHAH</h1>
+
+        <p class="welcome-subtitle">
+            MEDIA PEMBELAJARAN KOSAKATA BAHASA ARAB
+        </p>
+
+        <div class="welcome-line"></div>
+
+        <h2 class="welcome-arabic">
+            السَّلَامُ عَلَيْكُمْ
+        </h2>
+
+        <p class="welcome-greeting">
+            Assalamu’alaikum warahmatullahi wabarakatuh
+        </p>
+
+        <p class="welcome-description">
+            Selamat datang di Al-Lughah.
+            Mari mulai perjalanan belajar bahasa Arab!
+        </p>
+
+        <button id="startLearning" class="welcome-button">
+            MULAI BELAJAR <span>→</span>
+        </button>
+
+        <p class="welcome-footer">
+            Belajar Bahasa Arab dengan Mudah
+        </p>
+
+    </div>
+</div>
+
 <aside class="sidebar" id="sidebar">
     <div class="brand">
         <b>ل</b>
@@ -136,37 +177,151 @@
     </div>
     <p class="tip">Ucapkan kata Arabnya terlebih dahulu sebelum membalik kartu.</p>
 </section>
+
 <section id="quiz" class="view">
     <div class="intro">
         <small>UJI PEMAHAMANMU</small>
         <h2>Kuis bahasa Arab</h2>
-        <p>Pilih arti yang paling tepat dari kosakata yang ditampilkan.</p>
+        <p>Ukur kemampuan dan tingkatkan penguasaan kosakata bahasa Arabmu.</p>
     </div>
-    <div id="quizPanel" class="panel">
+
+    <!-- PERSIAPAN KUIS -->
+    <div id="quizSetup" class="panel">
+        <small>SELAMAT DATANG DI LATIHAN</small>
+        <h3>Siap untuk belajar?</h3>
+        <p>Masukkan nama dan pilih level kesulitan sebelum memulai.</p>
+
+        <label for="quizName">Nama pengguna</label>
+        <input id="quizName" type="text"
+            placeholder="Masukkan nama kamu"
+            maxlength="40">
+
+        <label for="quizLevel">Pilih level</label>
+        <select id="quizLevel">
+            <option value="Pemula">Pemula</option>
+            <option value="Menengah">Menengah</option>
+            <option value="Lanjutan">Lanjutan</option>
+        </select>
+
+        <div class="level-info" id="levelInfo">
+            Level Pemula: pelajari kosakata dasar bahasa Arab.
+        </div>
+
+        <button id="startQuiz" class="primary" type="button">
+            Mulai kuis →
+        </button>
+    </div>
+
+    <!-- PANEL KUIS -->
+    <div id="quizPanel" class="panel hidden">
         <div class="qtop">
-            <span>LATIHAN KOSAKATA</span>
+            <span id="quizUser"></span>
             <span id="quizCounter"></span>
         </div>
+
+        <div class="qtop">
+            <span id="quizLevelLabel"></span>
+            <span id="quizScoreLive">Skor: 0</span>
+        </div>
+
         <div class="track">
             <div id="quizProgress"></div>
         </div>
+
         <div class="question">
             <span>Apa arti dari kata berikut?</span>
             <strong id="quizArabic" lang="ar" dir="rtl"></strong>
             <small id="quizLatin"></small>
         </div>
+
         <div id="quizOptions" class="options"></div>
         <p id="quizFeedback"></p>
-        <button id="quizNext" class="primary" disabled>Soal berikutnya →</button>
+
+        <button id="quizNext" class="primary" disabled>
+            Soal berikutnya →
+        </button>
     </div>
+
+    <!-- HASIL KUIS -->
     <div id="quizResult" class="panel hidden">
         <small>HASIL LATIHAN</small>
         <h3 id="resultTitle"></h3>
+
+        <p id="resultUser"></p>
         <strong id="resultScore"></strong>
         <p id="resultMessage"></p>
-        <button id="restartQuiz" class="primary">Ulangi kuis</button>
+
+        <div class="result-detail">
+            <div>
+                <small>Level</small>
+                <b id="resultLevel"></b>
+            </div>
+            <div>
+                <small>Jawaban benar</small>
+                <b id="resultCorrect"></b>
+            </div>
+            <div>
+                <small>Jawaban salah</small>
+                <b id="resultWrong"></b>
+            </div>
+        </div>
+
+        <button id="backQuizSetup" class="primary" type="button">
+            Kembali ke persiapan
+        </button>
+    </div>
+
+    <!-- STATISTIK -->
+    <div class="panel quiz-statistics">
+        <small>PERKEMBANGAN BELAJAR</small>
+        <h3>Statistik kuis</h3>
+
+        <div class="stats">
+            <article>
+                <small>Total percobaan</small>
+                <b id="statAttempts">0</b>
+            </article>
+
+            <article>
+                <small>Total jawaban benar</small>
+                <b id="statCorrect">0</b>
+            </article>
+
+            <article>
+                <small>Rata-rata nilai</small>
+                <b id="statAverage">0</b>
+            </article>
+
+            <article>
+                <small>Nilai tertinggi</small>
+                <b id="statBest">0</b>
+            </article>
+        </div>
+
+<div class="history-toolbar">
+    <div>
+        <strong>Riwayat Pembelajaran</strong>
+        <small>Lihat hasil kuis yang pernah dikerjakan.</small>
+    </div>
+
+    <div class="history-actions">
+        <button type="button" id="refreshQuizStats">
+            ↻ Refresh
+        </button>
+
+        <button type="button" id="resetQuizStats">
+            Reset Data
+        </button>
+    </div>
+</div>
+
+        <h3>Riwayat kuis</h3>
+        <div id="quizHistory">
+            <p>Belum ada riwayat kuis.</p>
+        </div>
     </div>
 </section>
+
 
 <section id="favorites" class="view">
     <div class="intro">
@@ -180,8 +335,9 @@
     <div id="favoriteGrid" class="vocab-grid"></div>
 </section>
 </main>
-
+<script src="welcome.js"></script>
 <script src="vocabulary.js"></script>
 <script src="app.js"></script>
 </body>
+
 </html>
