@@ -28,7 +28,7 @@ body {
     position: fixed;
     inset: 0 auto 0 0;
     width: 235px;
-    background: url("download.jpg");
+    background: #1e001a;
     border-right: 1px solid #e7ece5;
     padding: 25px 18px;
     display: flex;
