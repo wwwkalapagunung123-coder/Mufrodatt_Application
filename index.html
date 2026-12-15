@@ -59,7 +59,8 @@
     </div>
     <nav>
         <button data-view="dashboard" class="active">⌂ Beranda</button>
-        <button data-view="dictionary">▤ Kamus kosakata</button>
+        <button data-view="lessons">＋ Kelola dan Tambah</button>
+        <button data-view="dictionary">▤ Kamus Kosakata</button>
         <button data-view="flashcards">▧ Flashcard</button>
         <button data-view="quiz">✎ Kuis</button>
         <button data-view="favorites">♡ Favorit</button>
@@ -124,6 +125,107 @@
     <p class="disclaimer">Catatan: transliterasi disederhanakan untuk pemula. Periksa pelafalan dan konteks kata dengan pengajar atau kamus tepercaya.</p>
 </section>
 
+<section id="lessons" class="view">
+    <div class="intro">
+        <small>مَرْحَبًا · BELAJAR BAHASA ARAB</small>
+        <h2>Materi & kosakata</h2>
+        <p>Pelajari sapaan, perkenalan, dan ungkapan sehari-hari. Tambahkan materi dan kosakata versimu sendiri.</p>
+    </div>
+
+    <div class="lesson-heading">
+        <div>
+            <h3>Pengelolaan Materi dan Kosakata</h3>
+            <p>Mulai dari ungkapan yang sering digunakan dalam percakapan.</p>
+        </div>
+        <span class="lesson-decoration" aria-hidden="true">أَبْجَدِيَّةٌ</span>
+    </div>
+    <div id="lessonGrid" class="lesson-grid"></div>
+
+    <div class="creation-grid">
+        <form id="vocabForm" class="panel creation-form">
+            <div class="form-heading">
+                <span class="form-icon" aria-hidden="true">✍️</span>
+                <div>
+                    <h3>Tambah kosakata</h3>
+                    <p>Isi satu kosakata, masukkan ke daftar, lalu ulangi untuk menambahkan lainnya.</p>
+                </div>
+            </div>
+            <div id="vocabEntries" class="entry-stack"></div>
+            <datalist id="categoryOptions"></datalist>
+            <button id="stageVocabEntries" class="secondary form-add-row" type="submit">＋ Tambah Kosakata</button>
+            <div id="vocabPending" class="pending-entries" aria-live="polite"></div>
+            <button id="saveVocabEntries" class="primary form-submit" type="button" disabled>Simpan</button>
+            <p id="vocabFormStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <form id="lessonForm" class="panel creation-form">
+            <div class="form-heading">
+                <span class="form-icon" aria-hidden="true">📖</span>
+                <div>
+                    <h3>Tambah materi</h3>
+                    <p>Isi satu materi, masukkan ke daftar, lalu ulangi untuk menambahkan lainnya.</p>
+                </div>
+            </div>
+            <div id="lessonEntries" class="entry-stack"></div>
+            <button id="stageLessonEntries" class="secondary form-add-row" type="submit">＋ Tambah Materi</button>
+            <div id="lessonPending" class="pending-entries" aria-live="polite"></div>
+            <button id="saveLessonEntries" class="primary form-submit" type="button" disabled>Simpan</button>
+            <p id="lessonFormStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+
+<div id="entryEditor" class="editor-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
+    <div class="editor-panel">
+        <button id="closeEditor" class="editor-close" type="button" aria-label="Tutup editor">×</button>
+        <h3 id="editorTitle">Ubah entri</h3>
+        <form id="editVocabForm" class="creation-form hidden">
+            <label for="editArabic">Tulisan Arab</label>
+            <input id="editArabic" name="arabic" lang="ar" dir="rtl" required maxlength="100">
+            <label for="editLatin">Transliterasi</label>
+            <input id="editLatin" name="latin" required maxlength="100">
+            <label for="editMeaning">Arti bahasa Indonesia</label>
+            <input id="editMeaning" name="meaning" required maxlength="160">
+            <label for="editCategory">Kategori</label>
+            <input id="editCategory" name="category" list="categoryOptions" required maxlength="50">
+            <label for="editKind">Jenis kosakata</label>
+            <select id="editKind" name="kind">
+                <option value="Kata">📝 Kata</option>
+                <option value="Ungkapan">💬 Ungkapan</option>
+            </select>
+            <label for="editVocabIcon">Ikon</label>
+            <select id="editVocabIcon" name="icon">
+                <option value="🗣️">🗣️ Percakapan</option>
+                <option value="🌅">🌅 Sapaan</option>
+                <option value="🤝">🤝 Perkenalan</option>
+                <option value="✨">✨ Ungkapan</option>
+                <option value="📚">📚 Belajar</option>
+            </select>
+            <p id="editVocabStatus" class="form-status" role="status"></p>
+            <button class="primary form-submit" type="submit">Simpan perubahan</button>
+        </form>
+        <form id="editLessonForm" class="creation-form hidden">
+            <label for="editLessonTitle">Judul materi</label>
+            <input id="editLessonTitle" name="title" required maxlength="80">
+            <label for="editLessonDescription">Deskripsi singkat</label>
+            <input id="editLessonDescription" name="description" required maxlength="140">
+            <label for="editLessonContent">Isi materi</label>
+            <textarea id="editLessonContent" name="content" required maxlength="1200" rows="5"></textarea>
+            <label for="editLessonIcon">Ikon materi</label>
+            <select id="editLessonIcon" name="icon">
+                <option value="🌙">🌙 Salam</option>
+                <option value="🌅">🌅 Sapaan</option>
+                <option value="🤝">🤝 Perkenalan</option>
+                <option value="💬">💬 Percakapan</option>
+                <option value="✨">✨ Ungkapan</option>
+                <option value="📚">📚 Belajar</option>
+            </select>
+            <p id="editLessonStatus" class="form-status" role="status"></p>
+            <button class="primary form-submit" type="submit">Simpan perubahan</button>
+        </form>
+    </div>
+</div>
+
 <section id="dictionary" class="view">
     <div class="intro">
         <small><span data-total>1.103</span> KATA & UNGKAPAN</small>
@@ -132,12 +234,12 @@
     </div><div class="filters">
         <input id="searchInput" placeholder="Cari bahasa Arab atau Indonesia...">
         <select id="categoryFilter">
-            <option value="">Semua kategori</option>
+            <option value=""> Semua kategori </option>
         </select>
         <select id="kindFilter">
             <option value="">Semua tipe</option>
-            <option>Kata</option>
-            <option>Ungkapan</option>
+            <option value="Kata">📝 Kata</option>
+            <option value="Ungkapan">💬 Ungkapan</option>
         </select>
     </div>
     <div class="result"><span id="resultCount">

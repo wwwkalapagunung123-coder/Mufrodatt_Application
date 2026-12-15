@@ -1,6 +1,38 @@
 const $ = id => document.getElementById(id);
-const vocab = window.VOCABULARY || [];
+const baseVocabulary = window.VOCABULARY || [];
+const customVocabulary = JSON.parse(
+    localStorage.getItem('allughah_custom_vocab') || '[]'
+);
+let vocabularyState = JSON.parse(
+    localStorage.getItem('allughah_vocabulary_state') || '{"overrides":{},"deletedIds":[]}'
+);
+let deletedVocabIds = new Set(vocabularyState.deletedIds || []);
+const vocab = [
+    ...baseVocabulary
+        .filter(word => !deletedVocabIds.has(word.id))
+        .map(word => ({ ...word, ...(vocabularyState.overrides[word.id] || {}) })),
+    ...customVocabulary
+];
 const PAGE = 18;
+const CATEGORY_ICONS = {
+    'Anggota tubuh': '🧍',
+    'Keluarga': '👨‍👩‍👧‍👦',
+    'Sekolah dan pendidikan': '🏫',
+    'Rumah dan perabotan': '🛋️',
+    'Makanan dan minuman': '🍽️',
+    'Hewan': '🐾',
+    'Tumbuhan dan alam': '🌿',
+    'Kata kerja': '⚡',
+    'Kata sifat': '✨',
+    'Waktu dan angka': '⏰',
+    'Tempat dan transportasi': '🚌',
+    'Aktivitas sehari-hari': '🗓️',
+    'Salam dan sapaan': '👋'
+};
+const KIND_ICONS = {
+    'Kata': '📝',
+    'Ungkapan': '💬'
+};
 
 let page = 1;
 let flashIndex = 0;
@@ -14,12 +46,54 @@ let favorites = new Set(
     JSON.parse(localStorage.getItem('allughah_fav') || '[]')
 );
 
+const defaultLessons = [
+    {
+        id: 'greetings',
+        icon: '🌙',
+        title: 'Salam dan sapaan',
+        description: 'Mulai percakapan dengan salam dan sapaan sederhana.',
+        category: 'Salam dan sapaan',
+        content: 'Ucapkan السَّلَامُ عَلَيْكُمْ (as-salāmu ‘alaikum) saat bertemu. Jawabannya: وَعَلَيْكُمُ السَّلَامُ (wa ‘alaikumus-salām).\n\nSapaan waktu: صَبَاحُ الْخَيْرِ (ṣabāḥul-khair) untuk pagi hari dan مَسَاءُ الْخَيْرِ (masā’ul-khair) untuk sore atau malam hari.'
+    },
+    {
+        id: 'introductions',
+        icon: '🤝',
+        title: 'Berkenalan',
+        description: 'Perkenalkan nama dan tanyakan kabar lawan bicara.',
+        category: 'Salam dan sapaan',
+        content: 'Tanyakan nama dengan مَا اسْمُكَ؟ (mā ismuka?) kepada laki-laki atau مَا اسْمُكِ؟ (mā ismuki?) kepada perempuan.\n\nJawab: اِسْمِي ... (ismī ...) yang berarti “nama saya ...”. Untuk menanyakan kabar, gunakan كَيْفَ حَالُكَ؟ (kaifa ḥāluka?) kepada laki-laki atau كَيْفَ حَالُكِ؟ (kaifa ḥāluki?) kepada perempuan.'
+    },
+    {
+        id: 'daily-expressions',
+        icon: '💬',
+        title: 'Ungkapan sehari-hari',
+        description: 'Gunakan ungkapan sopan dalam percakapan harian.',
+        category: 'Salam dan sapaan',
+        content: 'شُكْرًا (syukran) berarti “terima kasih”, sedangkan عَفْوًا (‘afwan) dapat berarti “sama-sama” atau “permisi”.\n\nSaat berpamitan, ucapkan مَعَ السَّلَامَةِ (ma‘as-salāmah), yang berarti “sampai jumpa”. Dengarkan pelafalan melalui ikon suara pada kosakata.'
+    }
+];
+const customLessons = JSON.parse(
+    localStorage.getItem('allughah_custom_lessons') || '[]'
+);
+let lessonState = JSON.parse(
+    localStorage.getItem('allughah_lesson_state') || '{"overrides":{},"deletedIds":[]}'
+);
+let deletedLessonIds = new Set(lessonState.deletedIds || []);
+const lessons = [
+    ...defaultLessons
+        .filter(lesson => !deletedLessonIds.has(lesson.id))
+        .map(lesson => ({ ...lesson, ...(lessonState.overrides[lesson.id] || {}) })),
+    ...customLessons
+];
+
 // Progres belajar selalu dimulai dari 0 setiap aplikasi dibuka
 let learned = new Set();
 localStorage.removeItem('allughah_learn');
 
-const categories = [...new Set(vocab.map(v => v.category))];
-const sortedVocab = [...vocab].sort((a, b) => a.id - b.id);
+let categories = [...new Set(vocab.map(v => v.category))];
+const sortedVocab = baseVocabulary
+    .filter(word => !deletedVocabIds.has(word.id))
+    .sort((a, b) => a.id - b.id);
 
 const vocabLevelMap = new Map(
     sortedVocab.map((v, index) => {
@@ -38,6 +112,8 @@ const vocabLevelMap = new Map(
         return [v.id, level];
     })
 );
+
+customVocabulary.forEach(v => vocabLevelMap.set(v.id, 'Pemula'));
 
 function save() {
     localStorage.setItem('allughah_fav', JSON.stringify([...favorites]));
@@ -58,12 +134,24 @@ function stats() {
 
 function fillCats() {
     ['categoryFilter', 'flashCategory'].forEach(id => {
+        const select = $(id);
+        const selected = select.value;
+        select.replaceChildren(select.options[0]);
         categories.forEach(category => {
-            let option = document.createElement('option');
+            const option = document.createElement('option');
             option.value = category;
-            option.textContent = category;
-            $(id).append(option);
+            option.textContent = `${categoryIcon(category)} ${category}`;
+            select.append(option);
         });
+        select.value = categories.includes(selected) ? selected : '';
+    });
+
+    $('categoryOptions').replaceChildren();
+    categories.forEach(category => {
+        const option = document.createElement('option');
+        option.value = category;
+        option.label = `${categoryIcon(category)} ${category}`;
+        $('categoryOptions').append(option);
     });
 }
 
@@ -78,7 +166,8 @@ function go(name) {
 
     $('pageTitle').textContent = ({
         dashboard: 'Selamat datang!',
-        dictionary: 'Kamus kosakata',
+        lessons: 'Materi & Kosakata',
+        dictionary: 'Kamus Kosakata',
         flashcards: 'Flashcard',
         quiz: 'Kuis bahasa Arab',
         favorites: 'Kosakata favorit'
@@ -87,6 +176,7 @@ function go(name) {
     $('sidebar').classList.remove('open');
 
     if (name === 'dictionary') renderDict();
+    if (name === 'lessons') renderLessons();
     if (name === 'favorites') renderFav();
     if (name === 'flashcards') setupFlash();
 }
@@ -115,6 +205,14 @@ function esc(s) {
         '"': '&quot;',
         "'": '&#39;'
     }[c]));
+}
+
+function categoryIcon(category) {
+    return CATEGORY_ICONS[category] || '📚';
+}
+
+function kindIcon(kind) {
+    return KIND_ICONS[kind] || '📖';
 }
 
 function speak(word) {
@@ -187,9 +285,9 @@ function sfx(type) {
 function template(v) {
     return `<article class="vocab-card">
         <div class="cardtop">
-            <div class="arabic" lang="ar" dir="rtl">${esc(v.arabic)}</div>
+            <div class="word-title"><span class="word-icon" aria-hidden="true">${esc(v.icon || '🗣️')}</span><div class="arabic" lang="ar" dir="rtl">${esc(v.arabic)}</div></div>
             <div>
-                <button class="iconbtn" data-speak="${v.id}">🔊</button>
+                <button class="iconbtn" type="button" aria-label="Dengarkan ${esc(v.latin)}" data-speak="${v.id}">🔊</button>
                 <button class="iconbtn ${favorites.has(v.id) ? 'faved' : ''}" data-fav="${v.id}">
                     ${favorites.has(v.id) ? '★' : '♡'}
                 </button>
@@ -197,8 +295,12 @@ function template(v) {
         </div>
         <div class="latin">${esc(v.latin)}</div>
         <div class="meaning">${esc(v.meaning)}</div>
-        <span class="tag">${esc(v.category)}</span>
-        <span class="tag">${v.kind}</span>
+        <span class="tag category-tag"><span aria-hidden="true">${categoryIcon(v.category)}</span>${esc(v.category)}</span>
+        <span class="tag kind-tag"><span aria-hidden="true">${kindIcon(v.kind)}</span>${esc(v.kind)}</span>
+        <div class="entry-management">
+            <button type="button" class="entry-edit" data-edit-vocab="${esc(v.id)}">✎ Ubah</button>
+            <button type="button" class="entry-delete" data-delete-vocab="${esc(v.id)}">Hapus</button>
+        </div>
     </article>`;
 }
 
@@ -229,6 +331,22 @@ function bind(root, onFavoriteChange) {
                 ? renderFav()
                 : renderDict();
         };
+    });
+
+    root.querySelectorAll('[data-edit-vocab]').forEach(button => {
+        button.onclick = () => openEditor('vocab', button.dataset.editVocab);
+    });
+
+    root.querySelectorAll('[data-delete-vocab]').forEach(button => {
+        button.onclick = () => deleteVocabulary(button.dataset.deleteVocab);
+    });
+
+    root.querySelectorAll('[data-edit-lesson]').forEach(button => {
+        button.onclick = () => openEditor('lesson', button.dataset.editLesson);
+    });
+
+    root.querySelectorAll('[data-delete-lesson]').forEach(button => {
+        button.onclick = () => deleteLesson(button.dataset.deleteLesson);
     });
 }
 
@@ -299,6 +417,502 @@ function renderFav() {
 
     bind($('favoriteGrid'));
 }
+
+function renderLessons() {
+    $('lessonGrid').innerHTML = lessons.map(lesson => {
+        const examples = vocab
+            .filter(word => word.category === lesson.category)
+            .slice(0, 3);
+
+        return `<details class="lesson-card">
+            <summary>
+                <span class="lesson-icon" aria-hidden="true">${esc(lesson.icon || '📖')}</span>
+                <span class="lesson-summary">
+                    <strong>${esc(lesson.title)}</strong>
+                    <small>${esc(lesson.description)}</small>
+                </span>
+                <span class="lesson-arrow" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="lesson-content">
+                <p>${esc(lesson.content)}</p>
+                ${examples.length ? `<h4>Kosakata terkait</h4>
+                    <div class="lesson-examples">${examples.map(word => `
+                        <div class="lesson-example">
+                            <span class="arabic" lang="ar" dir="rtl">${esc(word.arabic)}</span>
+                            <span>${esc(word.latin)} · ${esc(word.meaning)}</span>
+                            <button class="iconbtn" type="button" aria-label="Dengarkan ${esc(word.latin)}" data-speak="${word.id}">🔊</button>
+                        </div>`).join('')}
+                    </div>` : ''}
+            </div>
+            <div class="lesson-management">
+                <button type="button" class="entry-edit" data-edit-lesson="${esc(lesson.id)}">✎ Ubah materi</button>
+                <button type="button" class="entry-delete" data-delete-lesson="${esc(lesson.id)}">Hapus materi</button>
+            </div>
+        </details>`;
+    }).join('');
+
+    bind($('lessonGrid'));
+}
+
+function refreshContentViews() {
+    categories = [...new Set(vocab.map(word => word.category))];
+    fillCats();
+    stats();
+
+    if ($('dictionary').classList.contains('active')) renderDict();
+    if ($('favorites').classList.contains('active')) renderFav();
+    if ($('lessons').classList.contains('active')) renderLessons();
+    if ($('flashcards').classList.contains('active')) setupFlash();
+    if (vocab.length) renderWordOfDay(vocab[0]);
+}
+
+function saveVocabularyState(nextState) {
+    try {
+        localStorage.setItem('allughah_vocabulary_state', JSON.stringify(nextState));
+        vocabularyState = nextState;
+        deletedVocabIds = new Set(nextState.deletedIds);
+        return true;
+    } catch (error) {
+        console.error(error);
+        alert('Perubahan kosakata tidak dapat disimpan di browser ini.');
+        return false;
+    }
+}
+
+function saveLessonState(nextState) {
+    try {
+        localStorage.setItem('allughah_lesson_state', JSON.stringify(nextState));
+        lessonState = nextState;
+        deletedLessonIds = new Set(nextState.deletedIds);
+        return true;
+    } catch (error) {
+        console.error(error);
+        alert('Perubahan materi tidak dapat disimpan di browser ini.');
+        return false;
+    }
+}
+
+function saveCustomVocabulary(nextItems) {
+    try {
+        localStorage.setItem('allughah_custom_vocab', JSON.stringify(nextItems));
+        customVocabulary.splice(0, customVocabulary.length, ...nextItems);
+        return true;
+    } catch (error) {
+        console.error(error);
+        alert('Kosakata tidak dapat disimpan di browser ini.');
+        return false;
+    }
+}
+
+function saveCustomLessons(nextItems) {
+    try {
+        localStorage.setItem('allughah_custom_lessons', JSON.stringify(nextItems));
+        customLessons.splice(0, customLessons.length, ...nextItems);
+        return true;
+    } catch (error) {
+        console.error(error);
+        alert('Materi tidak dapat disimpan di browser ini.');
+        return false;
+    }
+}
+
+function openEditor(type, id) {
+    const isVocab = type === 'vocab';
+    const entry = (isVocab ? vocab : lessons).find(item => String(item.id) === String(id));
+    if (!entry) return;
+
+    editingVocabId = isVocab ? entry.id : null;
+    editingLessonId = isVocab ? null : entry.id;
+    $('editVocabForm').classList.toggle('hidden', !isVocab);
+    $('editLessonForm').classList.toggle('hidden', isVocab);
+    $('editorTitle').textContent = isVocab ? 'Ubah kosakata' : 'Ubah materi';
+
+    if (isVocab) {
+        const fields = {
+            arabic: 'editArabic',
+            latin: 'editLatin',
+            meaning: 'editMeaning',
+            category: 'editCategory',
+            kind: 'editKind',
+            icon: 'editVocabIcon'
+        };
+        Object.entries(fields).forEach(([key, id]) => {
+            $(id).value = entry[key] || (key === 'icon' ? '🗣️' : '');
+        });
+        $('editVocabStatus').textContent = '';
+    } else {
+        $('editLessonTitle').value = entry.title;
+        $('editLessonDescription').value = entry.description;
+        $('editLessonContent').value = entry.content;
+        $('editLessonIcon').value = entry.icon || '📚';
+        $('editLessonStatus').textContent = '';
+    }
+
+    $('entryEditor').classList.remove('hidden');
+    (isVocab ? $('editArabic') : $('editLessonTitle')).focus();
+}
+
+function closeEditor() {
+    $('entryEditor').classList.add('hidden');
+    editingVocabId = null;
+    editingLessonId = null;
+}
+
+function deleteVocabulary(id) {
+    const word = vocab.find(item => String(item.id) === String(id));
+    if (!word || !confirm(`Hapus kosakata "${word.arabic} — ${word.meaning}"?`)) return;
+
+    const isBase = baseVocabulary.some(item => item.id === word.id);
+    if (isBase) {
+        const nextState = {
+            overrides: { ...vocabularyState.overrides },
+            deletedIds: [...new Set([...deletedVocabIds, word.id])]
+        };
+        delete nextState.overrides[word.id];
+        if (!saveVocabularyState(nextState)) return;
+    } else {
+        const nextItems = customVocabulary.filter(item => item.id !== word.id);
+        if (!saveCustomVocabulary(nextItems)) return;
+    }
+
+    const index = vocab.findIndex(item => item.id === word.id);
+    if (index !== -1) vocab.splice(index, 1);
+    favorites.delete(word.id);
+    learned.delete(word.id);
+    vocabLevelMap.delete(word.id);
+    save();
+    refreshContentViews();
+}
+
+function deleteLesson(id) {
+    const lesson = lessons.find(item => String(item.id) === String(id));
+    if (!lesson || !confirm(`Hapus materi "${lesson.title}"?`)) return;
+
+    const isDefault = defaultLessons.some(item => item.id === lesson.id);
+    if (isDefault) {
+        const nextState = {
+            overrides: { ...lessonState.overrides },
+            deletedIds: [...new Set([...deletedLessonIds, lesson.id])]
+        };
+        delete nextState.overrides[lesson.id];
+        if (!saveLessonState(nextState)) return;
+    } else {
+        const nextItems = customLessons.filter(item => item.id !== lesson.id);
+        if (!saveCustomLessons(nextItems)) return;
+    }
+
+    const index = lessons.findIndex(item => item.id === lesson.id);
+    if (index !== -1) lessons.splice(index, 1);
+    renderLessons();
+}
+
+function nextVocabId() {
+    return Math.max(0, ...vocab.map(word => Number(word.id) || 0)) + 1;
+}
+
+let vocabRowSequence = 0;
+let lessonRowSequence = 0;
+let editingVocabId = null;
+let editingLessonId = null;
+
+function addVocabEntryRow() {
+    const container = $('vocabEntries');
+    const rowId = `vocab-${++vocabRowSequence}`;
+    const row = document.createElement('fieldset');
+    row.className = 'entry-row vocab-entry';
+    row.innerHTML = `
+        <legend>Kosakata ${container.children.length + 1}</legend>
+        <label for="${rowId}-arabic">Tulisan Arab</label>
+        <input id="${rowId}-arabic" name="arabic" lang="ar" dir="rtl" required maxlength="100" placeholder="مَرْحَبًا">
+        <label for="${rowId}-latin">Transliterasi</label>
+        <input id="${rowId}-latin" name="latin" required maxlength="100" placeholder="marhaban">
+        <label for="${rowId}-meaning">Arti bahasa Indonesia</label>
+        <input id="${rowId}-meaning" name="meaning" required maxlength="160" placeholder="Selamat datang">
+        <label for="${rowId}-category">Kategori</label>
+        <input id="${rowId}-category" name="category" list="categoryOptions" required maxlength="50" placeholder="Salam dan sapaan">
+        <label for="${rowId}-kind">Jenis</label>
+        <select id="${rowId}-kind" name="kind">
+            <option value="Kata">📝 Kata</option>
+            <option value="Ungkapan">💬 Ungkapan</option>
+        </select>
+        <label for="${rowId}-icon">Ikon</label>
+        <select id="${rowId}-icon" name="icon">
+            <option value="🗣️">🗣️ Percakapan</option>
+            <option value="🌅">🌅 Sapaan</option>
+            <option value="🤝">🤝 Perkenalan</option>
+            <option value="✨">✨ Ungkapan</option>
+            <option value="📚">📚 Belajar</option>
+        </select>`;
+    container.append(row);
+}
+
+function addLessonEntryRow() {
+    const container = $('lessonEntries');
+    const rowId = `lesson-${++lessonRowSequence}`;
+    const row = document.createElement('fieldset');
+    row.className = 'entry-row lesson-entry';
+    row.innerHTML = `
+        <legend>Materi ${container.children.length + 1}</legend>
+        <label for="${rowId}-title">Judul materi</label>
+        <input id="${rowId}-title" name="title" required maxlength="80" placeholder="Contoh: Sapaan di pagi hari">
+        <label for="${rowId}-description">Deskripsi singkat</label>
+        <input id="${rowId}-description" name="description" required maxlength="140" placeholder="Ungkapan untuk memulai percakapan">
+        <label class="full-row" for="${rowId}-content">Isi materi</label>
+        <textarea class="full-row" id="${rowId}-content" name="content" required maxlength="1200" rows="4" placeholder="Tuliskan penjelasan atau contoh kalimat Arab..."></textarea>
+        <label for="${rowId}-icon">Ikon materi</label>
+        <select id="${rowId}-icon" name="icon">
+            <option value="🌙">🌙 Salam</option>
+            <option value="🌅">🌅 Sapaan</option>
+            <option value="🤝">🤝 Perkenalan</option>
+            <option value="💬">💬 Percakapan</option>
+            <option value="✨">✨ Ungkapan</option>
+            <option value="📚">📚 Belajar</option>
+        </select>`;
+    container.append(row);
+}
+
+addVocabEntryRow();
+addLessonEntryRow();
+
+const pendingVocabulary = [];
+const pendingLessons = [];
+
+function renderPendingVocabulary() {
+    $('vocabPending').innerHTML = pendingVocabulary.length
+        ? `<h4 class="pending-heading">Entri kosakata sementara (${pendingVocabulary.length})</h4>
+            ${pendingVocabulary.map((entry, index) => `
+                <article class="pending-entry">
+                    <span class="pending-icon" aria-hidden="true">${esc(entry.icon || '🗣️')}</span>
+                    <div class="pending-copy">
+                        <strong lang="ar" dir="rtl">${esc(entry.arabic)}</strong>
+                        <small>${esc(entry.latin)} · ${esc(entry.meaning)} · ${categoryIcon(entry.category)} ${esc(entry.category)}</small>
+                    </div>
+                    <button class="pending-remove" type="button" data-remove-pending-vocab="${index}" aria-label="Keluarkan kosakata dari daftar">×</button>
+                </article>`).join('')}`
+        : '<p class="pending-empty">Kosakata yang dimasukkan akan muncul di daftar ini untuk ditinjau.</p>';
+
+    $('saveVocabEntries').disabled = pendingVocabulary.length === 0;
+    $('saveVocabEntries').textContent = pendingVocabulary.length
+        ? `Konfirmasi & Simpan ${pendingVocabulary.length} Kosakata`
+        : 'Konfirmasi & Simpan';
+
+    $('vocabPending').querySelectorAll('[data-remove-pending-vocab]').forEach(button => {
+        button.onclick = () => {
+            pendingVocabulary.splice(Number(button.dataset.removePendingVocab), 1);
+            renderPendingVocabulary();
+        };
+    });
+}
+
+function renderPendingLessons() {
+    $('lessonPending').innerHTML = pendingLessons.length
+        ? `<h4 class="pending-heading">Entri materi sementara (${pendingLessons.length})</h4>
+            ${pendingLessons.map((lesson, index) => `
+                <article class="pending-entry">
+                    <span class="pending-icon" aria-hidden="true">${esc(lesson.icon || '📖')}</span>
+                    <div class="pending-copy">
+                        <strong>${esc(lesson.title)}</strong>
+                        <small>${esc(lesson.description)}</small>
+                    </div>
+                    <button class="pending-remove" type="button" data-remove-pending-lesson="${index}" aria-label="Keluarkan materi dari daftar">×</button>
+                </article>`).join('')}`
+        : '<p class="pending-empty">Materi yang dimasukkan akan muncul di daftar ini untuk ditinjau.</p>';
+
+    $('saveLessonEntries').disabled = pendingLessons.length === 0;
+    $('saveLessonEntries').textContent = pendingLessons.length
+        ? `Konfirmasi & Simpan ${pendingLessons.length} Materi`
+        : 'Konfirmasi & Simpan';
+
+    $('lessonPending').querySelectorAll('[data-remove-pending-lesson]').forEach(button => {
+        button.onclick = () => {
+            pendingLessons.splice(Number(button.dataset.removePendingLesson), 1);
+            renderPendingLessons();
+        };
+    });
+}
+
+$('vocabForm').addEventListener('submit', event => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const entries = [...$('vocabEntries').querySelectorAll('.vocab-entry')].map(row => {
+        const value = name => row.querySelector(`[name="${name}"]`).value.trim();
+        return {
+            arabic: value('arabic'),
+            latin: value('latin'),
+            meaning: value('meaning'),
+            category: value('category'),
+            kind: value('kind'),
+            icon: value('icon')
+        };
+    });
+
+    if (entries.some(entry => !entry.arabic || !entry.latin || !entry.meaning || !entry.category)) {
+        $('vocabFormStatus').textContent = 'Lengkapi semua kolom pada setiap baris kosakata.';
+        return;
+    }
+
+    pendingVocabulary.push(...entries);
+    form.reset();
+    $('vocabEntries').replaceChildren();
+    addVocabEntryRow();
+    renderPendingVocabulary();
+    $('vocabFormStatus').textContent =
+        `${entries.length} kosakata masuk daftar sementara. Tinjau, lalu konfirmasi untuk menyimpan.`;
+});
+
+$('lessonForm').addEventListener('submit', event => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const entries = [...$('lessonEntries').querySelectorAll('.lesson-entry')].map(row => {
+        const value = name => row.querySelector(`[name="${name}"]`).value.trim();
+        return {
+            icon: value('icon'),
+            title: value('title'),
+            description: value('description'),
+            content: value('content'),
+            category: ''
+        };
+    });
+
+    if (entries.some(lesson => !lesson.title || !lesson.description || !lesson.content)) {
+        $('lessonFormStatus').textContent = 'Lengkapi judul, deskripsi, dan isi pada setiap baris materi.';
+        return;
+    }
+
+    pendingLessons.push(...entries);
+    form.reset();
+    $('lessonEntries').replaceChildren();
+    addLessonEntryRow();
+    renderPendingLessons();
+    $('lessonFormStatus').textContent =
+        `${entries.length} materi masuk daftar sementara. Tinjau, lalu konfirmasi untuk menyimpan.`;
+});
+
+$('saveVocabEntries').onclick = () => {
+    if (!pendingVocabulary.length) return;
+    if (!confirm(`Simpan ${pendingVocabulary.length} kosakata ke kamus?`)) return;
+
+    let id = nextVocabId();
+    const entries = pendingVocabulary.map(entry => ({ ...entry, id: id++ }));
+    if (!saveCustomVocabulary([...customVocabulary, ...entries])) return;
+
+    vocab.push(...entries);
+    entries.forEach(entry => vocabLevelMap.set(entry.id, 'Pemula'));
+    const count = entries.length;
+    pendingVocabulary.length = 0;
+    renderPendingVocabulary();
+    refreshContentViews();
+    $('vocabFormStatus').textContent = `${count} kosakata berhasil disimpan ke kamus.`;
+};
+
+$('saveLessonEntries').onclick = () => {
+    if (!pendingLessons.length) return;
+    if (!confirm(`Simpan ${pendingLessons.length} materi ke koleksi?`)) return;
+
+    const timestamp = Date.now();
+    const entries = pendingLessons.map((lesson, index) => ({
+        ...lesson,
+        id: `custom-${timestamp}-${index}`
+    }));
+    if (!saveCustomLessons([...customLessons, ...entries])) return;
+
+    lessons.push(...entries);
+    const count = entries.length;
+    pendingLessons.length = 0;
+    renderPendingLessons();
+    renderLessons();
+    $('lessonFormStatus').textContent = `${count} materi berhasil disimpan ke koleksi.`;
+};
+
+$('editVocabForm').addEventListener('submit', event => {
+    event.preventDefault();
+    if (editingVocabId === null) return;
+
+    const entry = vocab.find(item => String(item.id) === String(editingVocabId));
+    if (!entry) return;
+
+    const values = new FormData(event.currentTarget);
+    const updated = {
+        arabic: String(values.get('arabic')).trim(),
+        latin: String(values.get('latin')).trim(),
+        meaning: String(values.get('meaning')).trim(),
+        category: String(values.get('category')).trim(),
+        kind: String(values.get('kind')),
+        icon: String(values.get('icon'))
+    };
+
+    if (Object.values(updated).some(value => !value)) {
+        $('editVocabStatus').textContent = 'Semua kolom kosakata harus diisi.';
+        return;
+    }
+
+    const isBase = baseVocabulary.some(item => item.id === entry.id);
+    if (isBase) {
+        const nextState = {
+            ...vocabularyState,
+            overrides: { ...vocabularyState.overrides, [entry.id]: updated }
+        };
+        if (!saveVocabularyState(nextState)) return;
+    } else {
+        const nextItems = customVocabulary.map(item =>
+            item.id === entry.id ? { ...item, ...updated } : item
+        );
+        if (!saveCustomVocabulary(nextItems)) return;
+    }
+
+    Object.assign(entry, updated);
+    closeEditor();
+    refreshContentViews();
+});
+
+$('editLessonForm').addEventListener('submit', event => {
+    event.preventDefault();
+    if (editingLessonId === null) return;
+
+    const lesson = lessons.find(item => String(item.id) === String(editingLessonId));
+    if (!lesson) return;
+
+    const values = new FormData(event.currentTarget);
+    const updated = {
+        title: String(values.get('title')).trim(),
+        description: String(values.get('description')).trim(),
+        content: String(values.get('content')).trim(),
+        icon: String(values.get('icon'))
+    };
+
+    if (Object.values(updated).some(value => !value)) {
+        $('editLessonStatus').textContent = 'Semua kolom materi harus diisi.';
+        return;
+    }
+
+    const isDefault = defaultLessons.some(item => item.id === lesson.id);
+    if (isDefault) {
+        const nextState = {
+            ...lessonState,
+            overrides: { ...lessonState.overrides, [lesson.id]: updated }
+        };
+        if (!saveLessonState(nextState)) return;
+    } else {
+        const nextItems = customLessons.map(item =>
+            item.id === lesson.id ? { ...item, ...updated } : item
+        );
+        if (!saveCustomLessons(nextItems)) return;
+    }
+
+    Object.assign(lesson, updated);
+    closeEditor();
+    renderLessons();
+});
+
+$('closeEditor').onclick = closeEditor;
+$('entryEditor').onclick = event => {
+    if (event.target === $('entryEditor')) closeEditor();
+};
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !$('entryEditor').classList.contains('hidden')) {
+        closeEditor();
+    }
+});
 
 function setupFlash() {
     flashList = vocab.filter(v =>
