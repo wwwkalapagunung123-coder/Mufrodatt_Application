@@ -1,4 +1,4 @@
-/* Al-Lughah: 1.103 kata dan ungkapan. */
+/* Al-Lughah: 2.223 kata dan ungkapan. */
 window.VOCABULARY = [
   {
     "id": 1,
@@ -8823,5 +8823,8965 @@ window.VOCABULARY = [
     "meaning": "semoga Allah menyembuhkanmu",
     "category": "Salam dan sapaan",
     "kind": "Ungkapan"
+  },
+  {
+    "id": 1104,
+    "arabic": "أَنَا طَالِب",
+    "latin": "anā thālib",
+    "meaning": "saya seorang siswa/mahasiswa",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1105,
+    "arabic": "أَنَا طَالِبَة",
+    "latin": "anā thālibah",
+    "meaning": "saya seorang siswi/mahasiswi",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1106,
+    "arabic": "أَنَا مُعَلِّم",
+    "latin": "anā mu'allim",
+    "meaning": "saya seorang guru (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1107,
+    "arabic": "أَنَا مُعَلِّمَة",
+    "latin": "anā mu'allimah",
+    "meaning": "saya seorang guru (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1108,
+    "arabic": "هَلْ أَنْتَ طَالِب؟",
+    "latin": "hal anta thālib?",
+    "meaning": "apakah kamu seorang siswa? (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1109,
+    "arabic": "هَلْ أَنْتِ طَالِبَة؟",
+    "latin": "hal anti thālibah?",
+    "meaning": "apakah kamu seorang siswi? (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1110,
+    "arabic": "مَنْ أَنْتَ؟",
+    "latin": "man anta?",
+    "meaning": "siapa kamu? (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1111,
+    "arabic": "مَنْ أَنْتِ؟",
+    "latin": "man anti?",
+    "meaning": "siapa kamu? (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1112,
+    "arabic": "اِسْمِي مُحَمَّد",
+    "latin": "ismī muhammad",
+    "meaning": "namaku Muhammad",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1113,
+    "arabic": "اِسْمِي أَحْمَد",
+    "latin": "ismī ahmad",
+    "meaning": "namaku Ahmad",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1114,
+    "arabic": "اِسْمِي فَاطِمَة",
+    "latin": "ismī fāthimah",
+    "meaning": "namaku Fatimah",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1115,
+    "arabic": "اِسْمِي عَائِشَة",
+    "latin": "ismī 'ā'isyah",
+    "meaning": "namaku Aisyah",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1116,
+    "arabic": "أَنَا مِنْ جَاكَرْتَا",
+    "latin": "anā min jākartā",
+    "meaning": "saya berasal dari Jakarta",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1117,
+    "arabic": "أَنَا مِنْ جَاوَا",
+    "latin": "anā min jāwā",
+    "meaning": "saya berasal dari Jawa",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1118,
+    "arabic": "أَنَا مِنْ سُومَطْرَة",
+    "latin": "anā min sūmathrah",
+    "meaning": "saya berasal dari Sumatra",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1119,
+    "arabic": "أَنَا مِنْ بَالِي",
+    "latin": "anā min bālī",
+    "meaning": "saya berasal dari Bali",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1120,
+    "arabic": "أَسْكُنُ فِي الْقَرْيَة",
+    "latin": "askunu fil qaryah",
+    "meaning": "saya tinggal di desa",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1121,
+    "arabic": "أَسْكُنُ فِي الْمَدِينَة",
+    "latin": "askunu fil madīnah",
+    "meaning": "saya tinggal di kota",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1122,
+    "arabic": "أَيْنَ تَسْكُنُ؟",
+    "latin": "aina taskun?",
+    "meaning": "kamu tinggal di mana? (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1123,
+    "arabic": "أَيْنَ تَسْكُنِينَ؟",
+    "latin": "aina taskunīn?",
+    "meaning": "kamu tinggal di mana? (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1124,
+    "arabic": "عُمْرِي عِشْرُونَ سَنَة",
+    "latin": "'umrī 'isyrūna sanah",
+    "meaning": "umurku dua puluh tahun",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1125,
+    "arabic": "كَمْ عُمْرُكَ؟",
+    "latin": "kam 'umruka?",
+    "meaning": "berapa umurmu? (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1126,
+    "arabic": "كَمْ عُمْرُكِ؟",
+    "latin": "kam 'umruki?",
+    "meaning": "berapa umurmu? (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1127,
+    "arabic": "مَاذَا تَدْرُسُ؟",
+    "latin": "mādzā tadrus?",
+    "meaning": "apa yang kamu pelajari?",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1128,
+    "arabic": "أَيْنَ تَدْرُسُ؟",
+    "latin": "aina tadrus?",
+    "meaning": "kamu belajar di mana?",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1129,
+    "arabic": "أَدْرُسُ فِي الْجَامِعَة",
+    "latin": "adrusu fil jāmi'ah",
+    "meaning": "saya kuliah di universitas",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1130,
+    "arabic": "أَدْرُسُ اللُّغَةَ الْعَرَبِيَّة",
+    "latin": "adrusul lughatal 'arabiyyah",
+    "meaning": "saya belajar bahasa Arab",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1131,
+    "arabic": "أَنَا فِي السَّنَةِ الثَّانِيَة",
+    "latin": "anā fis sanatits tsāniyah",
+    "meaning": "saya di tahun kedua",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1132,
+    "arabic": "مَا مِهْنَتُكَ؟",
+    "latin": "mā mihnatuka?",
+    "meaning": "apa pekerjaanmu? (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1133,
+    "arabic": "مَا مِهْنَتُكِ؟",
+    "latin": "mā mihnatuki?",
+    "meaning": "apa pekerjaanmu? (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1134,
+    "arabic": "أَنَا أَعْمَلُ فِي مَكْتَب",
+    "latin": "anā a'malu fī maktab",
+    "meaning": "saya bekerja di kantor",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1135,
+    "arabic": "هَذَا صَدِيقِي",
+    "latin": "hādzā shadīqī",
+    "meaning": "ini temanku (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1136,
+    "arabic": "هَذِهِ صَدِيقَتِي",
+    "latin": "hādzihi shadīqatī",
+    "meaning": "ini temanku (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1137,
+    "arabic": "هَذَا زَمِيلِي فِي الْفَصْل",
+    "latin": "hādzā zamīlī fil fashl",
+    "meaning": "ini teman sekelasku",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1138,
+    "arabic": "هَذَا أَخِي",
+    "latin": "hādzā akhī",
+    "meaning": "ini saudara laki-lakiku",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1139,
+    "arabic": "هَذِهِ أُخْتِي",
+    "latin": "hādzihi ukhtī",
+    "meaning": "ini saudara perempuanku",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1140,
+    "arabic": "هَذَا أَبِي",
+    "latin": "hādzā abī",
+    "meaning": "ini ayahku",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1141,
+    "arabic": "هَذِهِ أُمِّي",
+    "latin": "hādzihi ummī",
+    "meaning": "ini ibuku",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1142,
+    "arabic": "عَائِلَتِي كَبِيرَة",
+    "latin": "'ā'ilatī kabīrah",
+    "meaning": "keluargaku besar",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1143,
+    "arabic": "عِنْدِي أَخ وَاحِد",
+    "latin": "'indī akh wāhid",
+    "meaning": "saya punya satu saudara laki-laki",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1144,
+    "arabic": "عِنْدِي أُخْتَان",
+    "latin": "'indī ukhtān",
+    "meaning": "saya punya dua saudara perempuan",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1145,
+    "arabic": "أَنَا الِابْنُ الْأَكْبَر",
+    "latin": "anal ibnul akbar",
+    "meaning": "saya anak sulung",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1146,
+    "arabic": "أَنَا الِابْنُ الْأَصْغَر",
+    "latin": "anal ibnul ashghar",
+    "meaning": "saya anak bungsu",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1147,
+    "arabic": "أَعِيشُ مَعَ أُسْرَتِي",
+    "latin": "a'īsyu ma'a usratī",
+    "meaning": "saya tinggal bersama keluargaku",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1148,
+    "arabic": "أَنَا مُسْلِم",
+    "latin": "anā muslim",
+    "meaning": "saya seorang muslim",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1149,
+    "arabic": "أَنَا مُسْلِمَة",
+    "latin": "anā muslimah",
+    "meaning": "saya seorang muslimah",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1150,
+    "arabic": "أَنَا إِنْدُونِيسِيّ",
+    "latin": "anā indūnīsiyy",
+    "meaning": "saya orang Indonesia (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1151,
+    "arabic": "أَنَا إِنْدُونِيسِيَّة",
+    "latin": "anā indūnīsiyyah",
+    "meaning": "saya orang Indonesia (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1152,
+    "arabic": "أَنَا مُتَزَوِّج",
+    "latin": "anā mutazawwij",
+    "meaning": "saya sudah menikah (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1153,
+    "arabic": "أَنَا مُتَزَوِّجَة",
+    "latin": "anā mutazawwijah",
+    "meaning": "saya sudah menikah (perempuan)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1154,
+    "arabic": "أَنَا غَيْرُ مُتَزَوِّج",
+    "latin": "anā ghairu mutazawwij",
+    "meaning": "saya belum menikah (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1155,
+    "arabic": "أَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا",
+    "latin": "atakallamul 'arabiyyata qalīlan",
+    "meaning": "saya berbicara bahasa Arab sedikit",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1156,
+    "arabic": "أَتَكَلَّمُ الْإِنْدُونِيسِيَّة",
+    "latin": "atakallamul indūnīsiyyah",
+    "meaning": "saya berbicara bahasa Indonesia",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1157,
+    "arabic": "هَلْ تَتَكَلَّمُ الْإِنْجِلِيزِيَّة؟",
+    "latin": "hal tatakallamul injilīziyyah?",
+    "meaning": "apakah kamu berbicara bahasa Inggris?",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1158,
+    "arabic": "مَا هِوَايَتُكَ؟",
+    "latin": "mā hiwāyatuka?",
+    "meaning": "apa hobimu? (laki-laki)",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1159,
+    "arabic": "هِوَايَتِي الْقِرَاءَة",
+    "latin": "hiwāyatī al-qirā'ah",
+    "meaning": "hobiku membaca",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1160,
+    "arabic": "هِوَايَتِي كُرَةُ الْقَدَم",
+    "latin": "hiwāyatī kuratul qadam",
+    "meaning": "hobiku sepak bola",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1161,
+    "arabic": "أُحِبُّ الْقِرَاءَة",
+    "latin": "uhibbul qirā'ah",
+    "meaning": "saya suka membaca",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1162,
+    "arabic": "أَنَا سَعِيدٌ بِلِقَائِكَ",
+    "latin": "anā sa'īdun biliqā'ika",
+    "meaning": "saya senang bertemu denganmu",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1163,
+    "arabic": "تَشَرَّفْتُ بِمَعْرِفَتِكَ",
+    "latin": "tasyarraftu bima'rifatik",
+    "meaning": "saya merasa terhormat mengenalmu",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1164,
+    "arabic": "دَعْنِي أُعَرِّفْكَ بِنَفْسِي",
+    "latin": "da'nī u'arrifka binafsī",
+    "meaning": "izinkan saya memperkenalkan diri",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1165,
+    "arabic": "أُقَدِّمُ لَكَ صَدِيقِي",
+    "latin": "uqaddimu laka shadīqī",
+    "meaning": "saya perkenalkan temanku padamu",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1166,
+    "arabic": "مَا رَقْمُ هَاتِفِكَ؟",
+    "latin": "mā raqmu hātifika?",
+    "meaning": "berapa nomor teleponmu?",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1167,
+    "arabic": "رَقْمُ هَاتِفِي",
+    "latin": "raqmu hātifī",
+    "meaning": "nomor teleponku",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1168,
+    "arabic": "عُنْوَانِي",
+    "latin": "'unwānī",
+    "meaning": "alamatku",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1169,
+    "arabic": "بَرِيدِي الْإِلِكْتُرُونِيّ",
+    "latin": "barīdī al-iliktrūniyy",
+    "meaning": "email saya",
+    "category": "Perkenalan diri",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 1170,
+    "arabic": "أَنَا",
+    "latin": "anā",
+    "meaning": "saya",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1171,
+    "arabic": "أَنْتَ",
+    "latin": "anta",
+    "meaning": "kamu (laki-laki)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1172,
+    "arabic": "أَنْتِ",
+    "latin": "anti",
+    "meaning": "kamu (perempuan)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1173,
+    "arabic": "هُوَ",
+    "latin": "huwa",
+    "meaning": "dia (laki-laki)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1174,
+    "arabic": "هِيَ",
+    "latin": "hiya",
+    "meaning": "dia (perempuan)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1175,
+    "arabic": "نَحْنُ",
+    "latin": "nahnu",
+    "meaning": "kami/kita",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1176,
+    "arabic": "أَنْتُمْ",
+    "latin": "antum",
+    "meaning": "kalian (laki-laki)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1177,
+    "arabic": "أَنْتُنَّ",
+    "latin": "antunna",
+    "meaning": "kalian (perempuan)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1178,
+    "arabic": "هُمْ",
+    "latin": "hum",
+    "meaning": "mereka (laki-laki)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1179,
+    "arabic": "هُنَّ",
+    "latin": "hunna",
+    "meaning": "mereka (perempuan)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1180,
+    "arabic": "أَنْتُمَا",
+    "latin": "antumā",
+    "meaning": "kalian berdua",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1181,
+    "arabic": "هُمَا",
+    "latin": "humā",
+    "meaning": "mereka berdua",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1182,
+    "arabic": "هَذَا",
+    "latin": "hādzā",
+    "meaning": "ini (laki-laki)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1183,
+    "arabic": "هَذِهِ",
+    "latin": "hādzihi",
+    "meaning": "ini (perempuan)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1184,
+    "arabic": "ذَلِكَ",
+    "latin": "dzālika",
+    "meaning": "itu (laki-laki)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1185,
+    "arabic": "تِلْكَ",
+    "latin": "tilka",
+    "meaning": "itu (perempuan)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1186,
+    "arabic": "هُنَا",
+    "latin": "hunā",
+    "meaning": "di sini",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1187,
+    "arabic": "هُنَاكَ",
+    "latin": "hunāka",
+    "meaning": "di sana",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1188,
+    "arabic": "الَّذِي",
+    "latin": "alladzī",
+    "meaning": "yang (laki-laki)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1189,
+    "arabic": "الَّتِي",
+    "latin": "allatī",
+    "meaning": "yang (perempuan)",
+    "category": "Kata ganti dan penunjuk",
+    "kind": "Kata"
+  },
+  {
+    "id": 1190,
+    "arabic": "مَنْ",
+    "latin": "man",
+    "meaning": "siapa",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1191,
+    "arabic": "مَا",
+    "latin": "mā",
+    "meaning": "apa",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1192,
+    "arabic": "مَاذَا",
+    "latin": "mādzā",
+    "meaning": "apa (yang)",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1193,
+    "arabic": "أَيْنَ",
+    "latin": "aina",
+    "meaning": "di mana",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1194,
+    "arabic": "مِنْ أَيْنَ",
+    "latin": "min aina",
+    "meaning": "dari mana",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1195,
+    "arabic": "إِلَى أَيْنَ",
+    "latin": "ilā aina",
+    "meaning": "ke mana",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1196,
+    "arabic": "مَتَى",
+    "latin": "matā",
+    "meaning": "kapan",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1197,
+    "arabic": "كَيْفَ",
+    "latin": "kaifa",
+    "meaning": "bagaimana",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1198,
+    "arabic": "كَمْ",
+    "latin": "kam",
+    "meaning": "berapa",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1199,
+    "arabic": "بِكَمْ",
+    "latin": "bikam",
+    "meaning": "berapa harganya",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1200,
+    "arabic": "لِمَاذَا",
+    "latin": "limādzā",
+    "meaning": "mengapa",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1201,
+    "arabic": "لِمَنْ",
+    "latin": "liman",
+    "meaning": "milik siapa",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1202,
+    "arabic": "أَيّ",
+    "latin": "ayy",
+    "meaning": "yang mana",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1203,
+    "arabic": "هَلْ",
+    "latin": "hal",
+    "meaning": "apakah",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1204,
+    "arabic": "أَمْ",
+    "latin": "am",
+    "meaning": "atau (dalam pertanyaan)",
+    "category": "Kata tanya",
+    "kind": "Kata"
+  },
+  {
+    "id": 1205,
+    "arabic": "لَوْن",
+    "latin": "lawn",
+    "meaning": "warna",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1206,
+    "arabic": "أَحْمَر",
+    "latin": "ahmar",
+    "meaning": "merah",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1207,
+    "arabic": "أَزْرَق",
+    "latin": "azraq",
+    "meaning": "biru",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1208,
+    "arabic": "أَخْضَر",
+    "latin": "akhdhar",
+    "meaning": "hijau",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1209,
+    "arabic": "أَصْفَر",
+    "latin": "ashfar",
+    "meaning": "kuning",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1210,
+    "arabic": "أَسْوَد",
+    "latin": "aswad",
+    "meaning": "hitam",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1211,
+    "arabic": "أَبْيَض",
+    "latin": "abyadh",
+    "meaning": "putih",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1212,
+    "arabic": "بُرْتُقَالِيّ",
+    "latin": "burtuqāliyy",
+    "meaning": "oranye",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1213,
+    "arabic": "بَنَفْسَجِيّ",
+    "latin": "banafsajiyy",
+    "meaning": "ungu",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1214,
+    "arabic": "وَرْدِيّ",
+    "latin": "wardiyy",
+    "meaning": "merah muda",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1215,
+    "arabic": "بُنِّيّ",
+    "latin": "bunniyy",
+    "meaning": "cokelat",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1216,
+    "arabic": "رَمَادِيّ",
+    "latin": "ramādiyy",
+    "meaning": "abu-abu",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1217,
+    "arabic": "ذَهَبِيّ",
+    "latin": "dzahabiyy",
+    "meaning": "warna emas",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1218,
+    "arabic": "فِضِّيّ",
+    "latin": "fidhdhiyy",
+    "meaning": "warna perak",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1219,
+    "arabic": "فَاتِح",
+    "latin": "fātih",
+    "meaning": "muda (warna)",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1220,
+    "arabic": "غَامِق",
+    "latin": "ghāmiq",
+    "meaning": "tua/gelap (warna)",
+    "category": "Warna",
+    "kind": "Kata"
+  },
+  {
+    "id": 1221,
+    "arabic": "مَلَابِس",
+    "latin": "malābis",
+    "meaning": "pakaian",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1222,
+    "arabic": "قَمِيص",
+    "latin": "qamīsh",
+    "meaning": "kemeja",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1223,
+    "arabic": "بَنْطَلُون",
+    "latin": "banthalūn",
+    "meaning": "celana",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1224,
+    "arabic": "ثَوْب",
+    "latin": "tsawb",
+    "meaning": "baju/jubah",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1225,
+    "arabic": "جُبَّة",
+    "latin": "jubbah",
+    "meaning": "jubah",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1226,
+    "arabic": "فُسْتَان",
+    "latin": "fustān",
+    "meaning": "gaun",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1227,
+    "arabic": "تَنُّورَة",
+    "latin": "tannūrah",
+    "meaning": "rok",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1228,
+    "arabic": "بَدْلَة",
+    "latin": "badlah",
+    "meaning": "jas/setelan",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1229,
+    "arabic": "رِبَاط",
+    "latin": "ribāth",
+    "meaning": "dasi",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1230,
+    "arabic": "سُتْرَة",
+    "latin": "sutrah",
+    "meaning": "jaket",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1231,
+    "arabic": "مِعْطَف",
+    "latin": "mi'thaf",
+    "meaning": "mantel",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1232,
+    "arabic": "حِزَام",
+    "latin": "hizām",
+    "meaning": "ikat pinggang",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1233,
+    "arabic": "حِذَاء",
+    "latin": "hidzā'",
+    "meaning": "sepatu",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1234,
+    "arabic": "جَوْرَب",
+    "latin": "jawrab",
+    "meaning": "kaus kaki",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1235,
+    "arabic": "صَنْدَل",
+    "latin": "shandal",
+    "meaning": "sandal",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1236,
+    "arabic": "قُبَّعَة",
+    "latin": "qubba'ah",
+    "meaning": "topi",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1237,
+    "arabic": "قَلَنْسُوَة",
+    "latin": "qalansuwah",
+    "meaning": "peci",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1238,
+    "arabic": "عِمَامَة",
+    "latin": "'imāmah",
+    "meaning": "serban",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1239,
+    "arabic": "حِجَاب",
+    "latin": "hijāb",
+    "meaning": "jilbab",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1240,
+    "arabic": "خِمَار",
+    "latin": "khimār",
+    "meaning": "kerudung",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1241,
+    "arabic": "عَبَاءَة",
+    "latin": "'abā'ah",
+    "meaning": "abaya",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1242,
+    "arabic": "إِزَار",
+    "latin": "izār",
+    "meaning": "sarung",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1243,
+    "arabic": "شَال",
+    "latin": "syāl",
+    "meaning": "selendang",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1244,
+    "arabic": "قُفَّاز",
+    "latin": "quffāz",
+    "meaning": "sarung tangan",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1245,
+    "arabic": "مِنْدِيل",
+    "latin": "mindīl",
+    "meaning": "saputangan",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1246,
+    "arabic": "نَظَّارَة",
+    "latin": "nazhzhārah",
+    "meaning": "kacamata",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1247,
+    "arabic": "سَاعَةُ يَد",
+    "latin": "sā'atu yad",
+    "meaning": "jam tangan",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1248,
+    "arabic": "خَاتَم",
+    "latin": "khātam",
+    "meaning": "cincin",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1249,
+    "arabic": "قِلَادَة",
+    "latin": "qilādah",
+    "meaning": "kalung",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1250,
+    "arabic": "ثَوْبُ نَوْم",
+    "latin": "tsawbu nawm",
+    "meaning": "piyama",
+    "category": "Pakaian dan aksesori",
+    "kind": "Kata"
+  },
+  {
+    "id": 1251,
+    "arabic": "طَبِيب",
+    "latin": "thabīb",
+    "meaning": "dokter",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1252,
+    "arabic": "طَبِيبُ أَسْنَان",
+    "latin": "thabību asnān",
+    "meaning": "dokter gigi",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1253,
+    "arabic": "مُمَرِّض",
+    "latin": "mumarridh",
+    "meaning": "perawat",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1254,
+    "arabic": "صَيْدَلِيّ",
+    "latin": "shaydaliyy",
+    "meaning": "apoteker",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1255,
+    "arabic": "مُهَنْدِس",
+    "latin": "muhandis",
+    "meaning": "insinyur",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1256,
+    "arabic": "مُبَرْمِج",
+    "latin": "mubarmij",
+    "meaning": "programmer",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1257,
+    "arabic": "مُحَاسِب",
+    "latin": "muhāsib",
+    "meaning": "akuntan",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1258,
+    "arabic": "مُحَامِي",
+    "latin": "muhāmī",
+    "meaning": "pengacara",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1259,
+    "arabic": "قَاضِي",
+    "latin": "qādhī",
+    "meaning": "hakim",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1260,
+    "arabic": "شُرْطِيّ",
+    "latin": "syurthiyy",
+    "meaning": "polisi",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1261,
+    "arabic": "جُنْدِيّ",
+    "latin": "jundiyy",
+    "meaning": "tentara",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1262,
+    "arabic": "طَيَّار",
+    "latin": "thayyār",
+    "meaning": "pilot",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1263,
+    "arabic": "سَائِق",
+    "latin": "sā'iq",
+    "meaning": "sopir",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1264,
+    "arabic": "تَاجِر",
+    "latin": "tājir",
+    "meaning": "pedagang",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1265,
+    "arabic": "بَائِع",
+    "latin": "bā'i'",
+    "meaning": "penjual",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1266,
+    "arabic": "فَلَّاح",
+    "latin": "fallāh",
+    "meaning": "petani",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1267,
+    "arabic": "صَيَّاد",
+    "latin": "shayyād",
+    "meaning": "nelayan/pemburu",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1268,
+    "arabic": "نَجَّار",
+    "latin": "najjār",
+    "meaning": "tukang kayu",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1269,
+    "arabic": "حَدَّاد",
+    "latin": "haddād",
+    "meaning": "pandai besi",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1270,
+    "arabic": "بَنَّاء",
+    "latin": "bannā'",
+    "meaning": "tukang bangunan",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1271,
+    "arabic": "خَيَّاط",
+    "latin": "khayyāth",
+    "meaning": "penjahit",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1272,
+    "arabic": "خَبَّاز",
+    "latin": "khabbāz",
+    "meaning": "pembuat roti",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1273,
+    "arabic": "طَبَّاخ",
+    "latin": "thabbākh",
+    "meaning": "juru masak",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1274,
+    "arabic": "حَلَّاق",
+    "latin": "hallāq",
+    "meaning": "tukang cukur",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1275,
+    "arabic": "مِيكَانِيكِيّ",
+    "latin": "mīkānīkiyy",
+    "meaning": "montir",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1276,
+    "arabic": "سَبَّاك",
+    "latin": "sabbāk",
+    "meaning": "tukang ledeng",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1277,
+    "arabic": "مُدِير",
+    "latin": "mudīr",
+    "meaning": "direktur",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1278,
+    "arabic": "مُوَظَّف",
+    "latin": "muwazhzhaf",
+    "meaning": "pegawai",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1279,
+    "arabic": "عَامِل",
+    "latin": "'āmil",
+    "meaning": "pekerja",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1280,
+    "arabic": "رَئِيس",
+    "latin": "ra'īs",
+    "meaning": "ketua/presiden",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1281,
+    "arabic": "وَزِير",
+    "latin": "wazīr",
+    "meaning": "menteri",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1282,
+    "arabic": "سَفِير",
+    "latin": "safīr",
+    "meaning": "duta besar",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1283,
+    "arabic": "صَحَفِيّ",
+    "latin": "shahafiyy",
+    "meaning": "wartawan",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1284,
+    "arabic": "كَاتِب",
+    "latin": "kātib",
+    "meaning": "penulis",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1285,
+    "arabic": "شَاعِر",
+    "latin": "syā'ir",
+    "meaning": "penyair",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1286,
+    "arabic": "رَسَّام",
+    "latin": "rassām",
+    "meaning": "pelukis",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1287,
+    "arabic": "فَنَّان",
+    "latin": "fannān",
+    "meaning": "seniman",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1288,
+    "arabic": "مُغَنٍّ",
+    "latin": "mughannin",
+    "meaning": "penyanyi",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1289,
+    "arabic": "مُتَرْجِم",
+    "latin": "mutarjim",
+    "meaning": "penerjemah",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1290,
+    "arabic": "مُرْشِد",
+    "latin": "mursyid",
+    "meaning": "pemandu",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1291,
+    "arabic": "لَاعِب",
+    "latin": "lā'ib",
+    "meaning": "pemain",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1292,
+    "arabic": "مُدَرِّب",
+    "latin": "mudarrib",
+    "meaning": "pelatih",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1293,
+    "arabic": "عَالِم",
+    "latin": "'ālim",
+    "meaning": "ilmuwan/ulama",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1294,
+    "arabic": "إِمَام",
+    "latin": "imām",
+    "meaning": "imam",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1295,
+    "arabic": "دَاعِيَة",
+    "latin": "dā'iyah",
+    "meaning": "pendakwah",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1296,
+    "arabic": "حَارِس",
+    "latin": "hāris",
+    "meaning": "penjaga",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1297,
+    "arabic": "نَادِل",
+    "latin": "nādil",
+    "meaning": "pelayan restoran",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1298,
+    "arabic": "رَاعِي",
+    "latin": "rā'ī",
+    "meaning": "penggembala",
+    "category": "Pekerjaan dan profesi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1299,
+    "arabic": "إِنْدُونِيسِيَا",
+    "latin": "indūnīsiyā",
+    "meaning": "Indonesia",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1300,
+    "arabic": "مَالِيزِيَا",
+    "latin": "mālīziyā",
+    "meaning": "Malaysia",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1301,
+    "arabic": "سِنْغَافُورَة",
+    "latin": "singhāfūrah",
+    "meaning": "Singapura",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1302,
+    "arabic": "تَايْلَانْد",
+    "latin": "tāylānd",
+    "meaning": "Thailand",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1303,
+    "arabic": "الْفِلِبِّين",
+    "latin": "al-filibbīn",
+    "meaning": "Filipina",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1304,
+    "arabic": "الصِّين",
+    "latin": "ash-shīn",
+    "meaning": "Tiongkok",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1305,
+    "arabic": "الْيَابَان",
+    "latin": "al-yābān",
+    "meaning": "Jepang",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1306,
+    "arabic": "كُورِيَا",
+    "latin": "kūriyā",
+    "meaning": "Korea",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1307,
+    "arabic": "الْهِنْد",
+    "latin": "al-hind",
+    "meaning": "India",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1308,
+    "arabic": "بَاكِسْتَان",
+    "latin": "bākistān",
+    "meaning": "Pakistan",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1309,
+    "arabic": "إِيرَان",
+    "latin": "īrān",
+    "meaning": "Iran",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1310,
+    "arabic": "تُرْكِيَا",
+    "latin": "turkiyā",
+    "meaning": "Turki",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1311,
+    "arabic": "السُّعُودِيَّة",
+    "latin": "as-su'ūdiyyah",
+    "meaning": "Arab Saudi",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1312,
+    "arabic": "مِصْر",
+    "latin": "mishr",
+    "meaning": "Mesir",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1313,
+    "arabic": "سُورِيَا",
+    "latin": "sūriyā",
+    "meaning": "Suriah",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1314,
+    "arabic": "الْعِرَاق",
+    "latin": "al-'irāq",
+    "meaning": "Irak",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1315,
+    "arabic": "الْأُرْدُن",
+    "latin": "al-urdun",
+    "meaning": "Yordania",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1316,
+    "arabic": "فِلَسْطِين",
+    "latin": "filasthīn",
+    "meaning": "Palestina",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1317,
+    "arabic": "لُبْنَان",
+    "latin": "lubnān",
+    "meaning": "Lebanon",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1318,
+    "arabic": "الْيَمَن",
+    "latin": "al-yaman",
+    "meaning": "Yaman",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1319,
+    "arabic": "عُمَان",
+    "latin": "'umān",
+    "meaning": "Oman",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1320,
+    "arabic": "الْكُوَيْت",
+    "latin": "al-kuwayt",
+    "meaning": "Kuwait",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1321,
+    "arabic": "قَطَر",
+    "latin": "qathar",
+    "meaning": "Qatar",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1322,
+    "arabic": "الْإِمَارَات",
+    "latin": "al-imārāt",
+    "meaning": "Uni Emirat Arab",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1323,
+    "arabic": "الْبَحْرَيْن",
+    "latin": "al-bahrayn",
+    "meaning": "Bahrain",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1324,
+    "arabic": "الْمَغْرِب",
+    "latin": "al-maghrib",
+    "meaning": "Maroko",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1325,
+    "arabic": "تُونِس",
+    "latin": "tūnis",
+    "meaning": "Tunisia",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1326,
+    "arabic": "الْجَزَائِر",
+    "latin": "al-jazā'ir",
+    "meaning": "Aljazair",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1327,
+    "arabic": "لِيبِيَا",
+    "latin": "lībiyā",
+    "meaning": "Libya",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1328,
+    "arabic": "السُّودَان",
+    "latin": "as-sūdān",
+    "meaning": "Sudan",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1329,
+    "arabic": "أُسْتُرَالِيَا",
+    "latin": "ustrāliyā",
+    "meaning": "Australia",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1330,
+    "arabic": "أَمْرِيكَا",
+    "latin": "amrīkā",
+    "meaning": "Amerika",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1331,
+    "arabic": "كَنَدَا",
+    "latin": "kanadā",
+    "meaning": "Kanada",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1332,
+    "arabic": "بِرِيطَانِيَا",
+    "latin": "birīthāniyā",
+    "meaning": "Inggris Raya",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1333,
+    "arabic": "فَرَنْسَا",
+    "latin": "faransā",
+    "meaning": "Prancis",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1334,
+    "arabic": "أَلْمَانِيَا",
+    "latin": "almāniyā",
+    "meaning": "Jerman",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1335,
+    "arabic": "إِيطَالِيَا",
+    "latin": "īthāliyā",
+    "meaning": "Italia",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1336,
+    "arabic": "إِسْبَانِيَا",
+    "latin": "isbāniyā",
+    "meaning": "Spanyol",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1337,
+    "arabic": "رُوسِيَا",
+    "latin": "rūsiyā",
+    "meaning": "Rusia",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1338,
+    "arabic": "مَكَّةُ الْمُكَرَّمَة",
+    "latin": "makkatul mukarramah",
+    "meaning": "Mekah",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1339,
+    "arabic": "الْمَدِينَةُ الْمُنَوَّرَة",
+    "latin": "al-madīnatul munawwarah",
+    "meaning": "Madinah",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1340,
+    "arabic": "الْقُدْس",
+    "latin": "al-quds",
+    "meaning": "Yerusalem",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1341,
+    "arabic": "الْقَاهِرَة",
+    "latin": "al-qāhirah",
+    "meaning": "Kairo",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1342,
+    "arabic": "بَغْدَاد",
+    "latin": "baghdād",
+    "meaning": "Baghdad",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1343,
+    "arabic": "دِمَشْق",
+    "latin": "dimasyq",
+    "meaning": "Damaskus",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1344,
+    "arabic": "الرِّيَاض",
+    "latin": "ar-riyādh",
+    "meaning": "Riyadh",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1345,
+    "arabic": "جَدَّة",
+    "latin": "jiddah",
+    "meaning": "Jeddah",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1346,
+    "arabic": "عَرَبِيّ",
+    "latin": "'arabiyy",
+    "meaning": "orang Arab",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1347,
+    "arabic": "مِصْرِيّ",
+    "latin": "mishriyy",
+    "meaning": "orang Mesir",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1348,
+    "arabic": "سُعُودِيّ",
+    "latin": "su'ūdiyy",
+    "meaning": "orang Saudi",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1349,
+    "arabic": "مَالِيزِيّ",
+    "latin": "mālīziyy",
+    "meaning": "orang Malaysia",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1350,
+    "arabic": "تُرْكِيّ",
+    "latin": "turkiyy",
+    "meaning": "orang Turki",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1351,
+    "arabic": "هِنْدِيّ",
+    "latin": "hindiyy",
+    "meaning": "orang India",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1352,
+    "arabic": "صِينِيّ",
+    "latin": "shīniyy",
+    "meaning": "orang Tiongkok",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1353,
+    "arabic": "يَابَانِيّ",
+    "latin": "yābāniyy",
+    "meaning": "orang Jepang",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1354,
+    "arabic": "أَمْرِيكِيّ",
+    "latin": "amrīkiyy",
+    "meaning": "orang Amerika",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1355,
+    "arabic": "إِنْجِلِيزِيّ",
+    "latin": "injilīziyy",
+    "meaning": "orang Inggris",
+    "category": "Negara dan kebangsaan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1356,
+    "arabic": "صِفْر",
+    "latin": "shifr",
+    "meaning": "nol",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1357,
+    "arabic": "أَحَدَ عَشَرَ",
+    "latin": "ahada 'asyara",
+    "meaning": "sebelas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1358,
+    "arabic": "اِثْنَا عَشَرَ",
+    "latin": "itsnā 'asyara",
+    "meaning": "dua belas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1359,
+    "arabic": "ثَلَاثَةَ عَشَرَ",
+    "latin": "tsalātsata 'asyara",
+    "meaning": "tiga belas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1360,
+    "arabic": "أَرْبَعَةَ عَشَرَ",
+    "latin": "arba'ata 'asyara",
+    "meaning": "empat belas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1361,
+    "arabic": "خَمْسَةَ عَشَرَ",
+    "latin": "khamsata 'asyara",
+    "meaning": "lima belas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1362,
+    "arabic": "سِتَّةَ عَشَرَ",
+    "latin": "sittata 'asyara",
+    "meaning": "enam belas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1363,
+    "arabic": "سَبْعَةَ عَشَرَ",
+    "latin": "sab'ata 'asyara",
+    "meaning": "tujuh belas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1364,
+    "arabic": "ثَمَانِيَةَ عَشَرَ",
+    "latin": "tsamāniyata 'asyara",
+    "meaning": "delapan belas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1365,
+    "arabic": "تِسْعَةَ عَشَرَ",
+    "latin": "tis'ata 'asyara",
+    "meaning": "sembilan belas",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1366,
+    "arabic": "عِشْرُون",
+    "latin": "'isyrūn",
+    "meaning": "dua puluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1367,
+    "arabic": "ثَلَاثُون",
+    "latin": "tsalātsūn",
+    "meaning": "tiga puluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1368,
+    "arabic": "أَرْبَعُون",
+    "latin": "arba'ūn",
+    "meaning": "empat puluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1369,
+    "arabic": "خَمْسُون",
+    "latin": "khamsūn",
+    "meaning": "lima puluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1370,
+    "arabic": "سِتُّون",
+    "latin": "sittūn",
+    "meaning": "enam puluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1371,
+    "arabic": "سَبْعُون",
+    "latin": "sab'ūn",
+    "meaning": "tujuh puluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1372,
+    "arabic": "ثَمَانُون",
+    "latin": "tsamānūn",
+    "meaning": "delapan puluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1373,
+    "arabic": "تِسْعُون",
+    "latin": "tis'ūn",
+    "meaning": "sembilan puluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1374,
+    "arabic": "مِائَة",
+    "latin": "mi'ah",
+    "meaning": "seratus",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1375,
+    "arabic": "مِائَتَان",
+    "latin": "mi'atān",
+    "meaning": "dua ratus",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1376,
+    "arabic": "أَلْف",
+    "latin": "alf",
+    "meaning": "seribu",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1377,
+    "arabic": "أَلْفَان",
+    "latin": "alfān",
+    "meaning": "dua ribu",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1378,
+    "arabic": "مِلْيُون",
+    "latin": "milyūn",
+    "meaning": "satu juta",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1379,
+    "arabic": "مِلْيَار",
+    "latin": "milyār",
+    "meaning": "satu miliar",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1380,
+    "arabic": "نِصْف",
+    "latin": "nishf",
+    "meaning": "setengah",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1381,
+    "arabic": "ثُلُث",
+    "latin": "tsulutsh",
+    "meaning": "sepertiga",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1382,
+    "arabic": "رُبْع",
+    "latin": "rub'",
+    "meaning": "seperempat",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1383,
+    "arabic": "عَدَد",
+    "latin": "'adad",
+    "meaning": "bilangan",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1384,
+    "arabic": "الْأَوَّل",
+    "latin": "al-awwal",
+    "meaning": "pertama",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1385,
+    "arabic": "الثَّانِي",
+    "latin": "ats-tsānī",
+    "meaning": "kedua",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1386,
+    "arabic": "الثَّالِث",
+    "latin": "ats-tsālits",
+    "meaning": "ketiga",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1387,
+    "arabic": "الرَّابِع",
+    "latin": "ar-rābi'",
+    "meaning": "keempat",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1388,
+    "arabic": "الْخَامِس",
+    "latin": "al-khāmis",
+    "meaning": "kelima",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1389,
+    "arabic": "السَّادِس",
+    "latin": "as-sādis",
+    "meaning": "keenam",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1390,
+    "arabic": "السَّابِع",
+    "latin": "as-sābi'",
+    "meaning": "ketujuh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1391,
+    "arabic": "الثَّامِن",
+    "latin": "ats-tsāmin",
+    "meaning": "kedelapan",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1392,
+    "arabic": "التَّاسِع",
+    "latin": "at-tāsi'",
+    "meaning": "kesembilan",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1393,
+    "arabic": "الْعَاشِر",
+    "latin": "al-'āsyir",
+    "meaning": "kesepuluh",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1394,
+    "arabic": "آخِر",
+    "latin": "ākhir",
+    "meaning": "terakhir",
+    "category": "Angka lanjutan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1395,
+    "arabic": "يَوْمُ الْأَحَد",
+    "latin": "yawmul ahad",
+    "meaning": "hari Minggu",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1396,
+    "arabic": "يَوْمُ الْإِثْنَيْن",
+    "latin": "yawmul itsnayn",
+    "meaning": "hari Senin",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1397,
+    "arabic": "يَوْمُ الثُّلَاثَاء",
+    "latin": "yawmuts tsulātsā'",
+    "meaning": "hari Selasa",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1398,
+    "arabic": "يَوْمُ الْأَرْبِعَاء",
+    "latin": "yawmul arbi'ā'",
+    "meaning": "hari Rabu",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1399,
+    "arabic": "يَوْمُ الْخَمِيس",
+    "latin": "yawmul khamīs",
+    "meaning": "hari Kamis",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1400,
+    "arabic": "يَوْمُ الْجُمُعَة",
+    "latin": "yawmul jumu'ah",
+    "meaning": "hari Jumat",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1401,
+    "arabic": "يَوْمُ السَّبْت",
+    "latin": "yawmus sabt",
+    "meaning": "hari Sabtu",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1402,
+    "arabic": "مُحَرَّم",
+    "latin": "muharram",
+    "meaning": "Muharram",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1403,
+    "arabic": "صَفَر",
+    "latin": "shafar",
+    "meaning": "Safar",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1404,
+    "arabic": "رَبِيعُ الْأَوَّل",
+    "latin": "rabī'ul awwal",
+    "meaning": "Rabiul Awal",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1405,
+    "arabic": "رَبِيعُ الثَّانِي",
+    "latin": "rabī'uts tsānī",
+    "meaning": "Rabiul Akhir",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1406,
+    "arabic": "جُمَادَى الْأُولَى",
+    "latin": "jumādā al-ūlā",
+    "meaning": "Jumadil Awal",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1407,
+    "arabic": "جُمَادَى الْآخِرَة",
+    "latin": "jumādā al-ākhirah",
+    "meaning": "Jumadil Akhir",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1408,
+    "arabic": "رَجَب",
+    "latin": "rajab",
+    "meaning": "Rajab",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1409,
+    "arabic": "شَعْبَان",
+    "latin": "sya'bān",
+    "meaning": "Syaban",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1410,
+    "arabic": "رَمَضَان",
+    "latin": "ramadhān",
+    "meaning": "Ramadan",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1411,
+    "arabic": "شَوَّال",
+    "latin": "syawwāl",
+    "meaning": "Syawal",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1412,
+    "arabic": "ذُو الْقَعْدَة",
+    "latin": "dzul qa'dah",
+    "meaning": "Dzulqa'dah",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1413,
+    "arabic": "ذُو الْحِجَّة",
+    "latin": "dzul hijjah",
+    "meaning": "Dzulhijjah",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1414,
+    "arabic": "الْيَوْم",
+    "latin": "al-yawm",
+    "meaning": "hari ini",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1415,
+    "arabic": "غَدًا",
+    "latin": "ghadan",
+    "meaning": "besok",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1416,
+    "arabic": "بَعْدَ غَدٍ",
+    "latin": "ba'da ghad",
+    "meaning": "lusa",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1417,
+    "arabic": "أَمْس",
+    "latin": "ams",
+    "meaning": "kemarin",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1418,
+    "arabic": "الْآنَ",
+    "latin": "al-ān",
+    "meaning": "sekarang",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1419,
+    "arabic": "دَائِمًا",
+    "latin": "dā'iman",
+    "meaning": "selalu",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1420,
+    "arabic": "أَحْيَانًا",
+    "latin": "ahyānan",
+    "meaning": "kadang-kadang",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1421,
+    "arabic": "أَبَدًا",
+    "latin": "abadan",
+    "meaning": "selamanya/tidak pernah",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1422,
+    "arabic": "وَقْت",
+    "latin": "waqt",
+    "meaning": "waktu",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1423,
+    "arabic": "مَوْعِد",
+    "latin": "maw'id",
+    "meaning": "janji/jadwal",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1424,
+    "arabic": "عُطْلَة",
+    "latin": "'uthlah",
+    "meaning": "libur",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1425,
+    "arabic": "فَجْر",
+    "latin": "fajr",
+    "meaning": "fajar/subuh",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1426,
+    "arabic": "ظُهْر",
+    "latin": "zhuhr",
+    "meaning": "zuhur",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1427,
+    "arabic": "عَصْر",
+    "latin": "'ashr",
+    "meaning": "asar",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1428,
+    "arabic": "مَغْرِب",
+    "latin": "maghrib",
+    "meaning": "magrib",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1429,
+    "arabic": "عِشَاء",
+    "latin": "'isyā'",
+    "meaning": "isya",
+    "category": "Hari, bulan, dan waktu",
+    "kind": "Kata"
+  },
+  {
+    "id": 1430,
+    "arabic": "طَعَام",
+    "latin": "tha'ām",
+    "meaning": "makanan",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1431,
+    "arabic": "شَرَاب",
+    "latin": "syarāb",
+    "meaning": "minuman",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1432,
+    "arabic": "وَجْبَة",
+    "latin": "wajbah",
+    "meaning": "hidangan",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1433,
+    "arabic": "فَطُور",
+    "latin": "fathūr",
+    "meaning": "sarapan",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1434,
+    "arabic": "غَدَاء",
+    "latin": "ghadā'",
+    "meaning": "makan siang",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1435,
+    "arabic": "عَشَاء",
+    "latin": "'asyā'",
+    "meaning": "makan malam",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1436,
+    "arabic": "جُبْن",
+    "latin": "jubn",
+    "meaning": "keju",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1437,
+    "arabic": "زُبْدَة",
+    "latin": "zubdah",
+    "meaning": "mentega",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1438,
+    "arabic": "سَمْن",
+    "latin": "samn",
+    "meaning": "samin",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1439,
+    "arabic": "زَيْت",
+    "latin": "zayt",
+    "meaning": "minyak",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1440,
+    "arabic": "عَسَل",
+    "latin": "'asal",
+    "meaning": "madu",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1441,
+    "arabic": "دَقِيق",
+    "latin": "daqīq",
+    "meaning": "tepung",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1442,
+    "arabic": "قَمْح",
+    "latin": "qamh",
+    "meaning": "gandum",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1443,
+    "arabic": "ذُرَة",
+    "latin": "dzurah",
+    "meaning": "jagung",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1444,
+    "arabic": "شُورْبَة",
+    "latin": "syūrbah",
+    "meaning": "sup",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1445,
+    "arabic": "سَلَطَة",
+    "latin": "salathah",
+    "meaning": "salad",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1446,
+    "arabic": "مَعْكَرُونَة",
+    "latin": "ma'karūnah",
+    "meaning": "makaroni",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1447,
+    "arabic": "بَطَاطِس",
+    "latin": "bathāthis",
+    "meaning": "kentang",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1448,
+    "arabic": "طَمَاطِم",
+    "latin": "thamāthim",
+    "meaning": "tomat",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1449,
+    "arabic": "بَصَل",
+    "latin": "bashal",
+    "meaning": "bawang merah",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1450,
+    "arabic": "ثُوم",
+    "latin": "tsūm",
+    "meaning": "bawang putih",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1451,
+    "arabic": "جَزَر",
+    "latin": "jazar",
+    "meaning": "wortel",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1452,
+    "arabic": "خِيَار",
+    "latin": "khiyār",
+    "meaning": "mentimun",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1453,
+    "arabic": "فُلْفُل",
+    "latin": "fulful",
+    "meaning": "cabai/lada",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1454,
+    "arabic": "لَيْمُون",
+    "latin": "laymūn",
+    "meaning": "lemon",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1455,
+    "arabic": "فَرَاوِلَة",
+    "latin": "farāwilah",
+    "meaning": "stroberi",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1456,
+    "arabic": "بِطِّيخ",
+    "latin": "bithṭīkh",
+    "meaning": "semangka",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1457,
+    "arabic": "مَانْجُو",
+    "latin": "mānjū",
+    "meaning": "mangga",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1458,
+    "arabic": "أَنَانَاس",
+    "latin": "ananās",
+    "meaning": "nanas",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1459,
+    "arabic": "رُمَّان",
+    "latin": "rummān",
+    "meaning": "delima",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1460,
+    "arabic": "تِين",
+    "latin": "tīn",
+    "meaning": "buah tin",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1461,
+    "arabic": "زَيْتُون",
+    "latin": "zaytūn",
+    "meaning": "zaitun",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1462,
+    "arabic": "جَوْز",
+    "latin": "jawz",
+    "meaning": "kenari",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1463,
+    "arabic": "لَوْز",
+    "latin": "lawz",
+    "meaning": "almond",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1464,
+    "arabic": "كَعْك",
+    "latin": "ka'k",
+    "meaning": "kue kering",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1465,
+    "arabic": "حَلْوَى",
+    "latin": "halwā",
+    "meaning": "manisan/permen",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1466,
+    "arabic": "شُوكُولَاتَة",
+    "latin": "syūkūlātah",
+    "meaning": "cokelat",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1467,
+    "arabic": "بَسْكُوِيت",
+    "latin": "baskawīt",
+    "meaning": "biskuit",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1468,
+    "arabic": "مُثَلَّجَات",
+    "latin": "mutsallajāt",
+    "meaning": "es krim",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1469,
+    "arabic": "مَشْوِيّ",
+    "latin": "masywiyy",
+    "meaning": "panggang",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1470,
+    "arabic": "مَقْلِيّ",
+    "latin": "maqliyy",
+    "meaning": "goreng",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1471,
+    "arabic": "مَسْلُوق",
+    "latin": "maslūq",
+    "meaning": "rebus",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1472,
+    "arabic": "جَائِع",
+    "latin": "jā'i'",
+    "meaning": "lapar",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1473,
+    "arabic": "عَطْشَان",
+    "latin": "'athsyān",
+    "meaning": "haus",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1474,
+    "arabic": "شَبْعَان",
+    "latin": "syab'ān",
+    "meaning": "kenyang",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1475,
+    "arabic": "لَذِيذ",
+    "latin": "ladzīdz",
+    "meaning": "lezat",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1476,
+    "arabic": "حُلْو",
+    "latin": "hulw",
+    "meaning": "manis",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1477,
+    "arabic": "مُرّ",
+    "latin": "murr",
+    "meaning": "pahit",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1478,
+    "arabic": "مَالِح",
+    "latin": "mālih",
+    "meaning": "asin",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1479,
+    "arabic": "حَامِض",
+    "latin": "hāmidh",
+    "meaning": "asam",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1480,
+    "arabic": "حَرِيف",
+    "latin": "harīf",
+    "meaning": "pedas",
+    "category": "Makanan dan minuman",
+    "kind": "Kata"
+  },
+  {
+    "id": 1481,
+    "arabic": "ذِئْب",
+    "latin": "dzi'b",
+    "meaning": "serigala",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1482,
+    "arabic": "ثَعْلَب",
+    "latin": "tsa'lab",
+    "meaning": "rubah",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1483,
+    "arabic": "دُبّ",
+    "latin": "dubb",
+    "meaning": "beruang",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1484,
+    "arabic": "زَرَافَة",
+    "latin": "zarāfah",
+    "meaning": "jerapah",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1485,
+    "arabic": "حِمَار",
+    "latin": "himār",
+    "meaning": "keledai",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1486,
+    "arabic": "غَزَال",
+    "latin": "ghazāl",
+    "meaning": "rusa",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1487,
+    "arabic": "فَأْر",
+    "latin": "fa'r",
+    "meaning": "tikus",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1488,
+    "arabic": "ضِفْدَع",
+    "latin": "dhifda'",
+    "meaning": "katak",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1489,
+    "arabic": "تِمْسَاح",
+    "latin": "timsāh",
+    "meaning": "buaya",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1490,
+    "arabic": "دُلْفِين",
+    "latin": "dulfīn",
+    "meaning": "lumba-lumba",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1491,
+    "arabic": "قِرْش",
+    "latin": "qirsy",
+    "meaning": "hiu",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1492,
+    "arabic": "أُخْطُبُوط",
+    "latin": "ukhthubūth",
+    "meaning": "gurita",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1493,
+    "arabic": "سَرَطَان",
+    "latin": "saraththān",
+    "meaning": "kepiting",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1494,
+    "arabic": "نَمْلَة",
+    "latin": "namlah",
+    "meaning": "semut",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1495,
+    "arabic": "ذُبَابَة",
+    "latin": "dzubābah",
+    "meaning": "lalat",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1496,
+    "arabic": "بَعُوضَة",
+    "latin": "ba'ūdhah",
+    "meaning": "nyamuk",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1497,
+    "arabic": "عَنْكَبُوت",
+    "latin": "'ankabūt",
+    "meaning": "laba-laba",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1498,
+    "arabic": "عَقْرَب",
+    "latin": "'aqrab",
+    "meaning": "kalajengking",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1499,
+    "arabic": "نَسْر",
+    "latin": "nasr",
+    "meaning": "elang",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1500,
+    "arabic": "صَقْر",
+    "latin": "shaqr",
+    "meaning": "rajawali",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1501,
+    "arabic": "حَمَامَة",
+    "latin": "hamāmah",
+    "meaning": "merpati",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1502,
+    "arabic": "عُصْفُور",
+    "latin": "'ushfūr",
+    "meaning": "burung pipit",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1503,
+    "arabic": "بَبَّغَاء",
+    "latin": "babbaghā'",
+    "meaning": "burung beo",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1504,
+    "arabic": "غُرَاب",
+    "latin": "ghurāb",
+    "meaning": "gagak",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1505,
+    "arabic": "بُومَة",
+    "latin": "būmah",
+    "meaning": "burung hantu",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1506,
+    "arabic": "دِيك",
+    "latin": "dīk",
+    "meaning": "ayam jantan",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1507,
+    "arabic": "حَيَوَان",
+    "latin": "hayawān",
+    "meaning": "hewan",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1508,
+    "arabic": "وَحْش",
+    "latin": "wahsy",
+    "meaning": "binatang buas",
+    "category": "Hewan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1509,
+    "arabic": "صَحْرَاء",
+    "latin": "shahrā'",
+    "meaning": "gurun",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1510,
+    "arabic": "وَادِي",
+    "latin": "wādī",
+    "meaning": "lembah",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1511,
+    "arabic": "تَلّ",
+    "latin": "tall",
+    "meaning": "bukit",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1512,
+    "arabic": "جَزِيرَة",
+    "latin": "jazīrah",
+    "meaning": "pulau",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1513,
+    "arabic": "شَاطِئ",
+    "latin": "syāthi'",
+    "meaning": "pantai",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1514,
+    "arabic": "مُحِيط",
+    "latin": "muhīth",
+    "meaning": "samudra",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1515,
+    "arabic": "مَوْجَة",
+    "latin": "mawjah",
+    "meaning": "gelombang",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1516,
+    "arabic": "بُرْكَان",
+    "latin": "burkān",
+    "meaning": "gunung berapi",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1517,
+    "arabic": "زِلْزَال",
+    "latin": "zilzāl",
+    "meaning": "gempa bumi",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1518,
+    "arabic": "فَيَضَان",
+    "latin": "fayadhān",
+    "meaning": "banjir",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1519,
+    "arabic": "حَجَر",
+    "latin": "hajar",
+    "meaning": "batu",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1520,
+    "arabic": "صَخْرَة",
+    "latin": "shakhrah",
+    "meaning": "batu besar",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1521,
+    "arabic": "رَمْل",
+    "latin": "raml",
+    "meaning": "pasir",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1522,
+    "arabic": "تُرَاب",
+    "latin": "turāb",
+    "meaning": "tanah",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1523,
+    "arabic": "طِين",
+    "latin": "thīn",
+    "meaning": "lumpur",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1524,
+    "arabic": "نَار",
+    "latin": "nār",
+    "meaning": "api",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1525,
+    "arabic": "هَوَاء",
+    "latin": "hawā'",
+    "meaning": "udara",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1526,
+    "arabic": "ضَوْء",
+    "latin": "dhaw'",
+    "meaning": "cahaya",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1527,
+    "arabic": "نُور",
+    "latin": "nūr",
+    "meaning": "sinar/cahaya",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1528,
+    "arabic": "ظِلّ",
+    "latin": "zhill",
+    "meaning": "bayangan",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1529,
+    "arabic": "ظَلَام",
+    "latin": "zhalām",
+    "meaning": "kegelapan",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1530,
+    "arabic": "بَرْق",
+    "latin": "barq",
+    "meaning": "kilat",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1531,
+    "arabic": "رَعْد",
+    "latin": "ra'd",
+    "meaning": "guntur",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1532,
+    "arabic": "ثَلْج",
+    "latin": "tsalj",
+    "meaning": "salju",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1533,
+    "arabic": "جَلِيد",
+    "latin": "jalīd",
+    "meaning": "es",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1534,
+    "arabic": "ضَبَاب",
+    "latin": "dhabāb",
+    "meaning": "kabut",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1535,
+    "arabic": "غَيْم",
+    "latin": "ghaym",
+    "meaning": "mendung",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1536,
+    "arabic": "قَوْسُ قُزَح",
+    "latin": "qawsu quzah",
+    "meaning": "pelangi",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1537,
+    "arabic": "كَوْكَب",
+    "latin": "kawkab",
+    "meaning": "planet",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1538,
+    "arabic": "مَجَرَّة",
+    "latin": "majarrah",
+    "meaning": "galaksi",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1539,
+    "arabic": "كَهْف",
+    "latin": "kahf",
+    "meaning": "gua",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1540,
+    "arabic": "نَبَات",
+    "latin": "nabāt",
+    "meaning": "tumbuhan",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1541,
+    "arabic": "غُصْن",
+    "latin": "ghushn",
+    "meaning": "ranting",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1542,
+    "arabic": "جِذْع",
+    "latin": "jidz'",
+    "meaning": "batang pohon",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1543,
+    "arabic": "نَخْلَة",
+    "latin": "nakhlah",
+    "meaning": "pohon kurma",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1544,
+    "arabic": "بُسْتَان",
+    "latin": "bustān",
+    "meaning": "kebun",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1545,
+    "arabic": "مَزْرَعَة",
+    "latin": "mazra'ah",
+    "meaning": "ladang",
+    "category": "Tumbuhan dan alam",
+    "kind": "Kata"
+  },
+  {
+    "id": 1546,
+    "arabic": "أَخَذَ",
+    "latin": "akhadza",
+    "meaning": "mengambil",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1547,
+    "arabic": "أَعْطَى",
+    "latin": "a'thā",
+    "meaning": "memberi",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1548,
+    "arabic": "وَضَعَ",
+    "latin": "wadha'a",
+    "meaning": "meletakkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1549,
+    "arabic": "رَفَعَ",
+    "latin": "rafa'a",
+    "meaning": "mengangkat",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1550,
+    "arabic": "حَمَلَ",
+    "latin": "hamala",
+    "meaning": "membawa",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1551,
+    "arabic": "دَفَعَ",
+    "latin": "dafa'a",
+    "meaning": "mendorong/membayar",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1552,
+    "arabic": "سَحَبَ",
+    "latin": "sahaba",
+    "meaning": "menarik",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1553,
+    "arabic": "ضَرَبَ",
+    "latin": "dharaba",
+    "meaning": "memukul",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1554,
+    "arabic": "كَسَرَ",
+    "latin": "kasara",
+    "meaning": "memecahkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1555,
+    "arabic": "قَطَعَ",
+    "latin": "qatha'a",
+    "meaning": "memotong",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1556,
+    "arabic": "جَمَعَ",
+    "latin": "jama'a",
+    "meaning": "mengumpulkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1557,
+    "arabic": "فَرَّقَ",
+    "latin": "farraqa",
+    "meaning": "memisahkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1558,
+    "arabic": "بَدَأَ",
+    "latin": "bada'a",
+    "meaning": "memulai",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1559,
+    "arabic": "اِنْتَهَى",
+    "latin": "intahā",
+    "meaning": "selesai",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1560,
+    "arabic": "اِسْتَمَرَّ",
+    "latin": "istamarra",
+    "meaning": "berlanjut",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1561,
+    "arabic": "تَوَقَّفَ",
+    "latin": "tawaqqafa",
+    "meaning": "berhenti",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1562,
+    "arabic": "رَجَعَ",
+    "latin": "raja'a",
+    "meaning": "kembali",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1563,
+    "arabic": "وَصَلَ",
+    "latin": "washala",
+    "meaning": "tiba",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1564,
+    "arabic": "خَرَجَ",
+    "latin": "kharaja",
+    "meaning": "keluar",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1565,
+    "arabic": "دَخَلَ",
+    "latin": "dakhala",
+    "meaning": "masuk",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1566,
+    "arabic": "سَافَرَ",
+    "latin": "sāfara",
+    "meaning": "bepergian",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1567,
+    "arabic": "نَزَلَ",
+    "latin": "nazala",
+    "meaning": "turun",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1568,
+    "arabic": "صَعِدَ",
+    "latin": "sha'ida",
+    "meaning": "naik",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1569,
+    "arabic": "رَكِبَ",
+    "latin": "rakiba",
+    "meaning": "menaiki",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1570,
+    "arabic": "سَاقَ",
+    "latin": "sāqa",
+    "meaning": "mengemudi",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1571,
+    "arabic": "طَارَ",
+    "latin": "thāra",
+    "meaning": "terbang",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1572,
+    "arabic": "سَبَحَ",
+    "latin": "sabaha",
+    "meaning": "berenang",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1573,
+    "arabic": "قَفَزَ",
+    "latin": "qafaza",
+    "meaning": "melompat",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1574,
+    "arabic": "حَضَرَ",
+    "latin": "hadhara",
+    "meaning": "hadir",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1575,
+    "arabic": "غَابَ",
+    "latin": "ghāba",
+    "meaning": "tidak hadir",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1576,
+    "arabic": "بَقِيَ",
+    "latin": "baqiya",
+    "meaning": "tetap/tinggal",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1577,
+    "arabic": "سَكَنَ",
+    "latin": "sakana",
+    "meaning": "bertempat tinggal",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1578,
+    "arabic": "عَاشَ",
+    "latin": "'āsya",
+    "meaning": "hidup",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1579,
+    "arabic": "مَاتَ",
+    "latin": "māta",
+    "meaning": "meninggal",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1580,
+    "arabic": "وُلِدَ",
+    "latin": "wulida",
+    "meaning": "dilahirkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1581,
+    "arabic": "كَبِرَ",
+    "latin": "kabira",
+    "meaning": "menjadi besar",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1582,
+    "arabic": "نَمَا",
+    "latin": "namā",
+    "meaning": "tumbuh",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1583,
+    "arabic": "أَحَبَّ",
+    "latin": "ahabba",
+    "meaning": "mencintai",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1584,
+    "arabic": "كَرِهَ",
+    "latin": "kariha",
+    "meaning": "membenci",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1585,
+    "arabic": "فَرِحَ",
+    "latin": "fariha",
+    "meaning": "bergembira",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1586,
+    "arabic": "حَزِنَ",
+    "latin": "hazina",
+    "meaning": "bersedih",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1587,
+    "arabic": "غَضِبَ",
+    "latin": "ghadhiba",
+    "meaning": "marah",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1588,
+    "arabic": "خَافَ",
+    "latin": "khāfa",
+    "meaning": "takut",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1589,
+    "arabic": "ضَحِكَ",
+    "latin": "dhahika",
+    "meaning": "tertawa",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1590,
+    "arabic": "بَكَى",
+    "latin": "bakā",
+    "meaning": "menangis",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1591,
+    "arabic": "اِبْتَسَمَ",
+    "latin": "ibtasama",
+    "meaning": "tersenyum",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1592,
+    "arabic": "تَعِبَ",
+    "latin": "ta'iba",
+    "meaning": "lelah",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1593,
+    "arabic": "مَرِضَ",
+    "latin": "maridha",
+    "meaning": "sakit",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1594,
+    "arabic": "شُفِيَ",
+    "latin": "syufiya",
+    "meaning": "sembuh",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1595,
+    "arabic": "اِرْتَاحَ",
+    "latin": "irtāha",
+    "meaning": "beristirahat",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1596,
+    "arabic": "أَرَادَ",
+    "latin": "arāda",
+    "meaning": "ingin",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1597,
+    "arabic": "اِسْتَطَاعَ",
+    "latin": "istathā'a",
+    "meaning": "mampu",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1598,
+    "arabic": "حَاوَلَ",
+    "latin": "hāwala",
+    "meaning": "mencoba",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1599,
+    "arabic": "نَجَحَ",
+    "latin": "najaha",
+    "meaning": "berhasil",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1600,
+    "arabic": "فَشِلَ",
+    "latin": "fasyila",
+    "meaning": "gagal",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1601,
+    "arabic": "فَازَ",
+    "latin": "fāza",
+    "meaning": "menang",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1602,
+    "arabic": "خَسِرَ",
+    "latin": "khasira",
+    "meaning": "rugi/kalah",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1603,
+    "arabic": "رَبِحَ",
+    "latin": "rabiha",
+    "meaning": "untung",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1604,
+    "arabic": "طَلَبَ",
+    "latin": "thalaba",
+    "meaning": "meminta",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1605,
+    "arabic": "سَأَلَ",
+    "latin": "sa'ala",
+    "meaning": "bertanya",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1606,
+    "arabic": "أَجَابَ",
+    "latin": "ajāba",
+    "meaning": "menjawab",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1607,
+    "arabic": "قَالَ",
+    "latin": "qāla",
+    "meaning": "berkata",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1608,
+    "arabic": "ذَكَرَ",
+    "latin": "dzakara",
+    "meaning": "menyebut",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1609,
+    "arabic": "نَسِيَ",
+    "latin": "nasiya",
+    "meaning": "lupa",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1610,
+    "arabic": "تَذَكَّرَ",
+    "latin": "tadzakkara",
+    "meaning": "mengingat",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1611,
+    "arabic": "عَرَفَ",
+    "latin": "'arafa",
+    "meaning": "mengenal",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1612,
+    "arabic": "عَلِمَ",
+    "latin": "'alima",
+    "meaning": "mengetahui",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1613,
+    "arabic": "فَكَّرَ",
+    "latin": "fakkara",
+    "meaning": "berpikir",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1614,
+    "arabic": "ظَنَّ",
+    "latin": "zhanna",
+    "meaning": "menyangka",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1615,
+    "arabic": "اِعْتَقَدَ",
+    "latin": "i'taqada",
+    "meaning": "meyakini",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1616,
+    "arabic": "اِخْتَارَ",
+    "latin": "ikhtāra",
+    "meaning": "memilih",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1617,
+    "arabic": "قَرَّرَ",
+    "latin": "qarrara",
+    "meaning": "memutuskan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1618,
+    "arabic": "وَافَقَ",
+    "latin": "wāfaqa",
+    "meaning": "setuju",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1619,
+    "arabic": "رَفَضَ",
+    "latin": "rafadha",
+    "meaning": "menolak",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1620,
+    "arabic": "قَبِلَ",
+    "latin": "qabila",
+    "meaning": "menerima",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1621,
+    "arabic": "اِنْتَظَرَ",
+    "latin": "intazhara",
+    "meaning": "menunggu",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1622,
+    "arabic": "بَحَثَ",
+    "latin": "bahatsa",
+    "meaning": "mencari/meneliti",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1623,
+    "arabic": "وَجَدَ",
+    "latin": "wajada",
+    "meaning": "menemukan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1624,
+    "arabic": "فَقَدَ",
+    "latin": "faqada",
+    "meaning": "kehilangan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1625,
+    "arabic": "صَنَعَ",
+    "latin": "shana'a",
+    "meaning": "membuat",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1626,
+    "arabic": "بَنَى",
+    "latin": "banā",
+    "meaning": "membangun",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1627,
+    "arabic": "هَدَمَ",
+    "latin": "hadama",
+    "meaning": "merobohkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1628,
+    "arabic": "أَصْلَحَ",
+    "latin": "ashlaha",
+    "meaning": "memperbaiki",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1629,
+    "arabic": "زَرَعَ",
+    "latin": "zara'a",
+    "meaning": "menanam",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1630,
+    "arabic": "حَصَدَ",
+    "latin": "hashada",
+    "meaning": "memanen",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1631,
+    "arabic": "سَقَى",
+    "latin": "saqā",
+    "meaning": "menyiram",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1632,
+    "arabic": "غَسَلَ",
+    "latin": "ghasala",
+    "meaning": "mencuci",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1633,
+    "arabic": "نَظَّفَ",
+    "latin": "nazhzhafa",
+    "meaning": "membersihkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1634,
+    "arabic": "مَسَحَ",
+    "latin": "masaha",
+    "meaning": "mengusap",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1635,
+    "arabic": "كَنَسَ",
+    "latin": "kanasa",
+    "meaning": "menyapu",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1636,
+    "arabic": "لَبِسَ",
+    "latin": "labisa",
+    "meaning": "memakai",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1637,
+    "arabic": "خَلَعَ",
+    "latin": "khala'a",
+    "meaning": "melepas",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1638,
+    "arabic": "اِسْتَحَمَّ",
+    "latin": "istahamma",
+    "meaning": "mandi",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1639,
+    "arabic": "تَوَضَّأَ",
+    "latin": "tawadhdha'a",
+    "meaning": "berwudu",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1640,
+    "arabic": "صَلَّى",
+    "latin": "shallā",
+    "meaning": "salat",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1641,
+    "arabic": "صَامَ",
+    "latin": "shāma",
+    "meaning": "berpuasa",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1642,
+    "arabic": "حَجَّ",
+    "latin": "hajja",
+    "meaning": "berhaji",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1643,
+    "arabic": "دَعَا",
+    "latin": "da'ā",
+    "meaning": "berdoa/memanggil",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1644,
+    "arabic": "حَفِظَ",
+    "latin": "hafidza",
+    "meaning": "menghafal",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1645,
+    "arabic": "تَلَا",
+    "latin": "talā",
+    "meaning": "membaca (Al-Qur'an)",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1646,
+    "arabic": "سَجَدَ",
+    "latin": "sajada",
+    "meaning": "bersujud",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1647,
+    "arabic": "رَكَعَ",
+    "latin": "raka'a",
+    "meaning": "rukuk",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1648,
+    "arabic": "سَلَّمَ",
+    "latin": "sallama",
+    "meaning": "memberi salam",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1649,
+    "arabic": "اِسْتَغْفَرَ",
+    "latin": "istaghfara",
+    "meaning": "memohon ampun",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1650,
+    "arabic": "شَكَرَ",
+    "latin": "syakara",
+    "meaning": "berterima kasih",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1651,
+    "arabic": "اِعْتَذَرَ",
+    "latin": "i'tadzara",
+    "meaning": "meminta maaf",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1652,
+    "arabic": "سَامَحَ",
+    "latin": "sāmaha",
+    "meaning": "memaafkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1653,
+    "arabic": "زَارَ",
+    "latin": "zāra",
+    "meaning": "mengunjungi",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1654,
+    "arabic": "اِسْتَقْبَلَ",
+    "latin": "istaqbala",
+    "meaning": "menyambut",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1655,
+    "arabic": "اِتَّصَلَ",
+    "latin": "ittashala",
+    "meaning": "menghubungi/menelepon",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1656,
+    "arabic": "أَرْسَلَ",
+    "latin": "arsala",
+    "meaning": "mengirim",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1657,
+    "arabic": "رَسَمَ",
+    "latin": "rasama",
+    "meaning": "menggambar",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1658,
+    "arabic": "غَنَّى",
+    "latin": "ghannā",
+    "meaning": "bernyanyi",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1659,
+    "arabic": "رَقَصَ",
+    "latin": "raqasha",
+    "meaning": "menari",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1660,
+    "arabic": "عَزَفَ",
+    "latin": "'azafa",
+    "meaning": "memainkan musik",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1661,
+    "arabic": "شَاهَدَ",
+    "latin": "syāhada",
+    "meaning": "menonton",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1662,
+    "arabic": "اِسْتَمَعَ",
+    "latin": "istama'a",
+    "meaning": "mendengarkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1663,
+    "arabic": "نَظَرَ",
+    "latin": "nazhara",
+    "meaning": "memandang",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1664,
+    "arabic": "لَمَسَ",
+    "latin": "lamasa",
+    "meaning": "menyentuh",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1665,
+    "arabic": "شَمَّ",
+    "latin": "syamma",
+    "meaning": "mencium bau",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1666,
+    "arabic": "ذَاقَ",
+    "latin": "dzāqa",
+    "meaning": "mencicipi",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1667,
+    "arabic": "طَبَخَ",
+    "latin": "thabakha",
+    "meaning": "memasak",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1668,
+    "arabic": "قَلَى",
+    "latin": "qalā",
+    "meaning": "menggoreng",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1669,
+    "arabic": "شَوَى",
+    "latin": "syawā",
+    "meaning": "memanggang",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1670,
+    "arabic": "خَبَزَ",
+    "latin": "khabaza",
+    "meaning": "membuat roti",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1671,
+    "arabic": "قَطَفَ",
+    "latin": "qathafa",
+    "meaning": "memetik",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1672,
+    "arabic": "اِشْتَغَلَ",
+    "latin": "isytaghala",
+    "meaning": "sibuk bekerja",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1673,
+    "arabic": "تَعَلَّمَ",
+    "latin": "ta'allama",
+    "meaning": "mempelajari",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1674,
+    "arabic": "دَرَّسَ",
+    "latin": "darrasa",
+    "meaning": "mengajar",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1675,
+    "arabic": "تَرْجَمَ",
+    "latin": "tarjama",
+    "meaning": "menerjemahkan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1676,
+    "arabic": "شَرَحَ",
+    "latin": "syaraha",
+    "meaning": "menjelaskan",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1677,
+    "arabic": "نَاقَشَ",
+    "latin": "nāqasya",
+    "meaning": "berdiskusi",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1678,
+    "arabic": "اِمْتَحَنَ",
+    "latin": "imtahana",
+    "meaning": "menguji",
+    "category": "Kata kerja",
+    "kind": "Kata"
+  },
+  {
+    "id": 1679,
+    "arabic": "وَاسِع",
+    "latin": "wāsi'",
+    "meaning": "luas",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1680,
+    "arabic": "ضَيِّق",
+    "latin": "dhayyiq",
+    "meaning": "sempit",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1681,
+    "arabic": "عَالِي",
+    "latin": "'ālī",
+    "meaning": "tinggi",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1682,
+    "arabic": "مُنْخَفِض",
+    "latin": "munkhafidh",
+    "meaning": "rendah",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1683,
+    "arabic": "ثَقِيل",
+    "latin": "tsaqīl",
+    "meaning": "berat",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1684,
+    "arabic": "خَفِيف",
+    "latin": "khafīf",
+    "meaning": "ringan",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1685,
+    "arabic": "عَمِيق",
+    "latin": "'amīq",
+    "meaning": "dalam",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1686,
+    "arabic": "سَمِين",
+    "latin": "samīn",
+    "meaning": "gemuk",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1687,
+    "arabic": "نَحِيف",
+    "latin": "nahīf",
+    "meaning": "kurus",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1688,
+    "arabic": "غَنِيّ",
+    "latin": "ghaniyy",
+    "meaning": "kaya",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1689,
+    "arabic": "فَقِير",
+    "latin": "faqīr",
+    "meaning": "miskin",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1690,
+    "arabic": "سَعِيد",
+    "latin": "sa'īd",
+    "meaning": "bahagia",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1691,
+    "arabic": "حَزِين",
+    "latin": "hazīn",
+    "meaning": "sedih",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1692,
+    "arabic": "غَاضِب",
+    "latin": "ghādhib",
+    "meaning": "marah",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1693,
+    "arabic": "خَائِف",
+    "latin": "khā'if",
+    "meaning": "takut",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1694,
+    "arabic": "شُجَاع",
+    "latin": "syujā'",
+    "meaning": "berani",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1695,
+    "arabic": "جَبَان",
+    "latin": "jabān",
+    "meaning": "penakut",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1696,
+    "arabic": "ذَكِيّ",
+    "latin": "dzakiyy",
+    "meaning": "cerdas",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1697,
+    "arabic": "غَبِيّ",
+    "latin": "ghabiyy",
+    "meaning": "bodoh",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1698,
+    "arabic": "كَسْلَان",
+    "latin": "kaslān",
+    "meaning": "malas",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1699,
+    "arabic": "نَشِيط",
+    "latin": "nasyīth",
+    "meaning": "rajin/aktif",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1700,
+    "arabic": "مُجْتَهِد",
+    "latin": "mujtahid",
+    "meaning": "tekun",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1701,
+    "arabic": "صَادِق",
+    "latin": "shādiq",
+    "meaning": "jujur",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1702,
+    "arabic": "كَاذِب",
+    "latin": "kādzib",
+    "meaning": "pembohong",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1703,
+    "arabic": "كَرِيم",
+    "latin": "karīm",
+    "meaning": "dermawan",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1704,
+    "arabic": "بَخِيل",
+    "latin": "bakhīl",
+    "meaning": "pelit",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1705,
+    "arabic": "لَطِيف",
+    "latin": "lathīf",
+    "meaning": "ramah/lembut",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1706,
+    "arabic": "طَيِّب",
+    "latin": "thayyib",
+    "meaning": "baik",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1707,
+    "arabic": "شِرِّير",
+    "latin": "syirrīr",
+    "meaning": "jahat",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1708,
+    "arabic": "مُؤَدَّب",
+    "latin": "mu'addab",
+    "meaning": "sopan",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1709,
+    "arabic": "مُتَوَاضِع",
+    "latin": "mutawādhi'",
+    "meaning": "rendah hati",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1710,
+    "arabic": "مُتَكَبِّر",
+    "latin": "mutakabbir",
+    "meaning": "sombong",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1711,
+    "arabic": "صَبُور",
+    "latin": "shabūr",
+    "meaning": "sabar",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1712,
+    "arabic": "هَادِئ",
+    "latin": "hādi'",
+    "meaning": "tenang",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1713,
+    "arabic": "مَشْغُول",
+    "latin": "masyghūl",
+    "meaning": "sibuk",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1714,
+    "arabic": "فَارِغ",
+    "latin": "fārigh",
+    "meaning": "kosong",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1715,
+    "arabic": "مُمْتَلِئ",
+    "latin": "mumtali'",
+    "meaning": "penuh",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1716,
+    "arabic": "مَفْتُوح",
+    "latin": "maftūh",
+    "meaning": "terbuka",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1717,
+    "arabic": "مَغْلُوق",
+    "latin": "maghlūq",
+    "meaning": "tertutup",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1718,
+    "arabic": "حَيّ",
+    "latin": "hayy",
+    "meaning": "hidup",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1719,
+    "arabic": "مَيِّت",
+    "latin": "mayyit",
+    "meaning": "mati",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1720,
+    "arabic": "صَحِيح",
+    "latin": "shahīh",
+    "meaning": "benar",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1721,
+    "arabic": "خَطَأ",
+    "latin": "khatha'",
+    "meaning": "salah",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1722,
+    "arabic": "مُمْكِن",
+    "latin": "mumkin",
+    "meaning": "mungkin",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1723,
+    "arabic": "مُسْتَحِيل",
+    "latin": "mustahīl",
+    "meaning": "mustahil",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1724,
+    "arabic": "مُهِمّ",
+    "latin": "muhimm",
+    "meaning": "penting",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1725,
+    "arabic": "ضَرُورِيّ",
+    "latin": "dharūriyy",
+    "meaning": "perlu",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1726,
+    "arabic": "مَشْهُور",
+    "latin": "masyhūr",
+    "meaning": "terkenal",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1727,
+    "arabic": "غَرِيب",
+    "latin": "gharīb",
+    "meaning": "asing/aneh",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1728,
+    "arabic": "عَجِيب",
+    "latin": "'ajīb",
+    "meaning": "menakjubkan",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1729,
+    "arabic": "رَائِع",
+    "latin": "rā'i'",
+    "meaning": "luar biasa",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1730,
+    "arabic": "مُمْتَاز",
+    "latin": "mumtāz",
+    "meaning": "istimewa",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1731,
+    "arabic": "جَيِّد",
+    "latin": "jayyid",
+    "meaning": "bagus",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1732,
+    "arabic": "سَيِّئ",
+    "latin": "sayyi'",
+    "meaning": "buruk",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1733,
+    "arabic": "رَخِيص",
+    "latin": "rakhīsh",
+    "meaning": "murah",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1734,
+    "arabic": "غَالِي",
+    "latin": "ghālī",
+    "meaning": "mahal",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1735,
+    "arabic": "كَثِير",
+    "latin": "katsīr",
+    "meaning": "banyak",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1736,
+    "arabic": "قَلِيل",
+    "latin": "qalīl",
+    "meaning": "sedikit",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1737,
+    "arabic": "كَامِل",
+    "latin": "kāmil",
+    "meaning": "lengkap",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1738,
+    "arabic": "نَاقِص",
+    "latin": "nāqish",
+    "meaning": "kurang",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1739,
+    "arabic": "مُبَكِّر",
+    "latin": "mubakkir",
+    "meaning": "awal",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1740,
+    "arabic": "مُتَأَخِّر",
+    "latin": "muta'akhkhir",
+    "meaning": "terlambat",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1741,
+    "arabic": "مُرِيح",
+    "latin": "murīh",
+    "meaning": "nyaman",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1742,
+    "arabic": "مُتْعِب",
+    "latin": "mut'ib",
+    "meaning": "melelahkan",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1743,
+    "arabic": "مُفِيد",
+    "latin": "mufīd",
+    "meaning": "bermanfaat",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1744,
+    "arabic": "خَطِير",
+    "latin": "khathīr",
+    "meaning": "berbahaya",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1745,
+    "arabic": "آمِن",
+    "latin": "āmin",
+    "meaning": "aman",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1746,
+    "arabic": "حُرّ",
+    "latin": "hurr",
+    "meaning": "bebas/merdeka",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1747,
+    "arabic": "مَرِيض",
+    "latin": "marīdh",
+    "meaning": "sakit",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1748,
+    "arabic": "سَلِيم",
+    "latin": "salīm",
+    "meaning": "sehat",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1749,
+    "arabic": "رَطْب",
+    "latin": "ratb",
+    "meaning": "lembap",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1750,
+    "arabic": "جَافّ",
+    "latin": "jāff",
+    "meaning": "kering",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1751,
+    "arabic": "مُبْتَلّ",
+    "latin": "mubtall",
+    "meaning": "basah",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1752,
+    "arabic": "نَاعِم",
+    "latin": "nā'im",
+    "meaning": "halus",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1753,
+    "arabic": "خَشِن",
+    "latin": "khasyin",
+    "meaning": "kasar",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1754,
+    "arabic": "صُلْب",
+    "latin": "shulb",
+    "meaning": "keras",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1755,
+    "arabic": "لَيِّن",
+    "latin": "layyin",
+    "meaning": "lunak",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1756,
+    "arabic": "حَادّ",
+    "latin": "hādd",
+    "meaning": "tajam",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1757,
+    "arabic": "مُسْتَقِيم",
+    "latin": "mustaqīm",
+    "meaning": "lurus",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1758,
+    "arabic": "مُدَوَّر",
+    "latin": "mudawwar",
+    "meaning": "bulat",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1759,
+    "arabic": "مُرَبَّع",
+    "latin": "murabba'",
+    "meaning": "persegi",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1760,
+    "arabic": "وَحِيد",
+    "latin": "wahīd",
+    "meaning": "sendirian",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1761,
+    "arabic": "مُشْتَرَك",
+    "latin": "musytarak",
+    "meaning": "bersama",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1762,
+    "arabic": "خَاصّ",
+    "latin": "khāshsh",
+    "meaning": "khusus",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1763,
+    "arabic": "عَامّ",
+    "latin": "'āmm",
+    "meaning": "umum",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1764,
+    "arabic": "رَسْمِيّ",
+    "latin": "rasmiyy",
+    "meaning": "resmi",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1765,
+    "arabic": "مَحَلِّيّ",
+    "latin": "mahalliyy",
+    "meaning": "lokal",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1766,
+    "arabic": "دَوْلِيّ",
+    "latin": "dawliyy",
+    "meaning": "internasional",
+    "category": "Kata sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1767,
+    "arabic": "فَوْقَ",
+    "latin": "fawqa",
+    "meaning": "di atas",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1768,
+    "arabic": "تَحْتَ",
+    "latin": "tahta",
+    "meaning": "di bawah",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1769,
+    "arabic": "يَمِين",
+    "latin": "yamīn",
+    "meaning": "kanan",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1770,
+    "arabic": "يَسَار",
+    "latin": "yasār",
+    "meaning": "kiri",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1771,
+    "arabic": "وَسَط",
+    "latin": "wasath",
+    "meaning": "tengah",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1772,
+    "arabic": "بَيْنَ",
+    "latin": "bayna",
+    "meaning": "di antara",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1773,
+    "arabic": "حَوْلَ",
+    "latin": "hawla",
+    "meaning": "di sekitar",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1774,
+    "arabic": "دَاخِل",
+    "latin": "dākhil",
+    "meaning": "di dalam",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1775,
+    "arabic": "خَارِج",
+    "latin": "khārij",
+    "meaning": "di luar",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1776,
+    "arabic": "عِنْدَ",
+    "latin": "'inda",
+    "meaning": "di sisi/memiliki",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1777,
+    "arabic": "وَرَاءَ",
+    "latin": "warā'a",
+    "meaning": "di belakang",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1778,
+    "arabic": "أَمَامَ",
+    "latin": "amāma",
+    "meaning": "di depan",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1779,
+    "arabic": "جَانِب",
+    "latin": "jānib",
+    "meaning": "samping",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1780,
+    "arabic": "نَحْوَ",
+    "latin": "nahwa",
+    "meaning": "menuju",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1781,
+    "arabic": "عَلَى",
+    "latin": "'alā",
+    "meaning": "di atas/atas",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1782,
+    "arabic": "عَنْ",
+    "latin": "'an",
+    "meaning": "tentang/dari",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1783,
+    "arabic": "حَتَّى",
+    "latin": "hattā",
+    "meaning": "sampai",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1784,
+    "arabic": "مُنْذُ",
+    "latin": "mundzu",
+    "meaning": "sejak",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1785,
+    "arabic": "خِلَالَ",
+    "latin": "khilāla",
+    "meaning": "selama",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1786,
+    "arabic": "ضِدّ",
+    "latin": "dhidd",
+    "meaning": "melawan",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1787,
+    "arabic": "بِدُونِ",
+    "latin": "bidūni",
+    "meaning": "tanpa",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1788,
+    "arabic": "غَيْر",
+    "latin": "ghair",
+    "meaning": "selain/bukan",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1789,
+    "arabic": "سِوَى",
+    "latin": "siwā",
+    "meaning": "selain",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1790,
+    "arabic": "مِثْل",
+    "latin": "mitsl",
+    "meaning": "seperti",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1791,
+    "arabic": "جِدًّا",
+    "latin": "jiddan",
+    "meaning": "sekali/sangat",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1792,
+    "arabic": "أَيْضًا",
+    "latin": "aydhan",
+    "meaning": "juga",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1793,
+    "arabic": "فَقَطْ",
+    "latin": "faqath",
+    "meaning": "hanya",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1794,
+    "arabic": "لَكِنَّ",
+    "latin": "lākinna",
+    "meaning": "tetapi",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1795,
+    "arabic": "لِأَنَّ",
+    "latin": "li'anna",
+    "meaning": "karena",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1796,
+    "arabic": "إِذَا",
+    "latin": "idzā",
+    "meaning": "jika",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1797,
+    "arabic": "لَوْ",
+    "latin": "law",
+    "meaning": "seandainya",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1798,
+    "arabic": "ثُمَّ",
+    "latin": "tsumma",
+    "meaning": "kemudian",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1799,
+    "arabic": "أَوْ",
+    "latin": "aw",
+    "meaning": "atau",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1800,
+    "arabic": "وَ",
+    "latin": "wa",
+    "meaning": "dan",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1801,
+    "arabic": "بَلْ",
+    "latin": "bal",
+    "meaning": "bahkan/melainkan",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1802,
+    "arabic": "كَذَلِكَ",
+    "latin": "kadzālika",
+    "meaning": "demikian juga",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1803,
+    "arabic": "هَكَذَا",
+    "latin": "hākadzā",
+    "meaning": "begini",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1804,
+    "arabic": "لَمْ",
+    "latin": "lam",
+    "meaning": "tidak (lampau)",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1805,
+    "arabic": "لَنْ",
+    "latin": "lan",
+    "meaning": "tidak akan",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1806,
+    "arabic": "قَدْ",
+    "latin": "qad",
+    "meaning": "telah/mungkin",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1807,
+    "arabic": "سَوْفَ",
+    "latin": "sawfa",
+    "meaning": "akan",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1808,
+    "arabic": "رُبَّمَا",
+    "latin": "rubbamā",
+    "meaning": "mungkin",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1809,
+    "arabic": "طَبْعًا",
+    "latin": "thab'an",
+    "meaning": "tentu",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1810,
+    "arabic": "تَقْرِيبًا",
+    "latin": "taqrīban",
+    "meaning": "hampir/sekitar",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1811,
+    "arabic": "مَرَّة",
+    "latin": "marrah",
+    "meaning": "kali",
+    "category": "Kata depan dan penghubung",
+    "kind": "Kata"
+  },
+  {
+    "id": 1812,
+    "arabic": "مَشَاعِر",
+    "latin": "masyā'ir",
+    "meaning": "perasaan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1813,
+    "arabic": "سَعَادَة",
+    "latin": "sa'ādah",
+    "meaning": "kebahagiaan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1814,
+    "arabic": "حُزْن",
+    "latin": "huzn",
+    "meaning": "kesedihan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1815,
+    "arabic": "خَوْف",
+    "latin": "khawf",
+    "meaning": "ketakutan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1816,
+    "arabic": "غَضَب",
+    "latin": "ghadhab",
+    "meaning": "kemarahan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1817,
+    "arabic": "حُبّ",
+    "latin": "hubb",
+    "meaning": "cinta",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1818,
+    "arabic": "مَحَبَّة",
+    "latin": "mahabbah",
+    "meaning": "kasih",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1819,
+    "arabic": "كُرْه",
+    "latin": "kurh",
+    "meaning": "kebencian",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1820,
+    "arabic": "أَمَل",
+    "latin": "amal",
+    "meaning": "harapan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1821,
+    "arabic": "شَوْق",
+    "latin": "syawq",
+    "meaning": "kerinduan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1822,
+    "arabic": "حَنِين",
+    "latin": "hanīn",
+    "meaning": "rasa rindu",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1823,
+    "arabic": "قَلَق",
+    "latin": "qalaq",
+    "meaning": "kecemasan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1824,
+    "arabic": "فَرَح",
+    "latin": "farah",
+    "meaning": "kegembiraan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1825,
+    "arabic": "رَاحَة",
+    "latin": "rāhah",
+    "meaning": "ketenangan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1826,
+    "arabic": "تَعَب",
+    "latin": "ta'ab",
+    "meaning": "kelelahan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1827,
+    "arabic": "خَجَل",
+    "latin": "khajal",
+    "meaning": "rasa malu",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1828,
+    "arabic": "فَخْر",
+    "latin": "fakhr",
+    "meaning": "kebanggaan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1829,
+    "arabic": "غَيْرَة",
+    "latin": "ghayrah",
+    "meaning": "cemburu",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1830,
+    "arabic": "صَبْر",
+    "latin": "shabr",
+    "meaning": "kesabaran",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1831,
+    "arabic": "شُكْر",
+    "latin": "syukr",
+    "meaning": "rasa syukur",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1832,
+    "arabic": "رَحْمَة",
+    "latin": "rahmah",
+    "meaning": "kasih sayang",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1833,
+    "arabic": "صَدَاقَة",
+    "latin": "shadāqah",
+    "meaning": "persahabatan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1834,
+    "arabic": "سَلَام",
+    "latin": "salām",
+    "meaning": "kedamaian",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1835,
+    "arabic": "اِحْتِرَام",
+    "latin": "ihtirām",
+    "meaning": "penghormatan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1836,
+    "arabic": "ثِقَة",
+    "latin": "tsiqah",
+    "meaning": "kepercayaan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1837,
+    "arabic": "اِبْتِسَامَة",
+    "latin": "ibtisāmah",
+    "meaning": "senyuman",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1838,
+    "arabic": "ضَحِك",
+    "latin": "dhahik",
+    "meaning": "tawa",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1839,
+    "arabic": "دُمُوع",
+    "latin": "dumū'",
+    "meaning": "air mata",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1840,
+    "arabic": "حَمَاس",
+    "latin": "hamās",
+    "meaning": "semangat",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1841,
+    "arabic": "مَلَل",
+    "latin": "malal",
+    "meaning": "kebosanan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1842,
+    "arabic": "دَهْشَة",
+    "latin": "dahsyah",
+    "meaning": "keterkejutan",
+    "category": "Perasaan dan sifat",
+    "kind": "Kata"
+  },
+  {
+    "id": 1843,
+    "arabic": "صِحَّة",
+    "latin": "shihhah",
+    "meaning": "kesehatan",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1844,
+    "arabic": "مَرَض",
+    "latin": "maradh",
+    "meaning": "penyakit",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1845,
+    "arabic": "دَوَاء",
+    "latin": "dawā'",
+    "meaning": "obat",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1846,
+    "arabic": "صَيْدَلِيَّة",
+    "latin": "shaydaliyyah",
+    "meaning": "apotek",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1847,
+    "arabic": "عِيَادَة",
+    "latin": "'iyādah",
+    "meaning": "klinik",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1848,
+    "arabic": "عِلَاج",
+    "latin": "'ilāj",
+    "meaning": "pengobatan",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1849,
+    "arabic": "أَلَم",
+    "latin": "alam",
+    "meaning": "rasa sakit",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1850,
+    "arabic": "وَجَع",
+    "latin": "waja'",
+    "meaning": "nyeri",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1851,
+    "arabic": "صُدَاع",
+    "latin": "shudā'",
+    "meaning": "sakit kepala",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1852,
+    "arabic": "حُمَّى",
+    "latin": "hummā",
+    "meaning": "demam",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1853,
+    "arabic": "سُعَال",
+    "latin": "su'āl",
+    "meaning": "batuk",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1854,
+    "arabic": "زُكَام",
+    "latin": "zukām",
+    "meaning": "pilek",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1855,
+    "arabic": "إِسْهَال",
+    "latin": "is-hāl",
+    "meaning": "diare",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1856,
+    "arabic": "جُرْح",
+    "latin": "jurh",
+    "meaning": "luka",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1857,
+    "arabic": "دَم",
+    "latin": "dam",
+    "meaning": "darah",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1858,
+    "arabic": "إِسْعَاف",
+    "latin": "is'āf",
+    "meaning": "pertolongan pertama",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1859,
+    "arabic": "طَوَارِئ",
+    "latin": "thawāri'",
+    "meaning": "gawat darurat",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1860,
+    "arabic": "حَقْنَة",
+    "latin": "haqnah",
+    "meaning": "suntikan",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1861,
+    "arabic": "حَبَّة",
+    "latin": "habbah",
+    "meaning": "pil/butir",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1862,
+    "arabic": "فَحْص",
+    "latin": "fahsh",
+    "meaning": "pemeriksaan",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1863,
+    "arabic": "تَحْلِيل",
+    "latin": "tahlīl",
+    "meaning": "tes laboratorium",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1864,
+    "arabic": "أَشِعَّة",
+    "latin": "asyi''ah",
+    "meaning": "rontgen",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1865,
+    "arabic": "فَيْرُوس",
+    "latin": "fayrūs",
+    "meaning": "virus",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1866,
+    "arabic": "لِقَاح",
+    "latin": "liqāh",
+    "meaning": "vaksin",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1867,
+    "arabic": "نَظَافَة",
+    "latin": "nazhāfah",
+    "meaning": "kebersihan",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1868,
+    "arabic": "نَوْم",
+    "latin": "nawm",
+    "meaning": "tidur",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1869,
+    "arabic": "تَغْذِيَة",
+    "latin": "taghdziyah",
+    "meaning": "gizi",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1870,
+    "arabic": "وَزْن",
+    "latin": "wazn",
+    "meaning": "berat badan",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1871,
+    "arabic": "حَرَارَة",
+    "latin": "harārah",
+    "meaning": "suhu",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1872,
+    "arabic": "ضَغْط",
+    "latin": "dhaghth",
+    "meaning": "tekanan",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1873,
+    "arabic": "رِئَة",
+    "latin": "ri'ah",
+    "meaning": "paru-paru",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1874,
+    "arabic": "كَبِد",
+    "latin": "kabid",
+    "meaning": "hati",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1875,
+    "arabic": "كُلْيَة",
+    "latin": "kulyah",
+    "meaning": "ginjal",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1876,
+    "arabic": "مَعِدَة",
+    "latin": "ma'idah",
+    "meaning": "lambung",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1877,
+    "arabic": "دِمَاغ",
+    "latin": "dimāgh",
+    "meaning": "otak",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1878,
+    "arabic": "عَضَلَة",
+    "latin": "'adhalah",
+    "meaning": "otot",
+    "category": "Kesehatan",
+    "kind": "Kata"
+  },
+  {
+    "id": 1879,
+    "arabic": "حَاسُوب",
+    "latin": "hāsūb",
+    "meaning": "komputer",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1880,
+    "arabic": "هَاتِف",
+    "latin": "hātif",
+    "meaning": "telepon",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1881,
+    "arabic": "جَوَّال",
+    "latin": "jawwāl",
+    "meaning": "ponsel",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1882,
+    "arabic": "إِنْتَرْنِت",
+    "latin": "intirnit",
+    "meaning": "internet",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1883,
+    "arabic": "شَبَكَة",
+    "latin": "syabakah",
+    "meaning": "jaringan",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1884,
+    "arabic": "مَوْقِع",
+    "latin": "mawqi'",
+    "meaning": "situs/lokasi",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1885,
+    "arabic": "بَرْنَامَج",
+    "latin": "barnāmaj",
+    "meaning": "program",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1886,
+    "arabic": "تَطْبِيق",
+    "latin": "tathbīq",
+    "meaning": "aplikasi",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1887,
+    "arabic": "لَوْحَةُ مَفَاتِيح",
+    "latin": "lawhatu mafātīh",
+    "meaning": "papan ketik",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1888,
+    "arabic": "شَاشَة",
+    "latin": "syāsyah",
+    "meaning": "layar",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1889,
+    "arabic": "فَأْرَة",
+    "latin": "fa'rah",
+    "meaning": "tetikus",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1890,
+    "arabic": "طَابِعَة",
+    "latin": "thābi'ah",
+    "meaning": "printer",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1891,
+    "arabic": "كَامِيرَا",
+    "latin": "kāmīrā",
+    "meaning": "kamera",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1892,
+    "arabic": "صُورَة",
+    "latin": "shūrah",
+    "meaning": "gambar/foto",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1893,
+    "arabic": "فِيدْيُو",
+    "latin": "fīdiyū",
+    "meaning": "video",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1894,
+    "arabic": "رِسَالَة",
+    "latin": "risālah",
+    "meaning": "pesan/surat",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1895,
+    "arabic": "بَرِيد",
+    "latin": "barīd",
+    "meaning": "pos/surel",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1896,
+    "arabic": "كَلِمَةُ السِّرّ",
+    "latin": "kalimatus sirr",
+    "meaning": "kata sandi",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1897,
+    "arabic": "حِسَاب",
+    "latin": "hisāb",
+    "meaning": "akun/hitungan",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1898,
+    "arabic": "مِلَفّ",
+    "latin": "milaff",
+    "meaning": "berkas",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1899,
+    "arabic": "مُجَلَّد",
+    "latin": "mujallad",
+    "meaning": "folder",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1900,
+    "arabic": "بَيَانَات",
+    "latin": "bayānāt",
+    "meaning": "data",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1901,
+    "arabic": "ذَاكِرَة",
+    "latin": "dzākirah",
+    "meaning": "memori",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1902,
+    "arabic": "بَطَّارِيَّة",
+    "latin": "baththāriyyah",
+    "meaning": "baterai",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1903,
+    "arabic": "شَاحِن",
+    "latin": "syāhin",
+    "meaning": "pengisi daya",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1904,
+    "arabic": "تَنْزِيل",
+    "latin": "tanzīl",
+    "meaning": "unduh",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1905,
+    "arabic": "رَفْع",
+    "latin": "raf'",
+    "meaning": "unggah",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1906,
+    "arabic": "بَحْث",
+    "latin": "bahts",
+    "meaning": "pencarian/penelitian",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1907,
+    "arabic": "رَابِط",
+    "latin": "rābith",
+    "meaning": "tautan",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1908,
+    "arabic": "نَسْخ",
+    "latin": "naskh",
+    "meaning": "salin",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1909,
+    "arabic": "لَصْق",
+    "latin": "lashq",
+    "meaning": "tempel",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1910,
+    "arabic": "حَذْف",
+    "latin": "hadzf",
+    "meaning": "hapus",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1911,
+    "arabic": "حِفْظ",
+    "latin": "hifzh",
+    "meaning": "simpan",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1912,
+    "arabic": "تَشْغِيل",
+    "latin": "tasyghīl",
+    "meaning": "menyalakan/memutar",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1913,
+    "arabic": "إِيقَاف",
+    "latin": "īqāf",
+    "meaning": "menghentikan",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1914,
+    "arabic": "ذَكَاءٌ اصْطِنَاعِيّ",
+    "latin": "dzakā'un ishthinā'iyy",
+    "meaning": "kecerdasan buatan",
+    "category": "Teknologi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1915,
+    "arabic": "مَال",
+    "latin": "māl",
+    "meaning": "uang/harta",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1916,
+    "arabic": "نُقُود",
+    "latin": "nuqūd",
+    "meaning": "uang tunai",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1917,
+    "arabic": "سِعْر",
+    "latin": "si'r",
+    "meaning": "harga",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1918,
+    "arabic": "ثَمَن",
+    "latin": "tsaman",
+    "meaning": "harga/nilai",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1919,
+    "arabic": "تَخْفِيض",
+    "latin": "takhfīdh",
+    "meaning": "diskon",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1920,
+    "arabic": "فَاتُورَة",
+    "latin": "fātūrah",
+    "meaning": "faktur/tagihan",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1921,
+    "arabic": "إِيصَال",
+    "latin": "īshāl",
+    "meaning": "kuitansi",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1922,
+    "arabic": "بِطَاقَة",
+    "latin": "bithāqah",
+    "meaning": "kartu",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1923,
+    "arabic": "بَنْك",
+    "latin": "bank",
+    "meaning": "bank",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1924,
+    "arabic": "مَحْفَظَة",
+    "latin": "mahfazhah",
+    "meaning": "dompet",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1925,
+    "arabic": "مَتْجَر",
+    "latin": "matjar",
+    "meaning": "toko",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1926,
+    "arabic": "مَحَلّ",
+    "latin": "mahall",
+    "meaning": "kedai",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1927,
+    "arabic": "سُوبَرْمَارْكِت",
+    "latin": "sūbarmārkit",
+    "meaning": "supermarket",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1928,
+    "arabic": "مَرْكَزٌ تِجَارِيّ",
+    "latin": "markazun tijāriyy",
+    "meaning": "pusat perbelanjaan",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1929,
+    "arabic": "زَبُون",
+    "latin": "zabūn",
+    "meaning": "pelanggan",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1930,
+    "arabic": "مُشْتَرِي",
+    "latin": "musytarī",
+    "meaning": "pembeli",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1931,
+    "arabic": "تِجَارَة",
+    "latin": "tijārah",
+    "meaning": "perdagangan",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1932,
+    "arabic": "رِبْح",
+    "latin": "ribh",
+    "meaning": "keuntungan",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1933,
+    "arabic": "خَسَارَة",
+    "latin": "khasārah",
+    "meaning": "kerugian",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1934,
+    "arabic": "دَيْن",
+    "latin": "dayn",
+    "meaning": "utang",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1935,
+    "arabic": "قَرْض",
+    "latin": "qardh",
+    "meaning": "pinjaman",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1936,
+    "arabic": "أُجْرَة",
+    "latin": "ujrah",
+    "meaning": "upah/ongkos",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1937,
+    "arabic": "رَاتِب",
+    "latin": "rātib",
+    "meaning": "gaji",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1938,
+    "arabic": "مِيزَانِيَّة",
+    "latin": "mīzāniyyah",
+    "meaning": "anggaran",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1939,
+    "arabic": "تَوْفِير",
+    "latin": "tawfīr",
+    "meaning": "menabung",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1940,
+    "arabic": "صَدَقَة",
+    "latin": "shadaqah",
+    "meaning": "sedekah",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1941,
+    "arabic": "عُمْلَة",
+    "latin": "'umlah",
+    "meaning": "mata uang",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1942,
+    "arabic": "دُولَار",
+    "latin": "dūlār",
+    "meaning": "dolar",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1943,
+    "arabic": "رُوبِيَّة",
+    "latin": "rūbiyyah",
+    "meaning": "rupiah",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1944,
+    "arabic": "رِيَال",
+    "latin": "riyāl",
+    "meaning": "riyal",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1945,
+    "arabic": "دِينَار",
+    "latin": "dīnār",
+    "meaning": "dinar",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1946,
+    "arabic": "دِرْهَم",
+    "latin": "dirham",
+    "meaning": "dirham",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1947,
+    "arabic": "كِيس",
+    "latin": "kīs",
+    "meaning": "kantong",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1948,
+    "arabic": "سَلَّة",
+    "latin": "sallah",
+    "meaning": "keranjang",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1949,
+    "arabic": "بَقَّال",
+    "latin": "baqqāl",
+    "meaning": "pemilik warung",
+    "category": "Belanja dan uang",
+    "kind": "Kata"
+  },
+  {
+    "id": 1950,
+    "arabic": "طَقْس",
+    "latin": "thaqs",
+    "meaning": "cuaca",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1951,
+    "arabic": "جَوّ",
+    "latin": "jawwa",
+    "meaning": "suasana/cuaca",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1952,
+    "arabic": "مُشْمِس",
+    "latin": "musyms",
+    "meaning": "cerah",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1953,
+    "arabic": "مُمْطِر",
+    "latin": "mumthir",
+    "meaning": "hujan (cuaca)",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1954,
+    "arabic": "غَائِم",
+    "latin": "ghā'im",
+    "meaning": "berawan",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1955,
+    "arabic": "عَاصِف",
+    "latin": "'āshif",
+    "meaning": "berangin kencang",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1956,
+    "arabic": "مُعْتَدِل",
+    "latin": "mu'tadil",
+    "meaning": "sedang/sejuk",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1957,
+    "arabic": "دَافِئ",
+    "latin": "dāfi'",
+    "meaning": "hangat",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1958,
+    "arabic": "صَيْف",
+    "latin": "shayf",
+    "meaning": "musim panas",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1959,
+    "arabic": "شِتَاء",
+    "latin": "syitā'",
+    "meaning": "musim dingin",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1960,
+    "arabic": "رَبِيع",
+    "latin": "rabī'",
+    "meaning": "musim semi",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1961,
+    "arabic": "خَرِيف",
+    "latin": "kharīf",
+    "meaning": "musim gugur",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1962,
+    "arabic": "مَوْسِم",
+    "latin": "mawsim",
+    "meaning": "musim",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1963,
+    "arabic": "دَرَجَة",
+    "latin": "darajah",
+    "meaning": "derajat/tingkat",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1964,
+    "arabic": "عَاصِفَة",
+    "latin": "'āshifah",
+    "meaning": "badai",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1965,
+    "arabic": "إِعْصَار",
+    "latin": "i'shār",
+    "meaning": "topan",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1966,
+    "arabic": "نَسِيم",
+    "latin": "nasīm",
+    "meaning": "angin sepoi",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1967,
+    "arabic": "حَرّ",
+    "latin": "harr",
+    "meaning": "hawa panas",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1968,
+    "arabic": "بَرْد",
+    "latin": "bard",
+    "meaning": "hawa dingin",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1969,
+    "arabic": "جَفَاف",
+    "latin": "jafāf",
+    "meaning": "kekeringan",
+    "category": "Cuaca dan musim",
+    "kind": "Kata"
+  },
+  {
+    "id": 1970,
+    "arabic": "كُرَةُ الْقَدَم",
+    "latin": "kuratul qadam",
+    "meaning": "sepak bola",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1971,
+    "arabic": "كُرَةُ السَّلَّة",
+    "latin": "kuratus sallah",
+    "meaning": "bola basket",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1972,
+    "arabic": "كُرَةُ الطَّائِرَة",
+    "latin": "kuratuth thā'irah",
+    "meaning": "bola voli",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1973,
+    "arabic": "تِنِس",
+    "latin": "tinis",
+    "meaning": "tenis",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1974,
+    "arabic": "جَرْي",
+    "latin": "jary",
+    "meaning": "berlari",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1975,
+    "arabic": "مَشْي",
+    "latin": "masy-y",
+    "meaning": "berjalan kaki",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1976,
+    "arabic": "مُلَاكَمَة",
+    "latin": "mulākamah",
+    "meaning": "tinju",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1977,
+    "arabic": "مُصَارَعَة",
+    "latin": "mushāra'ah",
+    "meaning": "gulat",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1978,
+    "arabic": "فُرُوسِيَّة",
+    "latin": "furūsiyyah",
+    "meaning": "berkuda",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1979,
+    "arabic": "رِمَايَة",
+    "latin": "rimāyah",
+    "meaning": "panahan",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1980,
+    "arabic": "سِبَاق",
+    "latin": "sibāq",
+    "meaning": "lomba",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1981,
+    "arabic": "مُبَارَاة",
+    "latin": "mubārāh",
+    "meaning": "pertandingan",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1982,
+    "arabic": "فَرِيق",
+    "latin": "farīq",
+    "meaning": "tim",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1983,
+    "arabic": "هَدَف",
+    "latin": "hadaf",
+    "meaning": "gol/tujuan",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1984,
+    "arabic": "مَلْعَب",
+    "latin": "mal'ab",
+    "meaning": "lapangan",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1985,
+    "arabic": "مُشَجِّع",
+    "latin": "musyajji'",
+    "meaning": "suporter",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1986,
+    "arabic": "بَطَل",
+    "latin": "bathal",
+    "meaning": "juara",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1987,
+    "arabic": "جَائِزَة",
+    "latin": "jā'izah",
+    "meaning": "hadiah",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1988,
+    "arabic": "تَمْرِين",
+    "latin": "tamrīn",
+    "meaning": "latihan",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1989,
+    "arabic": "صَيْد",
+    "latin": "shayd",
+    "meaning": "berburu/memancing",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1990,
+    "arabic": "تَصْوِير",
+    "latin": "tashwīr",
+    "meaning": "fotografi",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1991,
+    "arabic": "مُوسِيقَى",
+    "latin": "mūsīqā",
+    "meaning": "musik",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1992,
+    "arabic": "أُغْنِيَة",
+    "latin": "ughniyah",
+    "meaning": "lagu",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1993,
+    "arabic": "فِيلْم",
+    "latin": "fīlm",
+    "meaning": "film",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1994,
+    "arabic": "لُعْبَة",
+    "latin": "lu'bah",
+    "meaning": "permainan",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1995,
+    "arabic": "شِطْرَنْج",
+    "latin": "syithranj",
+    "meaning": "catur",
+    "category": "Olahraga dan hobi",
+    "kind": "Kata"
+  },
+  {
+    "id": 1996,
+    "arabic": "الْإِسْلَام",
+    "latin": "al-islām",
+    "meaning": "Islam",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 1997,
+    "arabic": "الْإِيمَان",
+    "latin": "al-īmān",
+    "meaning": "iman",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 1998,
+    "arabic": "الْقُرْآن",
+    "latin": "al-qur'ān",
+    "meaning": "Al-Qur'an",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 1999,
+    "arabic": "الْحَدِيث",
+    "latin": "al-hadīts",
+    "meaning": "hadis",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2000,
+    "arabic": "سُنَّة",
+    "latin": "sunnah",
+    "meaning": "sunah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2001,
+    "arabic": "فَرْض",
+    "latin": "fardh",
+    "meaning": "fardu",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2002,
+    "arabic": "وَاجِب",
+    "latin": "wājib",
+    "meaning": "wajib",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2003,
+    "arabic": "حَرَام",
+    "latin": "harām",
+    "meaning": "haram",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2004,
+    "arabic": "حَلَال",
+    "latin": "halāl",
+    "meaning": "halal",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2005,
+    "arabic": "مَكْرُوه",
+    "latin": "makrūh",
+    "meaning": "makruh",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2006,
+    "arabic": "مُبَاح",
+    "latin": "mubāh",
+    "meaning": "mubah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2007,
+    "arabic": "طَهَارَة",
+    "latin": "thahārah",
+    "meaning": "bersuci",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2008,
+    "arabic": "نَجَاسَة",
+    "latin": "najāsah",
+    "meaning": "najis",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2009,
+    "arabic": "قِبْلَة",
+    "latin": "qiblah",
+    "meaning": "kiblat",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2010,
+    "arabic": "أَذَان",
+    "latin": "adzān",
+    "meaning": "azan",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2011,
+    "arabic": "إِقَامَة",
+    "latin": "iqāmah",
+    "meaning": "iqamah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2012,
+    "arabic": "رَكْعَة",
+    "latin": "rak'ah",
+    "meaning": "rakaat",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2013,
+    "arabic": "سُجُود",
+    "latin": "sujūd",
+    "meaning": "sujud",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2014,
+    "arabic": "تَسْبِيح",
+    "latin": "tasbīh",
+    "meaning": "tasbih",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2015,
+    "arabic": "دُعَاء",
+    "latin": "du'ā'",
+    "meaning": "doa",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2016,
+    "arabic": "زَكَاة",
+    "latin": "zakāh",
+    "meaning": "zakat",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2017,
+    "arabic": "صَوْم",
+    "latin": "shawm",
+    "meaning": "puasa",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2018,
+    "arabic": "حَجّ",
+    "latin": "hajj",
+    "meaning": "haji",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2019,
+    "arabic": "عُمْرَة",
+    "latin": "'umrah",
+    "meaning": "umrah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2020,
+    "arabic": "كَعْبَة",
+    "latin": "ka'bah",
+    "meaning": "Kakbah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2021,
+    "arabic": "خُطْبَة",
+    "latin": "khuthbah",
+    "meaning": "khotbah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2022,
+    "arabic": "جُمُعَة",
+    "latin": "jumu'ah",
+    "meaning": "salat Jumat",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2023,
+    "arabic": "عِيد",
+    "latin": "'īd",
+    "meaning": "hari raya",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2024,
+    "arabic": "مُصْحَف",
+    "latin": "mushhaf",
+    "meaning": "mushaf",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2025,
+    "arabic": "آيَة",
+    "latin": "āyah",
+    "meaning": "ayat",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2026,
+    "arabic": "سُورَة",
+    "latin": "sūrah",
+    "meaning": "surah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2027,
+    "arabic": "جُزْء",
+    "latin": "juz'",
+    "meaning": "juz",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2028,
+    "arabic": "تَفْسِير",
+    "latin": "tafsīr",
+    "meaning": "tafsir",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2029,
+    "arabic": "فِقْه",
+    "latin": "fiqh",
+    "meaning": "fikih",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2030,
+    "arabic": "عَقِيدَة",
+    "latin": "'aqīdah",
+    "meaning": "akidah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2031,
+    "arabic": "تَوْحِيد",
+    "latin": "tawhīd",
+    "meaning": "tauhid",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2032,
+    "arabic": "نَبِيّ",
+    "latin": "nabiyy",
+    "meaning": "nabi",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2033,
+    "arabic": "رَسُول",
+    "latin": "rasūl",
+    "meaning": "rasul",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2034,
+    "arabic": "مَلَك",
+    "latin": "malak",
+    "meaning": "malaikat",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2035,
+    "arabic": "جَنَّة",
+    "latin": "jannah",
+    "meaning": "surga",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2036,
+    "arabic": "آخِرَة",
+    "latin": "ākhirah",
+    "meaning": "akhirat",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2037,
+    "arabic": "دُنْيَا",
+    "latin": "dunyā",
+    "meaning": "dunia",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2038,
+    "arabic": "تَوْبَة",
+    "latin": "tawbah",
+    "meaning": "tobat",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2039,
+    "arabic": "ذِكْر",
+    "latin": "dzikr",
+    "meaning": "zikir",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2040,
+    "arabic": "اِسْتِغْفَار",
+    "latin": "istighfār",
+    "meaning": "istigfar",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2041,
+    "arabic": "بَرَكَة",
+    "latin": "barakah",
+    "meaning": "berkah",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2042,
+    "arabic": "إِخْلَاص",
+    "latin": "ikhlāsh",
+    "meaning": "ikhlas",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2043,
+    "arabic": "تَقْوَى",
+    "latin": "taqwā",
+    "meaning": "takwa",
+    "category": "Islam dan ibadah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2044,
+    "arabic": "جَوَازُ سَفَر",
+    "latin": "jawāzu safar",
+    "meaning": "paspor",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2045,
+    "arabic": "تَأْشِيرَة",
+    "latin": "ta'syīrah",
+    "meaning": "visa",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2046,
+    "arabic": "تَذْكِرَة",
+    "latin": "tadzkirah",
+    "meaning": "tiket",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2047,
+    "arabic": "رِحْلَة",
+    "latin": "rihlah",
+    "meaning": "perjalanan/penerbangan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2048,
+    "arabic": "سَائِح",
+    "latin": "sā'ih",
+    "meaning": "turis",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2049,
+    "arabic": "سِيَاحَة",
+    "latin": "siyāhah",
+    "meaning": "pariwisata",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2050,
+    "arabic": "خَرِيطَة",
+    "latin": "khārithah",
+    "meaning": "peta",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2051,
+    "arabic": "اِتِّجَاه",
+    "latin": "ittijāh",
+    "meaning": "arah",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2052,
+    "arabic": "شَمَال",
+    "latin": "syamāl",
+    "meaning": "utara",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2053,
+    "arabic": "جَنُوب",
+    "latin": "janūb",
+    "meaning": "selatan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2054,
+    "arabic": "شَرْق",
+    "latin": "syarq",
+    "meaning": "timur",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2055,
+    "arabic": "غَرْب",
+    "latin": "gharb",
+    "meaning": "barat",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2056,
+    "arabic": "طَرِيق",
+    "latin": "tharīq",
+    "meaning": "jalan/rute",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2057,
+    "arabic": "مَوْقِف",
+    "latin": "mawqif",
+    "meaning": "tempat perhentian",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2058,
+    "arabic": "إِشَارَة",
+    "latin": "isyārah",
+    "meaning": "isyarat/lampu lalu lintas",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2059,
+    "arabic": "زِحَام",
+    "latin": "zihām",
+    "meaning": "kemacetan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2060,
+    "arabic": "سُرْعَة",
+    "latin": "sur'ah",
+    "meaning": "kecepatan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2061,
+    "arabic": "حَادِث",
+    "latin": "hādits",
+    "meaning": "kecelakaan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2062,
+    "arabic": "سَيَّارَةُ أُجْرَة",
+    "latin": "sayyāratu ujrah",
+    "meaning": "taksi",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2063,
+    "arabic": "مِتْرُو",
+    "latin": "mitrū",
+    "meaning": "kereta metro",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2064,
+    "arabic": "قَارِب",
+    "latin": "qārib",
+    "meaning": "perahu",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2065,
+    "arabic": "مِينَاء",
+    "latin": "mīnā'",
+    "meaning": "pelabuhan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2066,
+    "arabic": "حُدُود",
+    "latin": "hudūd",
+    "meaning": "perbatasan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2067,
+    "arabic": "جُمْرُك",
+    "latin": "jumruk",
+    "meaning": "bea cukai",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2068,
+    "arabic": "سَفَارَة",
+    "latin": "safārah",
+    "meaning": "kedutaan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2069,
+    "arabic": "حَجْز",
+    "latin": "hajz",
+    "meaning": "pemesanan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2070,
+    "arabic": "مُغَادَرَة",
+    "latin": "mughādarah",
+    "meaning": "keberangkatan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2071,
+    "arabic": "وُصُول",
+    "latin": "wushūl",
+    "meaning": "kedatangan",
+    "category": "Perjalanan dan arah",
+    "kind": "Kata"
+  },
+  {
+    "id": 2072,
+    "arabic": "مَا شَاءَ اللهُ",
+    "latin": "mā syā'allāh",
+    "meaning": "atas kehendak Allah (kekaguman)",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2073,
+    "arabic": "إِنْ شَاءَ اللهُ",
+    "latin": "in syā'allāh",
+    "meaning": "jika Allah menghendaki",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2074,
+    "arabic": "بِسْمِ اللهِ",
+    "latin": "bismillāh",
+    "meaning": "dengan nama Allah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2075,
+    "arabic": "سُبْحَانَ اللهِ",
+    "latin": "subhānallāh",
+    "meaning": "Mahasuci Allah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2076,
+    "arabic": "اللهُ أَكْبَر",
+    "latin": "allāhu akbar",
+    "meaning": "Allah Mahabesar",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2077,
+    "arabic": "لَا إِلَهَ إِلَّا اللهُ",
+    "latin": "lā ilāha illallāh",
+    "meaning": "tiada tuhan selain Allah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2078,
+    "arabic": "أَسْتَغْفِرُ اللهَ",
+    "latin": "astaghfirullāh",
+    "meaning": "aku memohon ampun kepada Allah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2079,
+    "arabic": "وَإِيَّاكَ",
+    "latin": "wa iyyāka",
+    "meaning": "dan kepadamu juga",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2080,
+    "arabic": "رَحِمَكَ اللهُ",
+    "latin": "rahimakallāh",
+    "meaning": "semoga Allah merahmatimu",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2081,
+    "arabic": "حَيَّاكَ اللهُ",
+    "latin": "hayyākallāh",
+    "meaning": "semoga Allah menyambutmu",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2082,
+    "arabic": "وَفَّقَكَ اللهُ",
+    "latin": "waffaqakallāh",
+    "meaning": "semoga Allah memberimu taufik",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2083,
+    "arabic": "أَحْسَنْتَ",
+    "latin": "ahsanta",
+    "meaning": "bagus sekali",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2084,
+    "arabic": "لَا بَأْسَ",
+    "latin": "lā ba'sa",
+    "meaning": "tidak apa-apa",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2085,
+    "arabic": "لَا مُشْكِلَة",
+    "latin": "lā musykilah",
+    "meaning": "tidak masalah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2086,
+    "arabic": "بِالطَّبْع",
+    "latin": "bith-thab'",
+    "meaning": "tentu saja",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2087,
+    "arabic": "مَعَكَ حَقّ",
+    "latin": "ma'aka haqq",
+    "meaning": "kamu benar",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2088,
+    "arabic": "لَا أَعْرِف",
+    "latin": "lā a'rif",
+    "meaning": "saya tidak tahu",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2089,
+    "arabic": "لَا أَفْهَم",
+    "latin": "lā afham",
+    "meaning": "saya tidak mengerti",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2090,
+    "arabic": "فَهِمْتُ",
+    "latin": "fahimtu",
+    "meaning": "saya sudah mengerti",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2091,
+    "arabic": "أَعِدْ مِنْ فَضْلِكَ",
+    "latin": "a'id min fadhlik",
+    "meaning": "tolong ulangi",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2092,
+    "arabic": "تَكَلَّمْ بِبُطْءٍ",
+    "latin": "takallam bibuth'",
+    "meaning": "bicaralah pelan-pelan",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2093,
+    "arabic": "مَا مَعْنَى هَذِهِ الْكَلِمَة؟",
+    "latin": "mā ma'nā hādzihil kalimah?",
+    "meaning": "apa arti kata ini?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2094,
+    "arabic": "كَيْفَ تَكْتُبُ هَذِهِ الْكَلِمَة؟",
+    "latin": "kaifa taktubu hādzihil kalimah?",
+    "meaning": "bagaimana menulis kata ini?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2095,
+    "arabic": "مَا هَذَا؟",
+    "latin": "mā hādzā?",
+    "meaning": "ini apa?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2096,
+    "arabic": "مَنْ هَذَا؟",
+    "latin": "man hādzā?",
+    "meaning": "ini siapa?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2097,
+    "arabic": "أَيْنَ الْحَمَّام؟",
+    "latin": "ainal hammām?",
+    "meaning": "di mana kamar mandi?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2098,
+    "arabic": "أَيْنَ الْمَسْجِد؟",
+    "latin": "ainal masjid?",
+    "meaning": "di mana masjid?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2099,
+    "arabic": "كَمْ هَذَا؟",
+    "latin": "kam hādzā?",
+    "meaning": "berapa harga ini?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2100,
+    "arabic": "هَذَا غَالٍ جِدًّا",
+    "latin": "hādzā ghālin jiddan",
+    "meaning": "ini mahal sekali",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2101,
+    "arabic": "أُرِيدُ أَنْ أَشْتَرِيَ هَذَا",
+    "latin": "uridu an asytariya hādzā",
+    "meaning": "saya ingin membeli ini",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2102,
+    "arabic": "أُرِيدُ مَاءً",
+    "latin": "uridu mā'an",
+    "meaning": "saya mau air",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2103,
+    "arabic": "أَنَا جَائِع",
+    "latin": "anā jā'i'",
+    "meaning": "saya lapar",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2104,
+    "arabic": "أَنَا عَطْشَان",
+    "latin": "anā 'athsyān",
+    "meaning": "saya haus",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2105,
+    "arabic": "أَنَا مُتْعَب",
+    "latin": "anā mut'ab",
+    "meaning": "saya lelah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2106,
+    "arabic": "أَنَا مَرِيض",
+    "latin": "anā marīdh",
+    "meaning": "saya sakit",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2107,
+    "arabic": "أَنَا مَشْغُول",
+    "latin": "anā masyghūl",
+    "meaning": "saya sibuk",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2108,
+    "arabic": "أَنَا فِي الطَّرِيق",
+    "latin": "anā fith-tharīq",
+    "meaning": "saya di jalan",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2109,
+    "arabic": "أَنَا فِي الْبَيْت",
+    "latin": "anā fil bayt",
+    "meaning": "saya di rumah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2110,
+    "arabic": "كَيْفَ الْحَال؟",
+    "latin": "kaifal hāl?",
+    "meaning": "bagaimana kabarnya?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2111,
+    "arabic": "مَا الْأَخْبَار؟",
+    "latin": "mal akhbār?",
+    "meaning": "ada kabar apa?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2112,
+    "arabic": "مَاذَا تَفْعَلُ؟",
+    "latin": "mādzā taf'al?",
+    "meaning": "kamu sedang apa?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2113,
+    "arabic": "لَا شَيْء",
+    "latin": "lā syay'",
+    "meaning": "tidak ada apa-apa",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2114,
+    "arabic": "كُلُّ شَيْءٍ بِخَيْر",
+    "latin": "kullu syay'in bikhair",
+    "meaning": "semuanya baik-baik saja",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2115,
+    "arabic": "مَرْحَبًا بِكُمْ",
+    "latin": "marhaban bikum",
+    "meaning": "selamat datang (untuk kalian)",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2116,
+    "arabic": "أُحِبُّكَ فِي اللهِ",
+    "latin": "uhibbuka fillāh",
+    "meaning": "aku mencintaimu karena Allah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2117,
+    "arabic": "هَلْ يُمْكِنُ أَنْ تُسَاعِدَنِي؟",
+    "latin": "hal yumkinu an tusā'idanī?",
+    "meaning": "bisakah kamu membantuku?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2118,
+    "arabic": "هَلْ عِنْدَكَ وَقْت؟",
+    "latin": "hal 'indaka waqt?",
+    "meaning": "apakah kamu punya waktu?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2119,
+    "arabic": "مَتَى يَبْدَأُ الدَّرْس؟",
+    "latin": "matā yabda'ud dars?",
+    "meaning": "kapan pelajaran dimulai?",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2120,
+    "arabic": "لَحْظَة",
+    "latin": "lahzhah",
+    "meaning": "sebentar",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2121,
+    "arabic": "اِنْتَبِه",
+    "latin": "intabih",
+    "meaning": "hati-hati",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2122,
+    "arabic": "اِنْتَظِرْ",
+    "latin": "intazhir",
+    "meaning": "tunggulah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2123,
+    "arabic": "اِجْلِسْ",
+    "latin": "ijlis",
+    "meaning": "duduklah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2124,
+    "arabic": "قِفْ",
+    "latin": "qif",
+    "meaning": "berdirilah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2125,
+    "arabic": "اِفْتَحِ الْبَاب",
+    "latin": "iftahil bāb",
+    "meaning": "bukalah pintu",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2126,
+    "arabic": "أَغْلِقِ الْبَاب",
+    "latin": "aghliqil bāb",
+    "meaning": "tutuplah pintu",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2127,
+    "arabic": "اُكْتُبْ",
+    "latin": "uktub",
+    "meaning": "tulislah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2128,
+    "arabic": "اِقْرَأْ",
+    "latin": "iqra'",
+    "meaning": "bacalah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2129,
+    "arabic": "اِسْمَعْ",
+    "latin": "isma'",
+    "meaning": "dengarlah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2130,
+    "arabic": "اُنْظُرْ",
+    "latin": "unzhur",
+    "meaning": "lihatlah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2131,
+    "arabic": "تَعَالَ",
+    "latin": "ta'āla",
+    "meaning": "kemarilah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2132,
+    "arabic": "اِذْهَبْ",
+    "latin": "idzhab",
+    "meaning": "pergilah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2133,
+    "arabic": "كُلْ",
+    "latin": "kul",
+    "meaning": "makanlah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2134,
+    "arabic": "اِشْرَبْ",
+    "latin": "isyrab",
+    "meaning": "minumlah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2135,
+    "arabic": "نَمْ",
+    "latin": "nam",
+    "meaning": "tidurlah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2136,
+    "arabic": "اِسْتَيْقِظْ",
+    "latin": "istayqizh",
+    "meaning": "bangunlah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2137,
+    "arabic": "اِصْبِرْ",
+    "latin": "ishbir",
+    "meaning": "bersabarlah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2138,
+    "arabic": "اِجْتَهِدْ",
+    "latin": "ijtahid",
+    "meaning": "bersungguh-sungguhlah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2139,
+    "arabic": "تَوَكَّلْ عَلَى اللهِ",
+    "latin": "tawakkal 'alallāh",
+    "meaning": "bertawakallah kepada Allah",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2140,
+    "arabic": "سَلِّمْ لِي عَلَى أُسْرَتِكَ",
+    "latin": "sallim lī 'alā usratika",
+    "meaning": "sampaikan salamku pada keluargamu",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2141,
+    "arabic": "مَعَ تَحِيَّاتِي",
+    "latin": "ma'a tahiyyātī",
+    "meaning": "dengan salam hormatku",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2142,
+    "arabic": "شُكْرًا عَلَى مُسَاعَدَتِكَ",
+    "latin": "syukran 'alā musā'adatik",
+    "meaning": "terima kasih atas bantuanmu",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2143,
+    "arabic": "لَا شُكْرَ عَلَى وَاجِب",
+    "latin": "lā syukra 'alā wājib",
+    "meaning": "tak perlu berterima kasih",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2144,
+    "arabic": "آسِفٌ عَلَى التَّأْخِير",
+    "latin": "āsifun 'alat ta'khīr",
+    "meaning": "maaf atas keterlambatan",
+    "category": "Percakapan sehari-hari",
+    "kind": "Ungkapan"
+  },
+  {
+    "id": 2145,
+    "arabic": "مُحَاضَرَة",
+    "latin": "muhādharah",
+    "meaning": "kuliah",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2146,
+    "arabic": "مُحَاضِر",
+    "latin": "muhādhir",
+    "meaning": "dosen",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2147,
+    "arabic": "أُسْتَاذ",
+    "latin": "ustādz",
+    "meaning": "guru/profesor",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2148,
+    "arabic": "دُكْتُور",
+    "latin": "duktūr",
+    "meaning": "doktor/dosen",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2149,
+    "arabic": "بَاحِث",
+    "latin": "bāhits",
+    "meaning": "peneliti",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2150,
+    "arabic": "شَهَادَة",
+    "latin": "syahādah",
+    "meaning": "ijazah",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2151,
+    "arabic": "مِنْحَة",
+    "latin": "minhah",
+    "meaning": "beasiswa",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2152,
+    "arabic": "قِسْم",
+    "latin": "qism",
+    "meaning": "jurusan/bagian",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2153,
+    "arabic": "كُلِّيَّة",
+    "latin": "kulliyyah",
+    "meaning": "fakultas",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2154,
+    "arabic": "مُقَرَّر",
+    "latin": "muqarrar",
+    "meaning": "mata kuliah",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2155,
+    "arabic": "جَدْوَل",
+    "latin": "jadwal",
+    "meaning": "jadwal",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2156,
+    "arabic": "تَقْرِير",
+    "latin": "taqrīr",
+    "meaning": "laporan",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2157,
+    "arabic": "مَشْرُوع",
+    "latin": "masyrū'",
+    "meaning": "proyek",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2158,
+    "arabic": "مَجْمُوعَة",
+    "latin": "majmū'ah",
+    "meaning": "kelompok",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2159,
+    "arabic": "عَرْض",
+    "latin": "'ardh",
+    "meaning": "presentasi",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2160,
+    "arabic": "مُنَاقَشَة",
+    "latin": "munāqasyah",
+    "meaning": "diskusi",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2161,
+    "arabic": "فِكْرَة",
+    "latin": "fikrah",
+    "meaning": "ide",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2162,
+    "arabic": "رَأْي",
+    "latin": "ra'y",
+    "meaning": "pendapat",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2163,
+    "arabic": "نَتِيجَة",
+    "latin": "natījah",
+    "meaning": "hasil",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2164,
+    "arabic": "اِخْتِبَار",
+    "latin": "ikhtibār",
+    "meaning": "tes",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2165,
+    "arabic": "تَسْجِيل",
+    "latin": "tasjīl",
+    "meaning": "pendaftaran",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2166,
+    "arabic": "عَقْد",
+    "latin": "'aqd",
+    "meaning": "kontrak",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2167,
+    "arabic": "مُرَاجَعَة",
+    "latin": "murāja'ah",
+    "meaning": "tinjauan/revisi",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2168,
+    "arabic": "مُلَخَّص",
+    "latin": "mulakhkhash",
+    "meaning": "ringkasan",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2169,
+    "arabic": "مَرْجِع",
+    "latin": "marji'",
+    "meaning": "referensi",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2170,
+    "arabic": "مَوْضُوع",
+    "latin": "mawdhū'",
+    "meaning": "topik",
+    "category": "Kampus dan kantor",
+    "kind": "Kata"
+  },
+  {
+    "id": 2171,
+    "arabic": "مِلْعَقَة",
+    "latin": "mil'aqah",
+    "meaning": "sendok",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2172,
+    "arabic": "شَوْكَة",
+    "latin": "syawkah",
+    "meaning": "garpu",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2173,
+    "arabic": "سِكِّين",
+    "latin": "sikkīn",
+    "meaning": "pisau",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2174,
+    "arabic": "صَحْن",
+    "latin": "shahn",
+    "meaning": "piring",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2175,
+    "arabic": "كَأْس",
+    "latin": "ka's",
+    "meaning": "gelas",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2176,
+    "arabic": "فِنْجَان",
+    "latin": "finjān",
+    "meaning": "cangkir",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2177,
+    "arabic": "إِبْرِيق",
+    "latin": "ibrīq",
+    "meaning": "teko",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2178,
+    "arabic": "قِدْر",
+    "latin": "qidr",
+    "meaning": "panci",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2179,
+    "arabic": "مِقْلَاة",
+    "latin": "miqlāh",
+    "meaning": "wajan",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2180,
+    "arabic": "مَوْقِد",
+    "latin": "mawqid",
+    "meaning": "kompor",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2181,
+    "arabic": "فُرْن",
+    "latin": "furn",
+    "meaning": "oven",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2182,
+    "arabic": "مِكْنَسَة",
+    "latin": "miknasah",
+    "meaning": "sapu",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2183,
+    "arabic": "سَطْل",
+    "latin": "sathl",
+    "meaning": "ember",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2184,
+    "arabic": "صَابُون",
+    "latin": "shābūn",
+    "meaning": "sabun",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2185,
+    "arabic": "مِنْشَفَة",
+    "latin": "minsyafah",
+    "meaning": "handuk",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2186,
+    "arabic": "فُرْشَاة",
+    "latin": "furysyāh",
+    "meaning": "sikat",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2187,
+    "arabic": "شَامْبُو",
+    "latin": "syāmbū",
+    "meaning": "sampo",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2188,
+    "arabic": "مِشْط",
+    "latin": "musyth",
+    "meaning": "sisir",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2189,
+    "arabic": "مِظَلَّة",
+    "latin": "mizhallah",
+    "meaning": "payung",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2190,
+    "arabic": "سَجَّادَة",
+    "latin": "sajjādah",
+    "meaning": "sajadah",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2191,
+    "arabic": "مِرْوَحَة",
+    "latin": "mirwahah",
+    "meaning": "kipas angin",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2192,
+    "arabic": "مُكَيِّف",
+    "latin": "mukayyif",
+    "meaning": "pendingin ruangan",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2193,
+    "arabic": "تِلْفَاز",
+    "latin": "tilfāz",
+    "meaning": "televisi",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2194,
+    "arabic": "رَادِيُو",
+    "latin": "rādiyū",
+    "meaning": "radio",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2195,
+    "arabic": "سُلَّم",
+    "latin": "sullam",
+    "meaning": "tangga",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2196,
+    "arabic": "شُرْفَة",
+    "latin": "syurfah",
+    "meaning": "balkon",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2197,
+    "arabic": "مَصْعَد",
+    "latin": "mash'ad",
+    "meaning": "lift",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2198,
+    "arabic": "دُرْج",
+    "latin": "durj",
+    "meaning": "laci",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2199,
+    "arabic": "رَفّ",
+    "latin": "raff",
+    "meaning": "rak",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2200,
+    "arabic": "سِتَارَة",
+    "latin": "sitārah",
+    "meaning": "tirai",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2201,
+    "arabic": "لِحَاف",
+    "latin": "lihāf",
+    "meaning": "selimut",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2202,
+    "arabic": "مَلَاءَة",
+    "latin": "malā'ah",
+    "meaning": "seprai",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2203,
+    "arabic": "شَمْعَة",
+    "latin": "syam'ah",
+    "meaning": "lilin",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2204,
+    "arabic": "مِقَصّ",
+    "latin": "miqashsh",
+    "meaning": "gunting",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2205,
+    "arabic": "مِطْرَقَة",
+    "latin": "mithraqah",
+    "meaning": "palu",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2206,
+    "arabic": "مِسْمَار",
+    "latin": "mismār",
+    "meaning": "paku",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2207,
+    "arabic": "مِفَكّ",
+    "latin": "mifakk",
+    "meaning": "obeng",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2208,
+    "arabic": "حَبْل",
+    "latin": "habl",
+    "meaning": "tali",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2209,
+    "arabic": "صُنْدُوق",
+    "latin": "shundūq",
+    "meaning": "kotak",
+    "category": "Rumah dan perabotan",
+    "kind": "Kata"
+  },
+  {
+    "id": 2210,
+    "arabic": "شَكْل",
+    "latin": "syakl",
+    "meaning": "bentuk",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2211,
+    "arabic": "دَائِرَة",
+    "latin": "dā'irah",
+    "meaning": "lingkaran",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2212,
+    "arabic": "مُثَلَّث",
+    "latin": "mutsallats",
+    "meaning": "segitiga",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2213,
+    "arabic": "مُسْتَطِيل",
+    "latin": "mustathīl",
+    "meaning": "persegi panjang",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2214,
+    "arabic": "خَطّ",
+    "latin": "khathth",
+    "meaning": "garis",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2215,
+    "arabic": "نُقْطَة",
+    "latin": "nuqthah",
+    "meaning": "titik",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2216,
+    "arabic": "حَجْم",
+    "latin": "hajm",
+    "meaning": "ukuran/volume",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2217,
+    "arabic": "مِقَاس",
+    "latin": "miqās",
+    "meaning": "ukuran",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2218,
+    "arabic": "ارْتِفَاع",
+    "latin": "irtifā'",
+    "meaning": "ketinggian",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2219,
+    "arabic": "مَسَافَة",
+    "latin": "masāfah",
+    "meaning": "jarak",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2220,
+    "arabic": "مِتْر",
+    "latin": "mitr",
+    "meaning": "meter",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2221,
+    "arabic": "كِيلُو",
+    "latin": "kīlū",
+    "meaning": "kilogram",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2222,
+    "arabic": "لِتْر",
+    "latin": "litr",
+    "meaning": "liter",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
+  },
+  {
+    "id": 2223,
+    "arabic": "جِرَام",
+    "latin": "jirām",
+    "meaning": "gram",
+    "category": "Bentuk dan ukuran",
+    "kind": "Kata"
   }
 ];
