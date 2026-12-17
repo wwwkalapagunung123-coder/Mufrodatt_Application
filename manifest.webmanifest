@@ -1,0 +1,11 @@
+{
+  "name": "Al-Lughoh",
+  "short_name": "Al-Lughoh",
+  "description": "Aplikasi Pembelajaran Bahasa Arab",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "icons": []
+}
